@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rrit Chakraborty | Content design &amp; strategy portfolio</title>
-<meta name="description" content="Rrit Chakraborty is a content designer and strategist: UX writing, content ecosystems, SEO/GEO content marketing and brand copy. Selected work and case studies.">
+<title>Rrit Chakraborty | Content and digital marketing strategist</title>
+<meta name="description" content="Rrit Chakraborty, content and digital marketing strategist in Bengaluru: SEO and GEO, CRM messaging, campaigns and content strategy. Case studies and work samples.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Schibsted+Grotesk:wght@400;500;600;700;800;900&display=swap">
 <style>
 :root{
   --paper:#F2F3F7;--card:#FFFFFF;--ink:#171A30;--ink2:#3A3F5C;--mute:#646A86;--line:#D9DCE7;
-  --blue:#2B46E0;--blue-d:#1F35B8;--blue-soft:#E3E7FC;--red:#D8412F;--hl:#FFE98A;--night:#14172B;
+  --blue:#2B46E0;--blue-d:#1F35B8;--blue-soft:#E3E7FC;--hl:#FFE98A;--night:#14172B;
   --sans:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
   --serif:"Newsreader",Georgia,serif;
   --r-lg:22px;--r-md:14px;--r-sm:9px;
@@ -26,10 +26,9 @@ a:hover{color:var(--blue-d)}
 :focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:6px}
 button{font:inherit;color:inherit;cursor:pointer}
 .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
-/* ---------- nav ---------- */
-.nav{position:sticky;top:0;z-index:30;background:rgba(242,243,247,.88);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .2s}
+/* nav */
+.nav{position:sticky;top:0;z-index:30;background:rgba(242,243,247,.9);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .2s}
 .nav.scrolled{border-bottom-color:var(--line)}
 .nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
 .brand{font-weight:800;font-size:18px;letter-spacing:-.02em;color:var(--ink);text-decoration:none;white-space:nowrap}
@@ -38,178 +37,196 @@ button{font:inherit;color:inherit;cursor:pointer}
 .nav ul a{display:block;padding:7px 12px;border-radius:99px;color:var(--ink2);text-decoration:none;font-size:15px;font-weight:500;white-space:nowrap}
 .nav ul a:hover{background:#E4E6EE;color:var(--ink)}
 .nav ul a.on{background:var(--ink);color:#fff}
-.nav .mail{flex:none;background:var(--blue);color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:9px 16px;border-radius:99px}
+.nav .mail{flex:none;background:var(--blue);color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:9px 18px;border-radius:99px}
 .nav .mail:hover{background:var(--blue-d);color:#fff}
-@media (max-width:860px){.nav .mail{display:none}.nav ul{margin-left:8px}}
+@media (max-width:1100px){.nav .mail{display:none}}
+@media (max-width:860px){.nav ul{margin-left:8px}}
 
-/* ---------- hero ---------- */
-.hero{padding:64px 0 80px}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
-@media (max-width:940px){.hero-grid{grid-template-columns:1fr;gap:40px}}
-.hero h1{font-size:clamp(46px,7.4vw,96px);line-height:.98;letter-spacing:-.045em;font-weight:900;margin:0 0 26px}
-.hero h1 del{color:var(--mute);text-decoration:none;position:relative;font-weight:800}
-.hero h1 del::after{content:"";position:absolute;left:-4%;right:-4%;top:54%;height:.09em;background:var(--red);transform:rotate(-4deg);border-radius:4px;transform-origin:left;animation:strike .5s .5s cubic-bezier(.6,0,.2,1) both}
-.hero h1 ins{text-decoration:none;color:var(--blue);display:inline-block;animation:insert .45s 1s cubic-bezier(.2,.7,.2,1) both}
-@keyframes strike{from{transform:rotate(-4deg) scaleX(0)}to{transform:rotate(-4deg) scaleX(1)}}
-@keyframes insert{from{opacity:0;transform:translateY(.25em)}to{opacity:1;transform:none}}
-.lede{font-size:clamp(18px,2vw,21px);line-height:1.55;color:var(--ink2);max-width:36em;margin:0 0 30px}
-.lede strong{color:var(--ink);font-weight:700}
-.proof{list-style:none;margin:0 0 34px;padding:0;display:grid;gap:12px;max-width:34em}
-.proof li{display:grid;grid-template-columns:22px 1fr;gap:12px;font-size:16px;color:var(--ink2)}
-.proof li svg{margin-top:3px}
-.proof b{color:var(--ink)}
+/* hero */
+.hero{padding:72px 0 40px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:end}
+@media (max-width:940px){.hero-grid{grid-template-columns:1fr;gap:36px}}
+.hero h1{font-size:clamp(50px,8vw,104px);line-height:.95;letter-spacing:-.05em;font-weight:900;margin:0 0 18px}
+.role{font-size:clamp(24px,3vw,34px);line-height:1.15;letter-spacing:-.025em;font-weight:700;color:var(--blue);margin:0 0 22px}
+.lede{font-size:clamp(17px,1.9vw,19px);line-height:1.6;color:var(--ink2);max-width:36em;margin:0 0 28px}
 .ctas{display:flex;flex-wrap:wrap;gap:10px}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 20px;border-radius:99px;font-weight:600;font-size:16px;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);background:transparent;transition:background .15s,color .15s}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:99px;font-weight:600;font-size:16px;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);background:transparent;transition:background .15s,color .15s}
 .btn:hover{background:var(--ink);color:#fff}
 .btn.pri{background:var(--blue);border-color:var(--blue);color:#fff}
 .btn.pri:hover{background:var(--blue-d);border-color:var(--blue-d)}
+.results{background:var(--blue);color:#fff;border-radius:28px;padding:clamp(22px,3vw,34px)}
+.results h2{font-size:17px;margin:0 0 14px;font-weight:700}
+.results ol{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.results a{display:grid;grid-template-columns:1fr auto;gap:4px 14px;align-items:center;padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.1);color:#fff;text-decoration:none;transition:background .15s}
+.results a:hover{background:rgba(255,255,255,.2);color:#fff}
+.results b{font-size:18px;line-height:1.3;font-weight:700}
+.results span{grid-column:1;font-size:14px;color:#D3D9FF}
+.results svg{grid-row:1/3;grid-column:2}
+.brands{margin:22px 0 0;font-size:14px;color:#D3D9FF;line-height:1.5}
+.brands strong{color:#fff;font-weight:600}
 
-/* rewrite demo */
-.demo{background:var(--blue);border-radius:30px;padding:clamp(22px,3.6vw,40px);color:#fff;position:relative;overflow:hidden}
-.demo::before{content:"";position:absolute;inset:auto -80px -120px auto;width:340px;height:340px;border-radius:50%;background:rgba(255,255,255,.08)}
-.demo-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:18px;position:relative}
-.demo-head h2{font-size:20px;margin:0;font-weight:700;letter-spacing:-.01em}
-.demo-head span{white-space:nowrap;font-size:14px;opacity:.8;font-variant-numeric:tabular-nums}
-.notif{background:rgba(255,255,255,.96);color:#111;border-radius:20px;padding:14px 16px 16px;display:grid;grid-template-columns:40px 1fr;gap:12px;box-shadow:0 18px 40px rgba(10,20,90,.35);position:relative;min-height:132px}
-.notif .ico{width:40px;height:40px;border-radius:10px;background:#141C8C;color:#fff;font:italic 700 10px/40px var(--sans);text-align:center;letter-spacing:-.02em}
-.notif .meta{display:flex;justify-content:space-between;font-size:13px;color:#6B6F80;margin-bottom:2px}
-.notif .t{font-weight:700;font-size:17px;line-height:1.3}
-.notif .b{font-size:16px;line-height:1.4;color:#2B2E3C}
-.ver{position:relative}
-.ver.before .line{position:relative;display:inline}
-.ver.before.struck .line{color:#8C8FA0;text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:2px}
-.ver.after{margin-top:10px;padding-top:10px;border-top:1px dashed #C9CCDA}
-.ver.after[hidden]{display:none}
-.caret{display:inline-block;width:2px;height:1.05em;background:var(--blue);vertical-align:-.15em;margin-left:1px;animation:blink 1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
-.why{margin:18px 0 0;font:italic 400 19px/1.4 var(--serif);min-height:2.8em;position:relative}
-.why b{font:600 14px/1 var(--sans);font-style:normal;display:block;opacity:.75;margin-bottom:6px}
-.demo-ctl{display:flex;gap:10px;margin-top:20px;position:relative;flex-wrap:wrap}
-.demo-ctl button{border:0;border-radius:99px;padding:11px 18px;font-weight:600;font-size:15px}
-.demo-ctl .go{background:#fff;color:var(--blue)}
-.demo-ctl .go:hover{background:var(--hl);color:var(--ink)}
-.demo-ctl .nx{background:rgba(255,255,255,.14);color:#fff}
-.demo-ctl .nx:hover{background:rgba(255,255,255,.24)}
-.demo-src{font-size:13px;opacity:.75;margin:16px 0 0;position:relative}
-
-/* ---------- sections ---------- */
+/* sections */
 section.block{padding:96px 0 40px}
-.shead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 48px;align-items:end;margin-bottom:44px}
-.shead h2{font-size:clamp(36px,5.4vw,64px);line-height:1;letter-spacing:-.04em;font-weight:900;margin:0}
+.shead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 48px;align-items:end;margin-bottom:40px}
+.shead h2{font-size:clamp(36px,5.4vw,62px);line-height:1;letter-spacing:-.04em;font-weight:900;margin:0}
 .shead p{margin:0;color:var(--ink2);font-size:18px;max-width:34em}
 @media (max-width:820px){.shead{grid-template-columns:1fr}}
 
-/* ---------- case studies ---------- */
+/* case studies */
 .cs{background:var(--card);border-radius:30px;padding:clamp(22px,4vw,52px);margin-bottom:28px;box-shadow:0 1px 0 var(--line)}
 .cs-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:24px 56px;margin-bottom:36px}
 @media (max-width:900px){.cs-top{grid-template-columns:1fr}}
 .kind{display:inline-block;font-size:14px;font-weight:600;color:var(--blue);background:var(--blue-soft);padding:5px 12px;border-radius:99px;margin-bottom:16px}
-.cs h3{font-size:clamp(30px,3.8vw,46px);line-height:1.04;letter-spacing:-.035em;font-weight:800;margin:0 0 16px}
-.hook{font:400 21px/1.45 var(--serif);color:var(--ink2);margin:0}
+.cs h3{font-size:clamp(28px,3.6vw,44px);line-height:1.05;letter-spacing:-.035em;font-weight:800;margin:0 0 16px}
+.hook{font:400 20px/1.5 var(--serif);color:var(--ink2);margin:0}
 .facts{display:grid;gap:18px;align-content:start}
-.fact h4{font-size:15px;font-weight:700;margin:0 0 6px;color:var(--ink)}
+.fact h4{font-size:15px;font-weight:700;margin:0 0 6px}
 .fact p,.fact ul{margin:0;color:var(--ink2);font-size:16px}
 .fact ul{padding-left:18px}
 .fact li{margin-bottom:4px}
 .fact li::marker{color:var(--blue)}
-details.how{border-top:1px solid var(--line);margin-top:6px}
-details.how summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0;font-weight:700;font-size:16px}
+details.how{border-top:1px solid var(--line);margin-top:28px}
+details.how summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0 4px;font-weight:700;font-size:16px}
 details.how summary::-webkit-details-marker{display:none}
-details.how summary .pm{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--ink);position:relative;flex:none;transition:transform .2s}
+details.how summary .pm{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--ink);position:relative;flex:none}
 details.how summary .pm::before,details.how summary .pm::after{content:"";position:absolute;left:50%;top:50%;width:11px;height:1.5px;background:var(--ink);transform:translate(-50%,-50%)}
 details.how summary .pm::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .2s}
 details.how[open] summary .pm::after{transform:translate(-50%,-50%) rotate(0)}
-details.how .in{display:grid;grid-template-columns:1fr 1fr;gap:20px 40px;padding:4px 0 20px}
+details.how .in{display:grid;grid-template-columns:1fr 1fr;gap:20px 40px;padding:14px 0 4px}
 @media (max-width:760px){details.how .in{grid-template-columns:1fr}}
 details.how ul{margin:0;padding-left:18px;color:var(--ink2);font-size:16px}
 details.how li{margin-bottom:7px}
 details.how li::marker{color:var(--blue)}
 details.how h5{margin:0 0 8px;font-size:15px}
 
-/* tabs / journey */
-.journey{background:var(--night);border-radius:var(--r-lg);color:#fff;padding:clamp(18px,3vw,32px)}
-.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:24px}
-@media (max-width:640px){.tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -4px 20px;padding:0 4px}.tabs::-webkit-scrollbar{display:none}.tabs button{flex:none}}
-.tabs button{display:flex;align-items:center;gap:10px;border:1px solid rgba(255,255,255,.18);background:transparent;color:#C8CBE0;border-radius:99px;padding:8px 16px 8px 8px;font-weight:600;font-size:15px}
-.tabs button i{font-style:normal;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.12);font-size:13px}
-.tabs button[aria-selected="true"]{background:#fff;color:var(--ink);border-color:#fff}
-.tabs button[aria-selected="true"] i{background:var(--blue);color:#fff}
+/* journey stepper */
+.journey{background:var(--night);border-radius:var(--r-lg);color:#fff;padding:clamp(20px,3.4vw,40px)}
+.stepper{margin:0 0 34px;padding:0;display:grid;grid-template-columns:repeat(4,1fr);position:relative;--fill:0}
+.stepper::before,.stepper::after{content:"";position:absolute;top:17px;left:12.5%;height:3px;border-radius:3px}
+.stepper::before{right:12.5%;background:rgba(255,255,255,.18)}
+.stepper::after{width:calc(75% * var(--fill));background:var(--hl);transition:width .45s cubic-bezier(.4,0,.2,1)}
+.stepper button{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:10px;width:100%;background:none;border:0;padding:0;color:#A9ADC6;font-weight:600;font-size:15px;text-align:center;line-height:1.25}
+.stepper .dot{width:37px;height:37px;border-radius:50%;display:grid;place-items:center;background:var(--night);border:2.5px solid rgba(255,255,255,.3);font-size:15px;font-weight:800;transition:background .3s,border-color .3s,color .3s}
+.stepper .done{color:#DADCEB}
+.stepper .done .dot{background:var(--hl);border-color:var(--hl);color:var(--ink)}
+.stepper [aria-selected="true"]{color:#fff}
+.stepper [aria-selected="true"] .dot{background:#fff;border-color:#fff;color:var(--ink);box-shadow:0 0 0 6px rgba(255,233,138,.3)}
+.stepper button:hover .dot{border-color:#fff}
+.stepper .sh{display:none}
+@media (max-width:560px){.stepper .lg{display:none}.stepper .sh{display:inline}.stepper button{font-size:14px}}
 .panel[hidden]{display:none}
-.panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:28px 44px;align-items:center;animation:fadein .35s ease}
-@keyframes fadein{from{opacity:0}to{opacity:1}}
-@media (max-width:820px){.panel{grid-template-columns:1fr}}
-.panel .pt h5{font-size:24px;line-height:1.15;letter-spacing:-.02em;margin:0 0 10px}
+.panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:28px 48px;align-items:center;min-height:520px}
+@media (max-width:820px){.panel{grid-template-columns:1fr;min-height:0}}
+.panel .pt h5{font-size:26px;line-height:1.15;letter-spacing:-.02em;margin:0 0 10px}
 .panel .pt p{color:#C8CBE0;margin:0 0 12px;font-size:16px}
-.panel .pt ul{margin:0;padding-left:18px;color:#DADCEB;font-size:16px}
+.panel .pt ul{margin:0 0 6px;padding-left:18px;color:#DADCEB;font-size:16px}
 .panel .pt li{margin-bottom:6px}
 .panel .pt li::marker{color:var(--hl)}
-.phone-scroll{width:min(100%,300px);margin:0 auto;border-radius:40px;border:10px solid #2A2D44;background:#000;overflow:hidden;box-shadow:0 0 0 1px #45496A}
-.phone-scroll .scr{height:560px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
-.scroll-hint{text-align:center;font-size:14px;color:#C8CBE0;margin-top:12px}
+.jnav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:30px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12)}
+.jnav button{display:inline-flex;align-items:center;gap:8px;border-radius:99px;padding:11px 18px;font-weight:600;font-size:15px;border:1.5px solid rgba(255,255,255,.3);background:transparent;color:#fff}
+.jnav button.nx{background:var(--hl);border-color:var(--hl);color:var(--ink)}
+.jnav button:disabled{opacity:.35;cursor:default}
+#j-count{font-size:14px;color:#A9ADC6;font-variant-numeric:tabular-nums}
+@media (max-width:560px){#j-count{display:none}.jnav .pl{display:none}.jnav button{padding:10px 14px;font-size:15px;white-space:nowrap}}
+
+/* devices */
+.device{position:relative;width:min(100%,290px);margin:0 auto;border-radius:44px;border:10px solid #2A2D44;background:#000;overflow:hidden;box-shadow:0 0 0 1px #45496A,0 24px 50px rgba(0,0,0,.35)}
+.device.tablet{width:min(100%,420px);border-radius:28px;border-width:12px}
+.scr{height:560px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none}
+.scr::-webkit-scrollbar{display:none}
+.device.tablet .scr{height:580px}
+.scr img{width:100%}
+.cue{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);display:flex;align-items:center;gap:8px;white-space:nowrap;background:var(--ink);color:#fff;font-size:13px;font-weight:700;padding:9px 14px 9px 11px;border-radius:99px;box-shadow:0 8px 22px rgba(0,0,0,.35);pointer-events:none;transition:opacity .3s,transform .3s;z-index:2}
+.cue svg{animation:bob 1.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(4px)}}
+.device:not(.story)::after{content:"";position:absolute;left:0;right:0;bottom:0;height:90px;background:linear-gradient(transparent,rgba(0,0,0,.45));pointer-events:none;transition:opacity .3s}
+.device.used .cue{opacity:0;transform:translate(-50%,10px)}
+.device.used::after{opacity:0}
+.meter{position:absolute;right:5px;top:16px;bottom:16px;width:4px;border-radius:4px;background:rgba(255,255,255,.25);pointer-events:none;z-index:2}
+.meter i{display:block;width:100%;border-radius:4px;background:var(--hl);height:var(--h,12%);transform:translateY(var(--t,0))}
+
+/* story */
+.device.story .screen{position:relative;aspect-ratio:548/1213;background:#17643a}
+.device.story img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .35s}
+.device.story img.on{opacity:1}
+.bars{position:absolute;top:30px;left:14px;right:14px;display:grid;grid-template-columns:repeat(3,1fr);gap:5px;z-index:3;padding:4px 0}
+.bars span{height:4px;border-radius:4px;background:rgba(0,0,0,.35);box-shadow:0 0 0 1px rgba(255,255,255,.35);overflow:hidden}
+.bars i{display:block;height:100%;width:0;background:#fff}
+.tap{position:absolute;top:0;bottom:0;z-index:2;background:transparent;border:0;padding:0}
+.tap.prev{left:0;width:35%}.tap.next{right:0;width:65%}
+.tap:focus-visible{outline:3px solid var(--hl);outline-offset:-6px}
+.pp{position:absolute;top:46px;right:12px;z-index:4;width:34px;height:34px;border-radius:50%;border:0;background:rgba(0,0,0,.45);color:#fff;display:grid;place-items:center}
+.story-help{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 18px;margin:14px 0 0;font-size:14px;font-weight:600;color:var(--hl)}
+.story-help span{display:inline-flex;align-items:center;gap:6px}
+
 .boxes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.boxes figure{margin:0;background:#000;border-radius:var(--r-md);overflow:hidden;display:grid;place-items:center;aspect-ratio:1/1;padding:10px}
-.boxes img{max-height:100%;width:auto;object-fit:contain}
+.boxes .zoom{background:#000;aspect-ratio:1/1;display:grid;place-items:center;padding:10px}
+.boxes .zoom img{max-height:100%;width:auto;object-fit:contain}
 @media (max-width:520px){.boxes{grid-template-columns:repeat(2,1fr)}}
-.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.hintline{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;margin:0 0 12px;color:var(--ink2)}
+.journey .hintline{color:var(--hl)}
 
 /* before/after */
-.ba-wrap{display:grid;gap:14px}
-.ba{position:relative;width:min(100%,360px);margin:0 auto;border-radius:var(--r-md);overflow:hidden;--pos:50%;touch-action:pan-y;user-select:none}
+.ba-wrap{display:grid;gap:12px;justify-items:center}
+.ba-hint{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:700;color:var(--ink);background:var(--hl);padding:8px 14px;border-radius:99px}
+.ba{position:relative;width:min(100%,340px);border-radius:var(--r-md);overflow:hidden;--pos:50%;touch-action:pan-y;user-select:none}
 .ba img{width:100%;pointer-events:none}
 .ba .after{position:absolute;inset:0;clip-path:inset(0 0 0 var(--pos))}
 .ba .after img{height:100%;object-fit:cover}
-.ba .bar{position:absolute;top:0;bottom:0;left:var(--pos);width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.2);pointer-events:none}
-.ba .knob{position:absolute;top:50%;left:var(--pos);width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:#fff;box-shadow:0 4px 14px rgba(0,0,0,.3);display:grid;place-items:center;pointer-events:none}
+.ba .bar{position:absolute;top:0;bottom:0;left:var(--pos);width:3px;margin-left:-1.5px;background:var(--hl);box-shadow:0 0 0 1px rgba(0,0,0,.25);pointer-events:none}
+.ba .knob{position:absolute;top:50%;left:var(--pos);width:52px;height:52px;margin:-26px 0 0 -26px;border-radius:50%;background:var(--hl);box-shadow:0 0 0 4px rgba(255,255,255,.9),0 6px 18px rgba(0,0,0,.35);display:grid;place-items:center;pointer-events:none}
 .ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
-.ba input:focus-visible~.knob{outline:3px solid var(--hl);outline-offset:2px}
-.ba .lab{position:absolute;bottom:12px;font-size:13px;font-weight:700;padding:4px 10px;border-radius:99px;background:rgba(20,23,43,.82);color:#fff;pointer-events:none}
-.ba .lab.l{left:12px}.ba .lab.r{right:12px;background:var(--blue)}
-.seg{display:flex;justify-content:center;gap:6px}
-.seg button{border:1.5px solid var(--line);background:var(--card);border-radius:99px;padding:7px 14px;font-weight:600;font-size:14px;color:var(--ink2)}
-.seg button[aria-pressed="true"]{border-color:var(--ink);background:var(--ink);color:#fff}
-.cs2-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center}
+.ba input:focus-visible~.knob{outline:3px solid var(--blue);outline-offset:4px}
+.ba .lab{position:absolute;top:14px;font-size:13px;font-weight:700;padding:5px 11px;border-radius:99px;background:rgba(20,23,43,.85);color:#fff;pointer-events:none}
+.ba .lab.l{left:14px}.ba .lab.r{right:14px;background:var(--blue)}
+.cs2-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 48px;align-items:center}
 @media (max-width:820px){.cs2-grid{grid-template-columns:1fr}}
-.pull{font:italic 400 clamp(24px,2.8vw,34px)/1.25 var(--serif);margin:0 0 14px;color:var(--ink)}
-.small{font-size:15px;color:var(--mute)}
+.compare{display:grid;gap:14px}
+.compare div{padding:16px 18px;border-radius:var(--r-md);background:var(--paper)}
+.compare b{display:block;font-size:15px;margin-bottom:4px}
+.compare p{margin:0;color:var(--ink2);font-size:16px}
 
 /* bento */
-.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
-.bento figure{margin:0;position:relative}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:18px 14px}
+.bento figure{margin:0}
 .bento figcaption{font-size:14px;font-weight:600;color:var(--mute);margin-top:8px}
 .bento .a{grid-column:span 4}.bento .b{grid-column:span 2}.bento .c{grid-column:span 3}.bento .d{grid-column:span 3}
-.bento .stack{display:grid;gap:14px;align-content:start;background:none}
-.bento .stack figure{background:none}
-@media (max-width:760px){.bento{grid-template-columns:1fr 1fr}.bento .a{grid-column:span 2}.bento .b{grid-column:span 2}.bento .c,.bento .d{grid-column:span 2}}
+.bento .stack{display:grid;gap:14px;align-content:start}
+@media (max-width:760px){.bento{grid-template-columns:1fr 1fr}.bento .a,.bento .b,.bento .c,.bento .d{grid-column:span 2}}
 
 /* seo */
-.big-stat{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;align-items:center;margin:0 0 28px;padding:24px;border-radius:var(--r-lg);background:var(--blue-soft)}
-.big-stat b{font-size:clamp(56px,8vw,96px);line-height:.9;letter-spacing:-.05em;font-weight:900;color:var(--blue)}
-.big-stat span{font-size:18px;color:var(--ink2);max-width:30em}
-.aio{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.big-stat{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;align-items:center;margin:0 0 20px;padding:22px 24px;border-radius:var(--r-lg);background:var(--blue-soft)}
+.big-stat b{font-size:clamp(52px,7vw,88px);line-height:.9;letter-spacing:-.05em;font-weight:900;color:var(--blue)}
+.big-stat span{font-size:17px;color:var(--ink2);max-width:32em}
+.aio{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 @media (max-width:640px){.aio{grid-template-columns:1fr}}
 .linklist{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.linklist a{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:13px 16px;border-radius:var(--r-sm);background:var(--paper);color:var(--ink);text-decoration:none;font-weight:500;font-size:16px;transition:background .15s}
+.linklist a{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px 16px;border-radius:var(--r-sm);background:var(--paper);color:var(--ink);text-decoration:none;font-weight:500;font-size:16px;transition:background .15s}
 .linklist a:hover{background:var(--blue-soft);color:var(--blue-d)}
 .linklist svg{flex:none}
-.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .tools span{font-size:14px;font-weight:600;padding:5px 12px;border-radius:99px;border:1.5px solid var(--line)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:20px 56px;margin:40px 0 18px}
+@media (max-width:900px){.split{grid-template-columns:1fr}}
+.split h4{font-size:24px;letter-spacing:-.02em;line-height:1.15;margin:0 0 8px}
+.split p{margin:0;color:var(--ink2);font-size:16px}
 
-/* zoomable */
+/* zoom */
 .zoom{cursor:zoom-in;border-radius:var(--r-md);overflow:hidden;display:block;width:100%;padding:0;border:0;background:none;position:relative}
 .zoom img{width:100%;transition:transform .3s}
 .zoom:hover img{transform:scale(1.02)}
-.zoom::after{content:"";position:absolute;right:10px;top:10px;width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.92) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%23171A30' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M10 2h4v4M6 14H2v-4M14 2 9 7M2 14l5-5'/%3E%3C/svg%3E") center/16px no-repeat;opacity:0;transition:opacity .2s}
-.zoom:hover::after,.zoom:focus-visible::after{opacity:1}
+.zoom::after{content:"";position:absolute;right:8px;top:8px;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.94) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%23171A30' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M10 2h4v4M6 14H2v-4M14 2 9 7M2 14l5-5'/%3E%3C/svg%3E") center/14px no-repeat;box-shadow:0 2px 8px rgba(0,0,0,.25);transition:transform .2s}
+.zoom:hover::after,.zoom:focus-visible::after{transform:scale(1.12)}
 
-/* ---------- copy wall ---------- */
+/* dark */
 .dark{background:var(--night);color:#fff}
 .dark .shead p{color:#C8CBE0}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
 .chips button{border:1.5px solid rgba(255,255,255,.22);background:transparent;color:#DADCEB;border-radius:99px;padding:8px 15px;font-weight:600;font-size:15px}
-.chips button span{opacity:.6;margin-left:4px;font-variant-numeric:tabular-nums}
+.chips button span{opacity:.6;margin-left:5px;font-variant-numeric:tabular-nums}
 .chips button[aria-pressed="true"]{background:var(--hl);border-color:var(--hl);color:var(--ink)}
 .wall{columns:3 300px;column-gap:14px}
-.pn{break-inside:avoid;margin:0 0 14px;background:rgba(255,255,255,.94);color:#111;border-radius:18px;padding:13px 15px;display:grid;grid-template-columns:34px 1fr;gap:11px;transition:opacity .2s,transform .2s}
+.pn{break-inside:avoid;margin:0 0 14px;background:rgba(255,255,255,.95);color:#111;border-radius:18px;padding:13px 15px;display:grid;grid-template-columns:34px 1fr;gap:11px}
 .pn[hidden]{display:none}
 .pn .ico{width:34px;height:34px;border-radius:9px;background:#141C8C;color:#fff;font:italic 700 8px/34px var(--sans);text-align:center}
 .pn .t{font-weight:700;font-size:16px;line-height:1.3;display:flex;justify-content:space-between;gap:8px}
@@ -219,62 +236,64 @@ details.how h5{margin:0 0 8px;font-size:15px}
 .more{margin-top:6px;border:1.5px solid rgba(255,255,255,.3);background:transparent;color:#fff;border-radius:99px;padding:10px 18px;font-weight:600;display:none}
 @media (max-width:700px){.more.show{display:inline-block}}
 .wall-note{color:#C8CBE0;font-size:15px;margin:8px 0 0}
-
-.empties{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:70px}
+.empties{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:72px}
 .empties figure{margin:0}
 .empties figcaption{margin-top:12px}
-.empties figcaption b{display:block;font:500 20px/1.25 var(--serif);font-style:italic}
+.empties figcaption b{display:block;font:500 19px/1.25 var(--serif);font-style:italic}
 .empties figcaption span{color:#A9ADC6;font-size:14px}
 @media (max-width:820px){.empties{grid-template-columns:repeat(2,1fr)}}
-.sub-h{font-size:clamp(26px,3vw,36px);letter-spacing:-.03em;line-height:1.1;font-weight:800;margin:0 0 10px}
+.sub-h{font-size:clamp(26px,3vw,34px);letter-spacing:-.03em;line-height:1.1;font-weight:800;margin:0 0 10px}
 .sub-p{color:#C8CBE0;margin:0;max-width:40em}
-.light .sub-p{color:var(--ink2)}
 
-/* ---------- small wins ---------- */
+/* wins */
 .wins{display:grid;grid-template-columns:1fr 1fr;gap:28px}
 @media (max-width:900px){.wins{grid-template-columns:1fr}}
 .win{background:var(--card);border-radius:30px;padding:clamp(22px,3.4vw,40px);display:grid;gap:22px;align-content:start}
-.win h3{font-size:clamp(24px,2.6vw,32px);line-height:1.1;letter-spacing:-.03em;margin:0 0 8px;font-weight:800}
+.win h3{font-size:clamp(24px,2.6vw,30px);line-height:1.1;letter-spacing:-.03em;margin:0 0 8px;font-weight:800}
 .win p{margin:0;color:var(--ink2)}
 .win.wide{grid-column:1/-1;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:center}
 @media (max-width:900px){.win.wide{grid-template-columns:1fr}}
 .pc{display:grid;grid-template-columns:.62fr 1fr;gap:14px;align-items:center}
+.small{font-size:15px;color:var(--mute)}
 
-/* ---------- channels ---------- */
-.carousel{position:relative}
+/* channels */
 .track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 18px;scrollbar-width:thin;overscroll-behavior-x:contain}
-.track figure{flex:0 0 min(78vw,300px);margin:0;scroll-snap-align:start}
+.track figure{flex:0 0 min(70vw,290px);margin:0;scroll-snap-align:start}
 .track figcaption{font-size:14px;color:var(--mute);margin-top:8px}
-.car-ctl{display:flex;gap:8px;justify-content:flex-end;margin-bottom:12px}
+.car-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}
+.car-bar p{margin:0;font-size:14px;font-weight:600;color:var(--ink2);display:flex;align-items:center;gap:8px}
+.car-ctl{display:flex;gap:8px;flex:none}
 .car-ctl button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--ink);background:transparent;display:grid;place-items:center}
 .car-ctl button:hover{background:var(--ink);color:#fff}
+.car-ctl button:disabled{opacity:.3;cursor:default;background:transparent;color:var(--ink)}
 .wa{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 @media (max-width:640px){.wa{grid-template-columns:1fr}}
 .ch-row{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:24px 48px;align-items:start;margin-top:64px}
 @media (max-width:900px){.ch-row{grid-template-columns:1fr}}
+.ch-row h3{font-size:clamp(24px,2.6vw,30px);letter-spacing:-.03em;line-height:1.1;margin:0 0 10px}
+.ch-row p{color:var(--ink2);margin:0}
 
-/* ---------- systems ---------- */
+/* voice */
 .sys{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
 @media (max-width:900px){.sys{grid-template-columns:1fr}}
-.tablet-scroll{width:min(100%,420px);margin:0 auto;border-radius:28px;border:12px solid #2A2D44;background:#000;overflow:hidden}
-.tablet-scroll .scr{height:580px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
-.principles{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}
-.principles li{padding:14px 16px;border-radius:var(--r-md);background:var(--paper)}
+.principles{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
+.principles li{padding:13px 16px;border-radius:var(--r-md);background:var(--paper)}
 .principles b{display:block;font-size:16px}
 .principles span{font:italic 400 17px/1.4 var(--serif);color:var(--ink2)}
-.gpt-flow{display:grid;gap:10px;margin-top:18px}
-.gpt-flow div{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center;padding:14px 16px;border-radius:var(--r-md);border:1.5px dashed var(--line)}
-.gpt-flow i{font-style:normal;font-weight:800;width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:14px}
+.gpt-flow{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:g}
+.gpt-flow li{counter-increment:g;display:grid;grid-template-columns:30px 1fr;gap:14px;align-items:start;padding:14px 16px;border-radius:var(--r-md);background:var(--paper);font-size:16px;color:var(--ink2)}
+.gpt-flow li::before{content:counter(g);font-weight:800;width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:14px}
+.gpt-flow b{color:var(--ink)}
 
-/* ---------- writing ---------- */
+/* writing */
 .writing{display:grid;grid-template-columns:1.1fr 1fr .8fr;gap:22px}
 @media (max-width:980px){.writing{grid-template-columns:1fr}}
 .col{background:var(--card);border-radius:var(--r-lg);padding:24px}
 .col h3{font-size:22px;letter-spacing:-.02em;margin:0 0 4px}
 .col > p{color:var(--mute);font-size:15px;margin:0 0 16px}
-.col .linklist a{font-size:15px;background:var(--paper)}
+.col .linklist a{font-size:15px}
 
-/* ---------- transperfect ---------- */
+/* transperfect */
 .tp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
 a.tpc{display:flex;flex-direction:column;gap:6px;background:var(--card);border-radius:var(--r-lg);padding:24px;text-decoration:none;color:var(--ink);border:1.5px solid transparent;transition:border-color .15s,transform .15s}
 a.tpc:hover{border-color:var(--blue);transform:translateY(-3px);color:var(--ink)}
@@ -283,23 +302,59 @@ a.tpc:hover{border-color:var(--blue);transform:translateY(-3px);color:var(--ink)
 .tpc p{margin:0 0 10px;color:var(--ink2);font-size:15px}
 .tpc .go{margin-top:auto;font-weight:700;font-size:15px;display:flex;align-items:center;gap:8px}
 
-/* ---------- skills ---------- */
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:28px 40px}
-.skills h3{font-size:16px;margin:0 0 10px}
-.skills ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
-.skills li{font-size:15px;padding:6px 12px;border-radius:99px;background:var(--card)}
+/* skills */
+.caps{border-top:2px solid var(--ink)}
+.cap-row{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.6fr) minmax(0,.8fr);gap:10px 40px;padding:26px 0;border-bottom:1px solid var(--line);align-items:start}
+@media (max-width:860px){.cap-row{grid-template-columns:1fr}}
+.cap-row h3{font-size:clamp(22px,2.4vw,28px);letter-spacing:-.03em;line-height:1.1;margin:0}
+.cap-row p{margin:0 0 8px;color:var(--ink);font-size:17px}
+.cap-row .list{color:var(--mute);font-size:15px;margin:0}
+.cap-row .see{font-size:14px;color:var(--mute)}
+.cap-row .see a{display:block;font-weight:600;font-size:15px;text-decoration:none;margin-top:4px}
+.cap-row .see a:hover{text-decoration:underline}
 
-/* ---------- contact ---------- */
+/* contact */
 .contact{padding:110px 0 80px}
-.contact-card{background:var(--ink);color:#fff;border-radius:34px;padding:clamp(28px,6vw,72px);display:grid;grid-template-columns:1.3fr 1fr;gap:28px 48px;align-items:end}
+.contact-card{background:var(--ink);color:#fff;border-radius:34px;padding:clamp(28px,6vw,64px);display:grid;grid-template-columns:1.2fr 1fr;gap:28px 48px;align-items:end}
 @media (max-width:860px){.contact-card{grid-template-columns:1fr}}
-.contact-card h2{font-size:clamp(38px,5vw,62px);line-height:.98;letter-spacing:-.045em;font-weight:900;margin:0}
-.contact-card p{color:#C8CBE0;font-size:18px;margin:0 0 22px}
+.contact-card h2{font-size:clamp(40px,6vw,72px);line-height:1;letter-spacing:-.045em;font-weight:900;margin:0 0 14px}
+.contact-card .addr{font-size:clamp(18px,2vw,22px);margin:0;color:#fff}
+.contact-card p{color:#C8CBE0;font-size:17px;margin:0 0 22px}
 .contact-card .btn{border-color:#fff;color:#fff}
 .contact-card .btn:hover{background:#fff;color:var(--ink)}
 .contact-card .btn.pri{background:var(--hl);border-color:var(--hl);color:var(--ink)}
 .contact-card .btn.pri:hover{background:#fff;border-color:#fff}
 footer{padding:0 0 40px;color:var(--mute);font-size:14px}
+
+
+/* funnel */
+.funnel{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 18px}
+@media (max-width:900px){.funnel{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.funnel{grid-template-columns:1fr}}
+.stage{background:var(--paper);border-radius:var(--r-md);padding:18px;display:flex;flex-direction:column;gap:8px;position:relative}
+.stage.gate{background:var(--ink);color:#fff}
+.stage .nm{font-size:14px;font-weight:700;color:var(--blue)}
+.stage.gate .nm{color:var(--hl)}
+.stage q{font:italic 500 20px/1.3 var(--serif);quotes:"\201C" "\201D"}
+.stage p{margin:0;font-size:15px;color:var(--ink2)}
+.stage.gate p{color:#C8CBE0}
+.stage .ms{margin-top:auto;padding-top:10px;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+.stage.gate .ms{border-color:rgba(255,255,255,.18);color:#C8CBE0}
+.stage .ms b{color:inherit;font-weight:700}
+.evid{display:grid;grid-template-columns:auto auto auto 1fr;gap:12px 32px;align-items:center;padding:20px 0 0}
+@media (max-width:700px){.evid{grid-template-columns:repeat(3,auto)}.evid p{grid-column:1/-1}}
+.evid div b{display:block;font-size:40px;line-height:1;font-weight:900;letter-spacing:-.04em;color:var(--blue)}
+.evid div span{font-size:14px;color:var(--mute)}
+.evid p{margin:0;font-size:15px;color:var(--ink2)}
+a.deck{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px 32px;align-items:center;margin-top:28px;padding:16px;border-radius:var(--r-lg);background:var(--paper);text-decoration:none;color:var(--ink);border:1.5px solid transparent;transition:border-color .15s}
+a.deck:hover{border-color:var(--blue);color:var(--ink)}
+a.deck img{border-radius:12px;box-shadow:0 1px 0 var(--line)}
+a.deck b{display:block;font-size:22px;letter-spacing:-.02em;line-height:1.2;margin-bottom:6px}
+a.deck span{color:var(--ink2);font-size:16px}
+a.deck .go{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-weight:700;color:var(--blue)}
+@media (max-width:760px){a.deck{grid-template-columns:1fr}}
+.tpc img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;object-position:top;margin-bottom:12px;width:100%;box-shadow:0 1px 0 var(--line)}
+.tp{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))!important}
 
 /* lightbox */
 dialog.lb{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100vh;margin:0}
@@ -319,208 +374,154 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 <a class="brand" href="#top">Rrit Chakraborty</a>
 <ul>
 <li><a href="#work">Case studies</a></li>
-<li><a href="#microcopy">Microcopy</a></li>
-<li><a href="#channels">Channels</a></li>
-<li><a href="#systems">Systems</a></li>
-<li><a href="#writing">Writing</a></li>
-<li><a href="#now">TransPerfect</a></li>
+<li><a href="#push">Push notifications</a></li>
+<li><a href="#channels">Email and WhatsApp</a></li>
+<li><a href="#product">Product marketing</a></li>
+<li><a href="#voice">Brand voice</a></li>
+<li><a href="#writing">Long-form</a></li>
+<li><a href="#skills">Skills</a></li>
 </ul>
-<a class="mail" href="mailto:rrit.bkr@gmail.com">Email me</a>
+<a class="mail" href="mailto:rrit.bkr@gmail.com">Email</a>
 </div>
 </header>
 
 <main id="top">
 
-<!-- ================= HERO ================= -->
 <section class="hero">
 <div class="wrap hero-grid">
 <div>
-<h1>Copy that gets <del>read</del> <ins>acted on</ins>.</h1>
-<p class="lede">I'm <strong>Rrit Chakraborty</strong>, a content designer and strategist with 6 years across UX writing, content ecosystems, SEO/GEO content marketing and brand copy. I'm usually brought in early, to set the narrative before anything gets designed or shipped.</p>
-<ul class="proof">
-<li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="11" fill="#2B46E0"/><path d="m6.5 11.3 3 3 6-6.3" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>#1 non-brand Google ranking</b> for a compliance startup with Domain Authority 4, sitting right under the vendor's own docs.</span></li>
-<li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="11" fill="#2B46E0"/><path d="m6.5 11.3 3 3 6-6.3" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Featured in Google AI Overviews</b> for 5+ months after launch, by structuring content for how LLMs read.</span></li>
-<li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="11" fill="#2B46E0"/><path d="m6.5 11.3 3 3 6-6.3" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Tone systems and custom GPTs</b> that let a whole team write on-brand push, WhatsApp and in-app copy.</span></li>
-</ul>
+<h1>Rrit Chakraborty</h1>
+<p class="role">Content and digital marketing strategist</p>
+<p class="lede">6 years across quick commerce, B2B SaaS and global media tech. I plan and write content for search (SEO and GEO), CRM (push, WhatsApp, email), campaigns and in-app surfaces. Currently Content &amp; Story Specialist at TransPerfect, Bengaluru.</p>
 <div class="ctas">
-<a class="btn pri" href="#work">See the case studies</a>
-<a class="btn" href="mailto:rrit.bkr@gmail.com">rrit.bkr@gmail.com</a>
+<a class="btn pri" href="mailto:rrit.bkr@gmail.com">Email</a>
+<a class="btn" href="https://www.linkedin.com/in/rritchakraborty02121996/" target="_blank" rel="noopener">LinkedIn</a>
 </div>
 </div>
-
-<div class="demo" aria-labelledby="demo-h">
-<div class="demo-head"><h2 id="demo-h">Watch a push notification get rewritten</h2><span id="d-count">1 of 6</span></div>
-<div class="notif" aria-live="polite">
-<div class="ico" aria-hidden="true">pincode</div>
-<div>
-<div class="meta"><span>Pincode</span><span>now</span></div>
-<div class="ver before" id="d-before"><div class="t"><span class="line" id="d-bt"></span></div><div class="b"><span class="line" id="d-bb"></span></div></div>
-<div class="ver after" id="d-after" hidden><div class="t" id="d-at"></div><div class="b" id="d-ab"></div></div>
-</div>
-</div>
-<p class="why" id="d-why"><b>Before</b>Generic, could be any app. Tap rewrite.</p>
-<div class="demo-ctl">
-<button type="button" class="go" id="d-go">Rewrite it</button>
-<button type="button" class="nx" id="d-nx">Next example</button>
-</div>
-<p class="demo-src">Real before-and-after pairs from the push notification guide I wrote for Pincode.</p>
-</div>
+<aside class="results" aria-labelledby="res-h">
+<h2 id="res-h">Selected results</h2>
+<ol>
+<li><a href="#seo"><b>#1 non-brand Google result at Domain Authority 4</b><span>ComplyJet, long-tail SEO</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4v12M5 11l5 5 5-5"/></svg></a></li>
+<li><a href="#seo"><b>Cited in Google AI Overviews for 5+ months</b><span>ComplyJet, GEO</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4v12M5 11l5 5 5-5"/></svg></a></li>
+<li><a href="#perishables"><b>One freshness message across 5 channels</b><span>Pincode, perishables category</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4v12M5 11l5 5 5-5"/></svg></a></li>
+</ol>
+<p class="brands">Brands: <strong>Pincode (PhonePe), ComplyJet, Dunkin', Pitch N Hire, TransPerfect</strong></p>
+</aside>
 </div>
 </section>
 
-<!-- ================= CASE STUDIES ================= -->
-<section class="block" id="work" style="padding-top:40px">
+<!-- CASE STUDIES -->
+<section class="block" id="work" style="padding-top:64px">
 <div class="wrap">
-<div class="shead"><h2>Case studies</h2><p>Four projects, each told the way I'd walk a hiring team through it: the problem, my part in it, what shipped. Open "How I approached it" for the detail.</p></div>
+<div class="shead"><h2>Case studies</h2><p>Problem, role and outcome for each. Expand "Problem and approach" for the full detail.</p></div>
 
-<!-- CS1 -->
 <article class="cs" id="perishables">
 <div class="cs-top">
 <div>
-<span class="kind">Content ecosystem</span>
-<h3>One freshness story, from push notification to the box at your door</h3>
-<p class="hook">Fruit, vegetables, meat and dairy were the app's lowest-trust category. People couldn't tell where produce came from or how it was checked, and every surface said something different.</p>
+<span class="kind">Full-funnel content marketing</span>
+<h3>Perishables: one freshness message, from push notification to delivery box</h3>
+<p class="hook">Fruit, vegetables, meat and dairy had the lowest trust and highest drop-off in the Pincode app. Users couldn't see sourcing or quality checks, and each channel said something different.</p>
 </div>
 <div class="facts">
-<div class="fact"><h4>My role</h4><p>Mapped the whole perishables journey, set the story spine and its reasons to believe, wrote the copy for every touchpoint and directed design on how to express it.</p></div>
-<div class="fact"><h4>What shipped</h4><ul><li>Freshness-led push and WhatsApp messages</li><li>A trust-first landing page structure with repeatable modules</li><li>Six packaging lines for boxes and bags</li><li>QR stories that prove quality after delivery</li></ul></div>
+<div class="fact"><h4>My role</h4><p>Mapped the category's content across channels, set the core message and reasons to believe, wrote the copy for each touchpoint and briefed design.</p></div>
+<div class="fact"><h4>What shipped</h4><ul><li>Push and WhatsApp messages built on freshness proof points</li><li>A landing page structure with repeatable trust modules</li><li>Six packaging concepts for boxes and bags</li><li>A post-delivery QR story on how the produce was sourced</li></ul></div>
 </div>
 </div>
 
-<div class="journey">
-<div class="tabs" role="tablist" aria-label="Customer journey, in order">
-<button role="tab" id="t1" aria-controls="p1" aria-selected="true"><i>1</i>Push notification</button>
-<button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1"><i>2</i>Landing page</button>
-<button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1"><i>3</i>Packaging</button>
-<button role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1"><i>4</i>QR on the box</button>
+<div class="journey" id="journey">
+<p class="hintline"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h12M11 5l4 4-4 4"/></svg>Customer journey in 4 steps. Select a step, or use Next step.</p>
+<div class="stepper" role="tablist" aria-label="Customer journey">
+<button role="tab" data-name="Push notification" id="t1" aria-controls="p1" aria-selected="true"><span class="dot">1</span><span class="lg">Push notification</span><span class="sh">Push</span></button>
+<button role="tab" data-name="Landing page" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1"><span class="dot">2</span><span class="lg">Landing page</span><span class="sh">Page</span></button>
+<button role="tab" data-name="Packaging" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1"><span class="dot">3</span><span class="lg">Packaging</span><span class="sh">Box</span></button>
+<button role="tab" data-name="QR on the box" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1"><span class="dot">4</span><span class="lg">QR on the box</span><span class="sh">QR</span></button>
 </div>
+
 <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1">
-<div class="pt"><h5>Start with the reason to believe</h5><p>Each notification leads with one proof point people can check later: harvested at peak, never frozen, picked today, trusted brands.</p><ul><li>One RTB per message, never a stack of claims</li><li>Same language reused on the page and the box</li></ul></div>
-<div><img src="push-lockscreen.webp" width="684" height="1387" alt="Lock screen with four Pincode notifications: Fresh from farms near you, No freezer meat here, Picked today packed today, Fresh from trusted brands" style="width:min(100%,300px);margin:0 auto" loading="lazy"></div>
+<div class="pt"><h5>Lead with one proof point</h5><p>Each notification carries one claim the customer can check later: harvested at peak, never frozen, picked today, trusted brands.</p><ul><li>One reason to believe per message</li><li>The same wording reappears on the page and the box</li></ul></div>
+<div><img src="push-lockscreen.webp" width="684" height="1387" alt="Lock screen with four Pincode notifications: Fresh from farms near you, No freezer meat here, Picked today packed today, Fresh from trusted brands" style="width:min(100%,290px);margin:0 auto" loading="lazy"></div>
 </div>
+
 <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
-<div class="pt"><h5>A landing page you can scan in one scroll</h5><ul><li>Reframed the hierarchy around trust-first RTBs</li><li>Clear content verticals to structure the scroll</li><li>Repeatable RTB modules, like the quality checklist cards</li><li>Narrative sequencing for scannability</li><li>Standard microcopy patterns for quality cues</li></ul></div>
-<div><div class="phone-scroll"><div class="scr" tabindex="0" aria-label="Full perishables landing page, scrollable"><img src="perishables-lp.jpg" width="379" height="6323" alt="Full-length perishables landing page: The daily fresh market hero, trust strip, categories, quality checklist cards, farm origin cards and dairy brands" loading="lazy"></div></div><p class="scroll-hint">Scroll inside the phone to see the whole page</p></div>
+<div class="pt"><h5>A landing page built on trust modules</h5><ul><li>Hierarchy rebuilt around reasons to believe</li><li>Clear content sections to structure the scroll</li><li>Repeatable modules, like the quality checklist cards</li><li>Sequencing that works for skimmers</li><li>Standard microcopy for quality cues</li></ul></div>
+<div>
+<div class="device" id="lp-device">
+<div class="scr" tabindex="0" aria-label="Perishables landing page. Scroll to see the full page."><img src="perishables-lp.jpg" width="379" height="6323" alt="Full perishables landing page: The daily fresh market hero, trust strip, categories, quality checklist cards, farm origin cards and dairy brands" loading="lazy"></div>
+<div class="meter" aria-hidden="true"><i></i></div>
+<div class="cue" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v10M4 9l4 4 4-4"/></svg>Scroll inside the screen</div>
 </div>
+</div>
+</div>
+
 <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
-<div class="pt"><h5>Packaging that keeps talking after checkout</h5><p>Six concepts for boxes and bags, each with one line that turns the box into proof of freshness, or just a reason to smile.</p><p>Tap any box to read it up close.</p></div>
+<div class="pt"><h5>Packaging that carries the message home</h5><p>Six concepts for boxes and bags. Each has one line about freshness or the produce inside.</p></div>
+<div>
+<p class="hintline"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M10 2h4v4M6 14H2v-4M14 2 9 7M2 14l5-5"/></svg>Select a box to enlarge it</p>
 <div class="boxes">
-<figure><button class="zoom" data-cap="Packaging: nutrition panel on a cucumber box"><img src="box-cucumber.jpg" width="555" height="720" alt="Cucumber box with a per-serving nutrition panel" loading="lazy"></button></figure>
-<figure><button class="zoom" data-cap="Packaging: Even the bees want first dibs"><img src="box-bees.jpg" width="705" height="540" alt="Box reading Even the bees want first dibs" loading="lazy"></button></figure>
-<figure><button class="zoom" data-cap="Packaging: In Himachal, wonky apples become wine"><img src="box-wine.jpg" width="861" height="501" alt="Box reading In Himachal, wonky apples become wine" loading="lazy"></button></figure>
-<figure><button class="zoom" data-cap="Packaging: French fries aren't French. They're Belgian. And they're delicious."><img src="box-fries.jpg" width="729" height="531" alt="Box reading French fries aren't French. They're Belgian. And they're delicious." loading="lazy"></button></figure>
-<figure><button class="zoom" data-cap="Packaging sticker: Peel me for a whiff of freshness"><img src="box-orange.jpg" width="594" height="636" alt="Orange sticker reading Peel me for a whiff of freshness" loading="lazy"></button></figure>
-<figure><button class="zoom" data-cap="Packaging: Peek here for a FRESHER perspective"><img src="box-fresher.jpg" width="729" height="582" alt="Box with a window reading Peek here for a fresher perspective" loading="lazy"></button></figure>
+<button class="zoom" data-cap="Cucumber box with a nutrition panel"><img src="box-cucumber.jpg" width="555" height="720" alt="Cucumber box with a per-serving nutrition panel" loading="lazy"></button>
+<button class="zoom" data-cap="Even the bees want first dibs"><img src="box-bees.jpg" width="705" height="540" alt="Box reading Even the bees want first dibs" loading="lazy"></button>
+<button class="zoom" data-cap="In Himachal, wonky apples become wine"><img src="box-wine.jpg" width="861" height="501" alt="Box reading In Himachal, wonky apples become wine" loading="lazy"></button>
+<button class="zoom" data-cap="French fries aren't French. They're Belgian. And they're delicious."><img src="box-fries.jpg" width="729" height="531" alt="Box reading French fries aren't French. They're Belgian. And they're delicious." loading="lazy"></button>
+<button class="zoom" data-cap="Peel me for a whiff of freshness"><img src="box-orange.jpg" width="594" height="636" alt="Orange sticker reading Peel me for a whiff of freshness" loading="lazy"></button>
+<button class="zoom" data-cap="Peek here for a fresher perspective"><img src="box-fresher.jpg" width="729" height="582" alt="Box with a window reading Peek here for a fresher perspective" loading="lazy"></button>
 </div>
 </div>
+</div>
+
 <div class="panel" role="tabpanel" id="p4" aria-labelledby="t4" hidden>
-<div class="pt"><h5>Proof, one scan away</h5><p>The QR on the box opens a three-step story for that exact fruit: where it was picked, how it was graded, how it reached the store.</p><ul><li>Picked from distant orchards</li><li>Screened by specialists</li><li>Brought to select stores</li></ul></div>
-<div class="trio">
-<button class="zoom" data-cap="QR story, step 1: Picked from distant orchards"><img src="qr-1.webp" width="628" height="1281" alt="QR screen 1: Picked from distant orchards, only apples with over 90% red blush" loading="lazy"></button>
-<button class="zoom" data-cap="QR story, step 2: Screened by specialists"><img src="qr-2.webp" width="629" height="1281" alt="QR screen 2: Screened by specialists, tested 12 or more on the Brix scale" loading="lazy"></button>
-<button class="zoom" data-cap="QR story, step 3: Brought to select stores"><img src="qr-3.webp" width="630" height="1281" alt="QR screen 3: Brought to select stores, firmness-graded" loading="lazy"></button>
+<div class="pt"><h5>A QR story on the box</h5><p>Scanning the QR opens three story screens about that batch of produce.</p><ul><li>Picked from distant orchards</li><li>Screened by specialists</li><li>Brought to select stores</li></ul></div>
+<div>
+<div class="device story" id="story">
+<div class="screen">
+<div class="bars" aria-hidden="true"><span><i></i></span><span><i></i></span><span><i></i></span></div>
+<img class="on" src="story-1.jpg" width="548" height="1213" alt="Story screen 1: Picked from distant orchards. Only apples with over 90% red blush make it to the next step.">
+<img src="story-2.jpg" width="549" height="1213" alt="Story screen 2: Screened by specialists. Tested 12 or more on the Brix scale.">
+<img src="story-3.jpg" width="550" height="1213" alt="Story screen 3: Brought to select stores. Firmness-graded to 13 or more.">
+<button type="button" class="tap prev" aria-label="Previous story screen"></button>
+<button type="button" class="tap next" aria-label="Next story screen"></button>
+<button type="button" class="pp" aria-label="Pause"><svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><rect x="2" y="1" width="3.5" height="12" rx="1"/><rect x="8.5" y="1" width="3.5" height="12" rx="1"/></svg></button>
 </div>
+</div>
+<p class="story-help"><span><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 3 5 7l4 4"/></svg>Tap left to go back</span><span>Tap right to skip<svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m5 3 4 4-4 4"/></svg></span></p>
+</div>
+</div>
+
+<div class="jnav">
+<button type="button" id="j-prev" aria-label="Previous step" disabled><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg><span class="pl">Previous step</span></button>
+<span id="j-count">Step 1 of 4</span>
+<button type="button" class="nx" id="j-next"><span>Next step</span><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button>
 </div>
 </div>
 
 <details class="how">
-<summary>How I approached it <span class="pm" aria-hidden="true"></span></summary>
+<summary>Problem and approach <span class="pm" aria-hidden="true"></span></summary>
 <div class="in">
-<div><h5>The problem</h5><ul><li>Perishables is a low-trust, high-drop-off category: no clarity on sourcing, quality checks or freshness.</li><li>Messaging from push to homepage to landing page to delivery to post-purchase was disjointed.</li><li>New users needed instant, consistent reasons to believe and a familiar offline mental model.</li></ul></div>
-<div><h5>What I did</h5><ul><li>Mapped the full content ecosystem to find gaps across push, homepage, landing page, packaging, QR and WhatsApp.</li><li>Conceptualised a new-user homepage around the local-market arc ("Where to first?" greengrocer, butcher, bakery) and guided design on expressing it.</li><li>Drove creative direction for packaging lines, delivery bags and doorstep cues.</li><li>Scripted the QR redirect stories and built one cross-surface messaging system around the same freshness RTBs.</li></ul></div>
+<div><h5>Problem</h5><ul><li>Perishables was a low-trust, high-drop-off category, with no clarity on sourcing, quality checks or freshness.</li><li>Messaging across push, homepage, landing page, delivery and post-purchase was disconnected.</li><li>New users needed consistent reasons to believe and a familiar offline reference point.</li></ul></div>
+<div><h5>Approach</h5><ul><li>Audited the category's content across push, homepage, landing page, packaging, QR and WhatsApp to find gaps.</li><li>Planned a new-user homepage around a local-market structure (greengrocer, butcher, bakery) and briefed design on it.</li><li>Set the creative direction for packaging lines, delivery bags and doorstep cues.</li><li>Wrote the QR stories and one cross-channel messaging framework built on the same freshness proof points.</li></ul></div>
 </div>
 </details>
 </article>
 
-<!-- CS2 -->
-<article class="cs" id="categories">
-<div class="cs-top">
-<div>
-<span class="kind">Information architecture</span>
-<h3>An "All categories" page organised around how people actually shop</h3>
-<p class="hook">The old page was a flat, literal list, the same high-scroll, low-clarity grid every competitor used. I reorganised it around household moments and shopping intent.</p>
-</div>
-<div class="facts">
-<div class="fact"><h4>My role</h4><p>Defined the category logic and narratives, and partnered with design on the cue-based visual system that carries them.</p></div>
-<div class="fact"><h4>What shipped</h4><ul><li>Intent-led groups like "Your daily morning starters"</li><li>Bentos, curated grids and carousels instead of one long list</li><li>A category logic product and growth can extend for seasonal pivots</li></ul></div>
-</div>
-</div>
-<div class="cs2-grid">
-<div class="ba-wrap">
-<div class="ba" id="ba-cat" style="--pos:50%">
-<img src="cat-before.webp" width="648" height="1311" alt="Before: a flat grid of category tiles">
-<div class="after"><img id="ba-cat-after" src="cat-v2.webp" width="648" height="1311" alt="After: categories grouped by moment, like daily morning starters and weekly supplies"></div>
-<div class="bar"></div>
-<div class="knob" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="#171A30" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-5 5 5 5M14 6l5 5-5 5"/></svg></div>
-<span class="lab l">Before</span><span class="lab r" id="ba-cat-lab">After v2</span>
-<input type="range" min="0" max="100" value="50" aria-label="Drag to compare the old and new category page">
-</div>
-<div class="seg" role="group" aria-label="Choose which redesign to compare">
-<button type="button" aria-pressed="false" data-src="cat-v1.webp" data-lab="After v1">Compare v1</button>
-<button type="button" aria-pressed="true" data-src="cat-v2.webp" data-lab="After v2">Compare v2</button>
-</div>
-</div>
-<div>
-<p class="pull">"Your daily morning starters" tells you why a category exists. "Dairy, Bread &amp; Eggs" only tells you what's in it.</p>
-<p class="small">Drag the handle to compare. v1 introduced visual cues per category; v2 grouped them by the moment you'd shop for them.</p>
-</div>
-</div>
-<details class="how">
-<summary>How I approached it <span class="pm" aria-hidden="true"></span></summary>
-<div class="in">
-<div><h5>The problem</h5><ul><li>Category pages felt generic and literal.</li><li>Discovery was overwhelming: flat lists and inconsistent grouping.</li><li>Pages didn't match user mental models or shopping-intent states.</li></ul></div>
-<div><h5>What I did</h5><ul><li>Reframed categories around contextual household moments and category-specific organisation.</li><li>Built a cue-based visual system to replace long, uniform lists.</li><li>Wrote category narratives that signal purpose instead of plain labels.</li><li>Aligned intent, cue and grid structure with design to reduce cognitive load.</li></ul></div>
-</div>
-</details>
-</article>
-
-<!-- CS3 -->
-<article class="cs" id="campaign">
-<div class="cs-top">
-<div>
-<span class="kind">Campaign narrative</span>
-<h3>A Father's Day campaign that tells one joke-filled story, top to bottom</h3>
-<p class="hook">Campaigns usually broke apart between the homepage and the landing page. This one holds a single dad-joke narrative from the animated title bar to the very last line of the footer.</p>
-</div>
-<div class="facts">
-<div class="fact"><h4>My role</h4><p>Designed the story arc and tone system, wrote every header, banner and descriptor, and worked with legal on compliance and design on pacing.</p></div>
-<div class="fact"><h4>The rule I set</h4><p>Warm and witty, never cringey. Every joke is tied to the product it sits above.</p></div>
-</div>
-</div>
-<div class="bento">
-<figure class="a"><button class="zoom" data-cap="Homepage title bar: He gave us his best stories. It's your turn."><img src="camp-hp.webp" width="920" height="690" alt="Homepage title bar: Father's Day special, He gave us his best stories, It's your turn" loading="lazy"></button><figcaption>Homepage title bar</figcaption></figure>
-<figure class="b"><button class="zoom" data-cap="Landing page title bar: The man. The myth. The legend."><img src="camp-lp.webp" width="582" height="710" alt="Landing page title bar: The man. The myth. The legend." loading="lazy"></button><figcaption>Landing page</figcaption></figure>
-<figure class="c"><button class="zoom" data-cap="Section header: Want to hear a joke? I used to hate facial hair, but then it grew on me"><img src="camp-sh1.webp" width="687" height="533" alt="Section header joke about facial hair above grooming products" loading="lazy"></button><figcaption>Section header</figcaption></figure>
-<figure class="d"><button class="zoom" data-cap="Section header: Why don't eggs tell jokes? Because they'd crack each other up"><img src="camp-sh2.webp" width="687" height="533" alt="Section header egg joke above cook-for-him products" loading="lazy"></button><figcaption>Section header</figcaption></figure>
-<div class="stack c">
-<figure><button class="zoom" data-cap="Banner: Roop tera mastanaa, with unending life advice"><img src="camp-b1.webp" width="807" height="270" alt="Banner: Speakers for remixing Roop tera mastanaa with unending life advice" loading="lazy"></button></figure>
-<figure><button class="zoom" data-cap="Banner: Disco dancer, healthy bites to rock those leg kicks and spins"><img src="camp-b2.webp" width="807" height="294" alt="Banner: Healthy bites to rock those Disco Dancer leg kicks and spins" loading="lazy"></button></figure>
-</div>
-<figure class="d"><button class="zoom" data-cap="Footer: Last one, promise. I would tell you a construction joke, but I'm still working on it"><img src="camp-footer.webp" width="771" height="533" alt="Footer: Last one, promise. I would tell you a construction joke, but I'm still working on it" loading="lazy"></button><figcaption>Footer</figcaption></figure>
-</div>
-</article>
-
-<!-- CS4 -->
 <article class="cs" id="seo">
 <div class="cs-top">
 <div>
-<span class="kind">SEO &amp; GEO content strategy</span>
-<h3>Winning enterprise search for a startup with Domain Authority 4</h3>
-<p class="hook">ComplyJet entered a GRC market run by players with multi-million-dollar SEO budgets. Fighting them for broad terms meant zero visibility, so I went where they weren't looking.</p>
+<span class="kind">SEO and GEO</span>
+<h3>ComplyJet: long-tail SEO for a GRC startup at Domain Authority 4</h3>
+<p class="hook">Broad GRC keywords belonged to Vanta, Drata and Sprinto, with far larger SEO budgets. I targeted specific, high-intent questions they hadn't covered.</p>
 </div>
 <div class="facts">
-<div class="fact"><h4>My role</h4><p>Owned the strategy end to end: competitor gap analysis, intent mapping, keyword clustering, information architecture and the writing.</p></div>
-<div class="fact"><h4>Results</h4><ul><li>Domain Authority scaled within the first 60 days</li><li>#1 non-brand rankings, natively beneath official vendor documentation</li><li>AI Overview features still live 5+ months after deployment</li></ul></div>
+<div class="fact"><h4>My role</h4><p>Owned strategy and execution: competitor gap analysis, intent mapping, keyword clustering, information architecture and writing.</p></div>
+<div class="fact"><h4>Results</h4><ul><li>Domain Authority grew within the first 60 days</li><li>#1 non-brand rankings, directly below the vendor's own documentation</li><li>Articles cited in Google AI Overviews 5+ months after publishing</li></ul></div>
 </div>
 </div>
-<div class="big-stat"><b>#2</b><span>overall on Google for "Vanta's pen testing services", and #1 of everyone who isn't Vanta. Captured on 1 May 2026.</span></div>
-<button class="zoom" data-cap="Live search results: ComplyJet ranking directly under Vanta's own pages"><img src="serp-1.jpg" width="2000" height="1101" alt="Google results for Vanta's pen testing services and Vanta trust center, with ComplyJet ranking right below Vanta" loading="lazy"></button>
-<div class="cs-top" style="margin:40px 0 0">
-<div><h4 class="sub-h" style="font-size:26px">Built for AI search, not only Google's blue links</h4><p class="small" style="font-size:16px;color:var(--ink2)">Buyers now research software through conversational AI. I structured every article so LLMs can lift clean answers: direct definitions, QA blocks, comparison tables and headings that match the question being asked.</p></div>
-<div class="facts"><div class="fact"><h4>Read the articles that ranked</h4><ul class="linklist">
+<div class="big-stat"><b>#2</b><span>overall for "Vanta's pen testing services", and the top result not owned by Vanta. Captured 1 May 2026.</span></div>
+<button class="zoom" data-cap="Search results: ComplyJet ranking directly below Vanta's own pages"><img src="serp-1.jpg" width="2000" height="1101" alt="Google results for Vanta's pen testing services and Vanta trust center, with ComplyJet ranking directly below Vanta" loading="lazy"></button>
+<div class="split">
+<div><h4>Structured for AI search</h4><p>Buyers increasingly research software through AI assistants. Each article uses direct definitions, question-and-answer blocks, comparison tables and headings that match the query, so AI Overviews can quote it.</p></div>
+<div><ul class="linklist">
 <li><a href="https://www.complyjet.com/blog/vanta-trust-center" target="_blank" rel="noopener">Is the Vanta Trust Center worth it? <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 3h7v7M13 3 3 13"/></svg></a></li>
 <li><a href="https://www.complyjet.com/blog/vanta-pen-testing" target="_blank" rel="noopener">Vanta's pen testing services explained <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 3h7v7M13 3 3 13"/></svg></a></li>
-</ul></div></div>
+</ul></div>
 </div>
 <div class="aio">
 <button class="zoom" data-cap="AI Overview: PHI vs PCI vs PII"><img src="aio-1.jpg" width="1380" height="741" alt="Google AI Overview for PHI vs PCI vs PII citing ComplyJet" loading="lazy"></button>
@@ -529,28 +530,117 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 <button class="zoom" data-cap="AI Overview: GRC vs IRM"><img src="aio-4.jpg" width="1344" height="735" alt="Google AI Overview for GRC vs IRM citing ComplyJet" loading="lazy"></button>
 </div>
 <details class="how">
-<summary>How I approached it <span class="pm" aria-hidden="true"></span></summary>
+<summary>Problem and approach <span class="pm" aria-hidden="true"></span></summary>
 <div class="in">
-<div><h5>Granular friction mapping</h5><ul><li>Mapped the specific, unaddressed anxieties SaaS founders hit during compliance, instead of broad product comparisons.</li><li>Wrote definitive guides on hyper-specific infrastructure questions competitors had left undefended.</li><li>Positioned ComplyJet as the recommended answer inside high-intent informational searches.</li></ul></div>
-<div><h5>Structure for machines and people</h5><ul><li>Structured QA blocks for multi-layered compliance questions.</li><li>Syntax, headings and paragraph lengths matched to how LLMs parse text.</li><li>Clean lists, comparison tables and direct definitions for answer snippets.</li><li>Semantic topic clusters, internal linking loops and schema-ready H-tag architecture.</li></ul>
+<div><h5>Intent and gap mapping</h5><ul><li>Mapped the specific compliance questions SaaS founders search for, instead of broad product comparisons.</li><li>Audited Vanta, Drata, Sprinto and others to find low-difficulty, high-intent gaps.</li><li>Positioned ComplyJet as the recommended option within those informational searches.</li></ul></div>
+<div><h5>Structure and on-page</h5><ul><li>Question-and-answer blocks for multi-part compliance questions.</li><li>Heading, sentence and paragraph patterns that AI models parse cleanly.</li><li>Lists, comparison tables and definitions for answer snippets.</li><li>Topic clusters, internal linking, URL structure and schema-ready headings.</li></ul>
 <div class="tools"><span>Ahrefs</span><span>Semrush</span><span>Google Search Console</span><span>Google Analytics</span></div></div>
+</div>
+</details>
+</article>
+
+<article class="cs" id="funnel">
+<div class="cs-top">
+<div>
+<span class="kind">B2B content strategy</span>
+<h3>TransPerfect: one buyer funnel for Paybooks, GL TV and GL Live</h3>
+<p class="hook">Three portfolios sell to three different buyers. This strategy proposal sets out how one content funnel can turn their content into qualified pipeline.</p>
+</div>
+<div class="facts">
+<div class="fact"><h4>My role</h4><p>Interviewed subject-matter experts, researched competitors and wrote the strategy, from buyer profiles to the search, AEO and execution plans.</p></div>
+<div class="fact"><h4>What it covers</h4><ul><li>A four-stage funnel built on what each buyer is trying to get done</li><li>A qualifying step per portfolio, so Sales only gets real prospects</li><li>A buyer profile for each portfolio</li><li>Search and AEO plan, execution plan and a measure for each stage</li></ul></div>
+</div>
+</div>
+<div class="funnel" role="list" aria-label="Funnel stages, in order">
+<div class="stage" role="listitem"><span class="nm">1. Awareness</span><q>Is this a problem for us?</q><p>Scenario posts, polls, expert posts</p><span class="ms"><b>Measure:</b> interactions per post</span></div>
+<div class="stage" role="listitem"><span class="nm">2. Consideration</span><q>How should we solve it?</q><p>Search-led blogs, guides, one gated asset</p><span class="ms"><b>Measure:</b> clicks and downloads</span></div>
+<div class="stage gate" role="listitem"><span class="nm">3. Qualify</span><q>What would this look like for us?</q><p>Paybooks cost estimate, GL TV trial, GL Live event score</p><span class="ms"><b>Measure:</b> qualified leads, trials</span></div>
+<div class="stage" role="listitem"><span class="nm">4. Decision</span><q>Why you, and can we trust you?</q><p>FAQs, trust pages, IT guides, customer stories</p><span class="ms"><b>Measure:</b> calls, demos, proposals</span></div>
+</div>
+<div class="evid">
+<div><b>4</b><span>SMEs interviewed</span></div>
+<div><b>17</b><span>competitors researched</span></div>
+<div><b>3</b><span>portfolios, one funnel</span></div>
+<p>Every idea in the plan is backed by an SME insight and a competitor finding. Stages follow the Jobs To Be Done forces: push, pull, anxiety and habit.</p>
+</div>
+<a class="deck" href="content-strategy-deck.html"><img src="deck-cover.jpg" width="1440" height="900" alt="First slide of the content strategy deck: Turning content into a pipeline engine" loading="lazy"><div><b>Content strategy deck</b><span>16 slides: strategy, three buyer profiles, prospects, search and AEO, execution and appendix. Click through it like a presentation.</span><br><span class="go">Open the deck <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div></a>
+</article>
+
+<article class="cs" id="campaign">
+<div class="cs-top">
+<div>
+<span class="kind">Campaign</span>
+<h3>Father's Day: one campaign theme, homepage to footer</h3>
+<p class="hook">Topical campaigns usually lost their thread between the homepage and the landing page. This one kept a single theme, dad jokes, across every placement.</p>
+</div>
+<div class="facts">
+<div class="fact"><h4>My role</h4><p>Wrote the campaign arc and every header, banner and descriptor. Cleared copy with legal and set pacing and placement with design.</p></div>
+<div class="fact"><h4>Tone brief</h4><p>Warm and witty, not cringey. Each joke sits above a related product.</p></div>
+</div>
+</div>
+<p class="hintline"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M10 2h4v4M6 14H2v-4M14 2 9 7M2 14l5-5"/></svg>Select any image to enlarge it</p>
+<div class="bento">
+<figure class="a"><button class="zoom" data-cap="Homepage title bar: He gave us his best stories. It's your turn."><img src="camp-hp.webp" width="920" height="690" alt="Homepage title bar: Father's Day special, He gave us his best stories, It's your turn" loading="lazy"></button><figcaption>Homepage title bar</figcaption></figure>
+<figure class="b"><button class="zoom" data-cap="Landing page title bar: The man. The myth. The legend."><img src="camp-lp.webp" width="582" height="710" alt="Landing page title bar: The man. The myth. The legend." loading="lazy"></button><figcaption>Landing page title bar</figcaption></figure>
+<figure class="c"><button class="zoom" data-cap="Section header: I used to hate facial hair, but then it grew on me"><img src="camp-sh1.webp" width="687" height="533" alt="Section header joke about facial hair above grooming products" loading="lazy"></button><figcaption>Section header, grooming</figcaption></figure>
+<figure class="d"><button class="zoom" data-cap="Section header: Why don't eggs tell jokes? Because they'd crack each other up"><img src="camp-sh2.webp" width="687" height="533" alt="Section header egg joke above cook-for-him products" loading="lazy"></button><figcaption>Section header, cooking</figcaption></figure>
+<div class="stack c">
+<figure><button class="zoom" data-cap="Banner: Roop tera mastanaa, with unending life advice"><img src="camp-b1.webp" width="807" height="270" alt="Banner: Speakers for remixing Roop tera mastanaa with unending life advice" loading="lazy"></button></figure>
+<figure><button class="zoom" data-cap="Banner: Disco dancer, healthy bites for leg kicks and spins"><img src="camp-b2.webp" width="807" height="294" alt="Banner: Healthy bites to rock those Disco Dancer leg kicks and spins" loading="lazy"></button><figcaption>Landing page banners</figcaption></figure>
+</div>
+<figure class="d"><button class="zoom" data-cap="Footer: I would tell you a construction joke, but I'm still working on it"><img src="camp-footer.webp" width="771" height="533" alt="Footer: Last one, promise. I would tell you a construction joke, but I'm still working on it" loading="lazy"></button><figcaption>Landing page footer</figcaption></figure>
+</div>
+</article>
+
+<article class="cs" id="categories">
+<div class="cs-top">
+<div>
+<span class="kind">Category merchandising</span>
+<h3>"All categories" page: rebuilt for faster browsing</h3>
+<p class="hook">The old page was a flat grid of equal-weight, text-led tiles: the same long, low-clarity layout competitors used.</p>
+</div>
+<div class="facts">
+<div class="fact"><h4>My role</h4><p>Defined the category grouping and naming, and worked with design on the visual system.</p></div>
+<div class="fact"><h4>What shipped</h4><ul><li>A bento grid where product imagery identifies each category</li><li>Quick-access tabs for the most-used categories</li><li>Grouping logic that product and growth teams can extend for seasonal changes</li></ul></div>
+</div>
+</div>
+<div class="cs2-grid">
+<div class="ba-wrap">
+<span class="ba-hint"><svg width="20" height="20" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 6-5 5 5 5M15 6l5 5-5 5"/></svg>Drag the handle to compare</span>
+<div class="ba" style="--pos:50%">
+<img src="cat-before.webp" width="648" height="1311" alt="Before: a flat grid of category tiles">
+<div class="after"><img src="cat-v1.webp" width="648" height="1311" alt="After: a bento grid of categories with product imagery and quick-access tabs"></div>
+<div class="bar"></div>
+<div class="knob" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 22 22" fill="none" stroke="#171A30" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m7 6-5 5 5 5M15 6l5 5-5 5"/></svg></div>
+<span class="lab l">Before</span><span class="lab r">After</span>
+<input type="range" min="0" max="100" value="50" aria-label="Compare the old and new category page">
+</div>
+</div>
+<div class="compare">
+<div><b>Before</b><p>Equal-weight tiles with long text labels. Every category competes for attention, so the page reads as one long list.</p></div>
+<div><b>After</b><p>Tile sizes and product imagery set the order. Tabs at the top cover Fresh, Pharma, Cleaning, Treats and Flowers.</p></div>
+</div>
+</div>
+<details class="how">
+<summary>Problem and approach <span class="pm" aria-hidden="true"></span></summary>
+<div class="in">
+<div><h5>Problem</h5><ul><li>Category pages were generic and literal.</li><li>Flat lists and inconsistent grouping made discovery hard.</li><li>The structure didn't match how people shop.</li></ul></div>
+<div><h5>Approach</h5><ul><li>Regrouped categories around household needs and how each category is shopped.</li><li>Replaced long, uniform lists with a bento grid, curated rows and carousels.</li><li>Matched each group's label, imagery and grid size to reduce scanning effort.</li></ul></div>
 </div>
 </details>
 </article>
 </div>
 </section>
 
-<!-- ================= MICROCOPY ================= -->
-<section class="block dark" id="microcopy" style="padding-bottom:96px">
+<section class="block dark" id="push" style="padding-bottom:96px">
 <div class="wrap">
-<div class="shead"><h2>Microcopy, up close</h2><p>The smallest surfaces get read the most. Here are 40 of the push notifications I wrote, set as live text so you can read every line, plus the empty states that replaced dead ends.</p></div>
+<div class="shead"><h2>Push notifications</h2><p>40 notifications I wrote for Pincode, as live text. Filter by type.</p></div>
 <div class="chips" role="group" aria-label="Filter notifications by type" id="chips"></div>
 <div class="wall clamp" id="wall"></div>
 <button type="button" class="more show" id="more">Show all 40 notifications</button>
 <p class="wall-note" id="wall-note"></p>
-
-<div class="empties" aria-labelledby="es-h">
-<div style="grid-column:1/-1;margin-bottom:6px"><h3 class="sub-h" id="es-h">Empty and error states, with a bit of relief</h3><p class="sub-p">Functional messages became reassurance: say what happened, give the next step, and never waste the person's time with a joke that doesn't help.</p></div>
+<div class="empties">
+<div style="grid-column:1/-1;margin-bottom:6px"><h3 class="sub-h">Empty and error states</h3><p class="sub-p">In-app messages rewritten to say what happened and what to do next, in the brand's voice.</p></div>
 <figure><button class="zoom" data-cap="Empty state: Lost without directions"><img src="empty-1.webp" width="594" height="1222" alt="Address screen: Lost without directions. Tell us where to send the goodies." loading="lazy"></button><figcaption><b>Lost without directions</b><span>No saved address</span></figcaption></figure>
 <figure><button class="zoom" data-cap="Error state: Search party deployed... came back empty-handed"><img src="empty-2.webp" width="594" height="1222" alt="Search screen: Search party deployed... came back empty-handed, with a Retry button" loading="lazy"></button><figcaption><b>Search party deployed…</b><span>No search results</span></figcaption></figure>
 <figure><button class="zoom" data-cap="Empty state: We haven't moved in yet"><img src="empty-3.webp" width="594" height="1222" alt="Location screen: We haven't moved in yet. But you'll be the first to know when we do." loading="lazy"></button><figcaption><b>We haven't moved in yet</b><span>Area not serviceable</span></figcaption></figure>
@@ -559,49 +649,55 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 </div>
 </section>
 
-<!-- ================= SMALL WINS ================= -->
-<section class="block" id="wins">
+<section class="block" id="retention">
 <div class="wrap">
-<div class="shead"><h2>Small surfaces, real lift</h2><p>Redesigns where the fix was structure and story, not more words. Drag to compare.</p></div>
+<div class="shead"><h2>Retention and merchandising</h2><p>In-app and in-box touchpoints reworked for engagement and referrals.</p></div>
 <div class="wins">
 <article class="win">
-<div><h3>Section headers that became experiences</h3><p>Static header space turned into themed micro-experiences: a Teacher's Day "surprise test" where the products are the answers, and a Spotify-style "Healthy Mixtape". No interactivity needed.</p></div>
+<div><h3>Themed section headers</h3><p>Static header space used for seasonal themes: a Teacher's Day "surprise test" where the products are the answer options, and a "Healthy Mixtape" styled as playlist cards.</p></div>
+<div class="ba-wrap">
+<span class="ba-hint"><svg width="20" height="20" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 6-5 5 5 5M15 6l5 5-5 5"/></svg>Drag the handle to compare</span>
 <div class="ba" style="--pos:50%">
 <img src="sh-before.webp" width="648" height="1331" alt="Before: plain festival banners above product grids" loading="lazy">
 <div class="after"><img src="sh-now.webp" width="648" height="1331" alt="After: Healthy Mixtape playlist cards and a Teacher's Day surprise test header" loading="lazy"></div>
-<div class="bar"></div><div class="knob" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="#171A30" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-5 5 5 5M14 6l5 5-5 5"/></svg></div>
-<span class="lab l">Before</span><span class="lab r">Now</span>
-<input type="range" min="0" max="100" value="50" aria-label="Drag to compare old and new section headers">
+<div class="bar"></div><div class="knob" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 22 22" fill="none" stroke="#171A30" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m7 6-5 5 5 5M15 6l5 5-5 5"/></svg></div>
+<span class="lab l">Before</span><span class="lab r">After</span>
+<input type="range" min="0" max="100" value="50" aria-label="Compare old and new section headers">
+</div>
 </div>
 </article>
 <article class="win">
-<div><h3>Refer &amp; Earn that shows instead of tells</h3><p>A copy-dense page became a gift: one card, one clear offer, one strong call to action. Built with CRM and growth on rewards logic and exposure frequency.</p></div>
+<div><h3>Refer and Earn</h3><p>A text-heavy referral page redesigned as a single gift card with one offer and one call to action. Rewards logic and exposure frequency set with CRM and growth.</p></div>
+<div class="ba-wrap">
+<span class="ba-hint"><svg width="20" height="20" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 6-5 5 5 5M15 6l5 5-5 5"/></svg>Drag the handle to compare</span>
 <div class="ba" style="--pos:50%">
 <img src="refer-before.webp" width="666" height="1364" alt="Before: Refer and Earn page with a QR code and three paragraphs of steps" loading="lazy">
 <div class="after"><img src="refer-now.webp" width="666" height="1364" alt="After: gift-card styled Refer and Earn page with a single Send an invite button" loading="lazy"></div>
-<div class="bar"></div><div class="knob" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="#171A30" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-5 5 5 5M14 6l5 5-5 5"/></svg></div>
-<span class="lab l">Before</span><span class="lab r">Now</span>
-<input type="range" min="0" max="100" value="50" aria-label="Drag to compare old and new Refer and Earn page">
+<div class="bar"></div><div class="knob" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 22 22" fill="none" stroke="#171A30" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m7 6-5 5 5 5M15 6l5 5-5 5"/></svg></div>
+<span class="lab l">Before</span><span class="lab r">After</span>
+<input type="range" min="0" max="100" value="50" aria-label="Compare old and new Refer and Earn page">
+</div>
 </div>
 </article>
 <article class="win wide">
-<div><h3>A value insert people keep</h3><p>A postcard in every order: an illustrated partner shopkeeper on the front, and on the back a letter that explains the local-store-first idea in four lines, with a QR to download the app.</p><p class="small" style="margin-top:12px">Worked end to end with marketing on messaging, layout direction and placement.</p></div>
+<div><h3>Order insert postcard</h3><p>A postcard in each order. The front shows a partner store owner; the back explains the local-store model in four lines and links to the app with a QR code.</p><p class="small" style="margin-top:12px">Messaging, layout direction and placement with marketing.</p></div>
 <div class="pc">
-<button class="zoom" data-cap="Postcard front: partner shopkeeper illustration"><img src="postcard-front.jpg" width="912" height="1392" alt="Postcard front: a hand holding a phone showing a local store owner handing over a Pincode bag" loading="lazy"></button>
-<button class="zoom" data-cap="Postcard back: Dear neighbour letter"><img src="postcard-back.jpg" width="1400" height="939" alt="Postcard back: Dear neighbour, We're Pincode, your 10-minute delivery app, powered by the stores you already know and love" loading="lazy"></button>
+<button class="zoom" data-cap="Postcard front"><img src="postcard-front.jpg" width="912" height="1392" alt="Postcard front: a hand holding a phone showing a local store owner handing over a Pincode bag" loading="lazy"></button>
+<button class="zoom" data-cap="Postcard back"><img src="postcard-back.jpg" width="1400" height="939" alt="Postcard back: Dear neighbour, We're Pincode, your 10-minute delivery app, powered by the stores you already know and love" loading="lazy"></button>
 </div>
 </article>
 </div>
 </div>
 </section>
 
-<!-- ================= CHANNELS ================= -->
 <section class="block" id="channels">
 <div class="wrap">
-<div class="shead"><h2>Across channels</h2><p>Emailers and WhatsApp creatives where I drove the visual idea along with the words: layout, rhythm and imagery cues.</p></div>
-<div class="carousel">
-<div class="car-ctl"><button type="button" id="car-prev" aria-label="Previous emailer"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3 5 9l6 6"/></svg></button><button type="button" id="car-next" aria-label="Next emailer"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m7 3 6 6-6 6"/></svg></button></div>
-<div class="track" id="track" tabindex="0" aria-label="Dunkin' emailers, scroll sideways">
+<div class="shead"><h2>Email and WhatsApp</h2><p>Campaign emailers for Dunkin' and WhatsApp creatives for Pincode. Copy and visual direction.</p></div>
+<div class="car-bar">
+<p><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h12M11 5l4 4-4 4"/></svg>6 emailers. Use the arrows or scroll sideways.</p>
+<div class="car-ctl"><button type="button" id="car-prev" aria-label="Previous emailer" disabled><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3 5 9l6 6"/></svg></button><button type="button" id="car-next" aria-label="Next emailer"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m7 3 6 6-6 6"/></svg></button></div>
+</div>
+<div class="track" id="track" tabindex="0" aria-label="Dunkin' emailers">
 <figure><button class="zoom" data-cap="Dunkin' x Kozy Beats: Matcha Drop Party"><img src="email-1.webp" width="960" height="1200" alt="Emailer: Matcha Drop Party, free entry" loading="lazy"></button><figcaption>Matcha Drop Party</figcaption></figure>
 <figure><button class="zoom" data-cap="Dunkin': Your next matcha moment is on us"><img src="email-2.webp" width="958" height="1384" alt="Emailer: Your next matcha moment is on us" loading="lazy"></button><figcaption>Matcha loyalty offer</figcaption></figure>
 <figure><button class="zoom" data-cap="Dunkin': Father's Day gift bundle"><img src="email-3.webp" width="957" height="1391" alt="Emailer: Father's Day gift bundle" loading="lazy"></button><figcaption>Father's Day bundle</figcaption></figure>
@@ -609,9 +705,8 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 <figure><button class="zoom" data-cap="Dunkin': Celebrate Philippines National Day with us"><img src="email-5.webp" width="966" height="1391" alt="Emailer: Celebrate Philippines National Day with us" loading="lazy"></button><figcaption>Philippines National Day</figcaption></figure>
 <figure><button class="zoom" data-cap="Dunkin': Catch them before it's too late"><img src="email-6.webp" width="958" height="1390" alt="Emailer: Catch them before it's too late, Mini Monster mystery box" loading="lazy"></button><figcaption>Mini Monster mystery box</figcaption></figure>
 </div>
-</div>
 <div class="ch-row">
-<div><h3 class="sub-h">WhatsApp creatives</h3><p style="color:var(--ink2);margin:0">One idea per creative, readable in the time it takes to scroll past it. Built as part of flows that run push to WhatsApp to landing page.</p></div>
+<div><h3>WhatsApp creatives</h3><p>One message per creative, readable at a glance. Part of push-to-WhatsApp-to-landing-page flows.</p></div>
 <div class="wa">
 <button class="zoom" data-cap="WhatsApp: All items in all sizes"><img src="wa-1.webp" width="1043" height="579" alt="WhatsApp creative: All items in all sizes, single serve, family pack" loading="lazy"></button>
 <button class="zoom" data-cap="WhatsApp: Fresh from your trusted local stores"><img src="wa-2.webp" width="1022" height="581" alt="WhatsApp creative: Fresh from your trusted local stores" loading="lazy"></button>
@@ -622,58 +717,70 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 </div>
 </section>
 
-<!-- ================= SYSTEMS ================= -->
-<section class="block" id="systems">
+<section class="block" id="product">
 <div class="wrap">
-<div class="shead"><h2>Systems that scale my voice</h2><p>Good copy shouldn't depend on one writer. These made it repeatable across a team, a dozen categories and every channel.</p></div>
+<div class="shead"><h2>B2B product marketing</h2><p>Product pages and a sponsorship concept for TransPerfect Paybooks, the company's Employer of Record brand.</p></div>
+<div class="tp">
+<a class="tpc" href="employee-lifecycle-management.html"><img src="eor-lifecycle.jpg" width="1440" height="900" alt="" loading="lazy"><span class="k">Web / module page</span><h3>EOR employee lifecycle</h3><p>Positioning and page structure for managing employees from joining to exit.</p><span class="go">Open the page <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+<a class="tpc" href="labor-compliance-management.html"><img src="eor-compliance.jpg" width="1440" height="900" alt="" loading="lazy"><span class="k">Web / module page</span><h3>EOR labor compliance</h3><p>Statutory deductions, filings and labour law changes, explained for HR buyers.</p><span class="go">Open the page <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+<a class="tpc" href="payroll-processing.html"><img src="eor-payroll.jpg" width="1440" height="900" alt="" loading="lazy"><span class="k">Web / module page</span><h3>EOR payroll processing</h3><p>Payroll from input collection to payslip, in plain language.</p><span class="go">Open the page <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+<a class="tpc" href="San-Juan-Bowl-Idea-Book.pdf"><img src="idea-cover.jpg" width="935" height="780" alt="" loading="lazy"><span class="k">Sponsorship idea book (PDF)</span><h3>Paybooks × San Juan Bowl</h3><p>18 activation ideas for TransPerfect's college football bowl game in Puerto Rico, mapped to the fan's game day.</p><span class="go">Open the PDF <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+</div>
+</div>
+</section>
+
+<section class="block" id="voice">
+<div class="wrap">
+<div class="shead"><h2>Brand voice at scale</h2><p>A tone guide and custom GPTs so the team could produce on-brand push, WhatsApp and banner copy across categories.</p></div>
 <div class="sys">
 <article class="win">
-<div><h3>Tonality guide &amp; example bank</h3><p>A persona, audience cohorts, content pillars, a litmus test and bad-versus-good examples for every message type, so anyone could write like the brand.</p></div>
-<div class="tablet-scroll"><div class="scr" tabindex="0" aria-label="Tone guide excerpt, scrollable"><img src="tone-guide.jpg" width="574" height="5942" alt="Tone guide pages: The Pincode persona, key differentiators, audience cohorts, three content pillars, content litmus test, content ecosystem and bad and good push and WhatsApp examples" loading="lazy"></div></div>
-<p class="small" style="text-align:center;margin-top:-8px">Scroll the guide</p>
-<div><h4 style="margin:6px 0 0;font-size:16px">The five content takeaways</h4>
+<div><h3>Tone guide and example bank</h3><p>Brand persona, audience cohorts, content pillars, a content checklist, and bad and good examples for each message type.</p></div>
+<div class="device tablet" id="tg-device">
+<div class="scr" tabindex="0" aria-label="Tone guide excerpt. Scroll to read."><img src="tone-guide.jpg" width="574" height="5942" alt="Tone guide pages: The Pincode persona, key differentiators, audience cohorts, content pillars, content checklist, content ecosystem and bad and good push and WhatsApp examples" loading="lazy"></div>
+<div class="meter" aria-hidden="true"><i></i></div>
+<div class="cue" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v10M4 9l4 4 4-4"/></svg>Scroll inside the screen</div>
+</div>
+<div><h4 style="margin:4px 0 0;font-size:16px">The five content rules</h4>
 <ul class="principles">
 <li><b>Be instantly clear</b><span>If India 2 hesitates, rewrite. No fluff, no guesswork.</span></li>
 <li><b>Lead with the benefit</b><span>Why should they care? Say it upfront.</span></li>
 <li><b>Engaging, never extra</b><span>Effortless for India 1 Alpha, efficient for India 1.</span></li>
 <li><b>Trust over hype</b><span>No gimmicks. Reliable, credible, straight-up.</span></li>
-<li><b>Drive instant action</b><span>Less thinking, more tapping. Make it seamless.</span></li>
+<li><b>Drive instant action</b><span>Less thinking, more tapping.</span></li>
 </ul></div>
 </article>
 <article class="win">
-<div><h3>Custom GPTs for on-brand copy</h3><p>Prompt frameworks that generate tonally correct copy at scale, with the guide's rules built in as guardrails.</p></div>
-<div class="gpt-flow" aria-label="How the GPTs work, in order">
-<div><i>1</i><span><b>Pick the surface.</b> Push titles and bodies, WhatsApp messages, banner headers, carousel headers.</span></div>
-<div><i>2</i><span><b>Pick the category.</b> Separate versions for fruit and veg, pharma, snacks, breakfast, beauty and home.</span></div>
-<div><i>3</i><span><b>Add the context.</b> Cohort, timing and the reason to believe the message needs.</span></div>
-<div><i>4</i><span><b>Get guarded output.</b> Tone, brevity, benefit-first framing, emoji limits, consistent offer phrasing and no repeats across surfaces.</span></div>
-</div>
-<p class="small">The demo video of the GPTs in action is in my <a href="https://www.figma.com/deck/xRQNkQpZqfXkbH16RUFEcJ/Portfolio---Rrit-Chakraborty" target="_blank" rel="noopener">Figma portfolio deck</a>.</p>
+<div><h3>Custom GPTs for on-brand copy</h3><p>Prompt frameworks that generate copy within the tone guide's rules.</p></div>
+<ol class="gpt-flow">
+<li><span><b>Choose the format:</b> push title and body, WhatsApp message, banner header and subheader, or carousel header.</span></li>
+<li><span><b>Choose the category:</b> fruit and veg, pharma, snacks, breakfast, beauty or home, each with its own version.</span></li>
+<li><span><b>Add context:</b> cohort, timing and the reason to believe the message needs.</span></li>
+<li><span><b>Output within guardrails:</b> tone, length, benefit first, emoji limits, consistent offer wording and no repeats across channels.</span></li>
+</ol>
 </article>
 </div>
 </div>
 </section>
 
-<!-- ================= WRITING ================= -->
 <section class="block" id="writing">
 <div class="wrap">
-<div class="shead"><h2>Long-form writing</h2><p>Compliance deep-dives, documentation and news: the same discipline of clear structure, in formal, functional and brand-forward registers.</p></div>
+<div class="shead"><h2>Long-form content</h2><p>B2B compliance blogs, news articles and technical documentation.</p></div>
 <div class="writing">
 <div class="col">
 <h3>B2B compliance blogs</h3>
-<p>ComplyJet. Topical authority built with H-tag hierarchy, metadata and strict internal linking.</p>
+<p>ComplyJet. Topic clusters with structured headings, metadata and internal linking.</p>
 <ul class="linklist">
 <li><a href="https://www.complyjet.com/blog/soc-2-controls" target="_blank" rel="noopener">SOC 2 controls list: the complete founder's guide <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 3h7v7M13 3 3 13"/></svg></a></li>
 <li><a href="https://www.complyjet.com/blog/gdpr-compliance" target="_blank" rel="noopener">2026 GDPR compliance for US startups <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 3h7v7M13 3 3 13"/></svg></a></li>
 <li><a href="https://www.complyjet.com/blog/iso-27001-internal-audit" target="_blank" rel="noopener">ISO 27001 internal audit for startups <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 3h7v7M13 3 3 13"/></svg></a></li>
-<li><a href="https://www.complyjet.com/blog/phi-pci-pii-compliance" target="_blank" rel="noopener">PHI vs PCI vs PII: getting compliance scope right <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 3h7v7M13 3 3 13"/></svg></a></li>
+<li><a href="https://www.complyjet.com/blog/phi-pci-pii-compliance" target="_blank" rel="noopener">PHI vs PCI vs PII: compliance scope <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 3h7v7M13 3 3 13"/></svg></a></li>
 <li><a href="https://www.complyjet.com/blog/grc-vs-irm" target="_blank" rel="noopener">GRC vs IRM: enterprise risk architecture <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 3h7v7M13 3 3 13"/></svg></a></li>
 <li><a href="https://www.complyjet.com/blog/tprm-lifecycle" target="_blank" rel="noopener">Third-party risk management lifecycle <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 3h7v7M13 3 3 13"/></svg></a></li>
 </ul>
 </div>
 <div class="col">
 <h3>News articles</h3>
-<p>Editorial pieces on infrastructure, policy, energy and labour.</p>
+<p>Infrastructure, policy, energy and labour.</p>
 <ul class="linklist">
 <li><a href="https://docs.google.com/document/d/1CZ_1JosiX7vho0J2LNqfNXNHS2mGsGImVu0OSdlORsU/edit" target="_blank" rel="noopener">Fires ravage Los Angeles <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 3h7v7M13 3 3 13"/></svg></a></li>
 <li><a href="https://docs.google.com/document/d/1d6k-qE2LYrknnl274tm0F-mq8oE3z2yc-Raj3GzRcNs/edit" target="_blank" rel="noopener">10 workplace developments to expect under Trump <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 3h7v7M13 3 3 13"/></svg></a></li>
@@ -687,55 +794,43 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 </div>
 <div class="col">
 <h3>Technical documentation</h3>
-<p>Long-form software help with structured information architecture.</p>
+<p>Software help content with structured information architecture.</p>
 <ul class="linklist">
-<li><a href="https://docs.google.com/document/d/1UXqb9rh1s5-kC5ukletO6LrmhqbODZtB-8o4X6CabgQ/edit" target="_blank" rel="noopener">Pitch N Hire ATS: help manual <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 3h7v7M13 3 3 13"/></svg></a></li>
+<li><a href="https://docs.google.com/document/d/1UXqb9rh1s5-kC5ukletO6LrmhqbODZtB-8o4X6CabgQ/edit" target="_blank" rel="noopener">Pitch N Hire ATS help manual <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 3h7v7M13 3 3 13"/></svg></a></li>
 </ul>
 </div>
 </div>
 </div>
 </section>
 
-<!-- ================= TRANSPERFECT ================= -->
-<section class="block" id="now">
-<div class="wrap">
-<div class="shead"><h2>Now, at TransPerfect</h2><p>Content and digital marketing strategy for GLTV, GL Live, Paybooks and other headliner charters. Open any piece and click through it.</p></div>
-<div class="tp">
-<a class="tpc" href="content-strategy-deck.html"><span class="k">Interactive deck</span><h3>Content strategy for Paybooks, GL TV and GL Live</h3><p>Messaging, audience and channel strategy across three brands.</p><span class="go">Open the deck <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
-<a class="tpc" href="employee-lifecycle-management.html"><span class="k">Web / module page</span><h3>EOR employee lifecycle</h3><p>Product positioning, page structure and compliance-led copy, from hire to exit.</p><span class="go">Open the page <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
-<a class="tpc" href="labor-compliance-management.html"><span class="k">Web / module page</span><h3>EOR labor compliance</h3><p>Regulatory topics turned into clear, scannable B2B content.</p><span class="go">Open the page <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
-<a class="tpc" href="payroll-processing.html"><span class="k">Web / module page</span><h3>EOR payroll processing</h3><p>Technical payroll workflows explained in plain, conversion-ready language.</p><span class="go">Open the page <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
-<a class="tpc" href="San-Juan-Bowl-Idea-Book.pdf"><span class="k">Idea book (PDF)</span><h3>Paybooks × San Juan Bowl</h3><p>Campaign concepts and brand activation ideas for a sponsorship.</p><span class="go">Open the PDF <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
-</div>
-</div>
-</section>
 
-<!-- ================= SKILLS ================= -->
+
 <section class="block" id="skills">
 <div class="wrap">
-<div class="shead"><h2>What I bring</h2><p>The skills behind everything above.</p></div>
-<div class="skills">
-<div><h3>Content design &amp; UX writing</h3><ul><li>Microcopy</li><li>Empty &amp; error states</li><li>Content hierarchy</li><li>Information architecture</li><li>Tone systems</li></ul></div>
-<div><h3>Content strategy</h3><ul><li>Content ecosystems</li><li>Messaging &amp; positioning</li><li>Narrative arcs</li><li>Brand voice governance</li><li>Audience research</li></ul></div>
-<div><h3>Digital &amp; CRM</h3><ul><li>Push notifications</li><li>WhatsApp journeys</li><li>Emailers</li><li>Landing pages</li><li>Campaign concepts</li><li>Creative direction</li></ul></div>
-<div><h3>Search &amp; AI visibility</h3><ul><li>SEO</li><li>GEO / AI Overviews</li><li>Intent &amp; long-tail strategy</li><li>Keyword clustering</li><li>Ahrefs, Semrush, GSC, GA</li></ul></div>
-<div><h3>Long-form</h3><ul><li>B2B blogs</li><li>Technical documentation</li><li>News writing</li><li>Copywriting</li></ul></div>
-<div><h3>Ways of working</h3><ul><li>Custom GPTs &amp; prompt frameworks</li><li>Cross-functional execution</li><li>Legal &amp; stakeholder alignment</li></ul></div>
+<div class="shead"><h2>Skills</h2><p>What each area covers, and where to see it on this page.</p></div>
+<div class="caps">
+<div class="cap-row"><h3>Content marketing strategy</h3><div><p>Decide what each channel says, to whom, and in what order.</p><p class="list">Content ecosystems, B2B funnel strategy, messaging and positioning, audience and competitor research, campaign and editorial planning</p></div><div class="see">See it in<a href="#perishables">Perishables</a><a href="#funnel">TransPerfect buyer funnel</a></div></div>
+<div class="cap-row"><h3>SEO and GEO</h3><div><p>Rank for high-intent queries and get cited in AI answers.</p><p class="list">Competitor gap analysis, intent mapping, keyword clustering, on-page and technical SEO, AI Overview optimisation. Ahrefs, Semrush, Search Console, Analytics</p></div><div class="see">See it in<a href="#seo">ComplyJet</a><a href="#writing">B2B compliance blogs</a></div></div>
+<div class="cap-row"><h3>CRM and lifecycle</h3><div><p>Push, WhatsApp and email that drive opens and orders.</p><p class="list">Push notifications, WhatsApp journeys, emailers, cart and win-back nudges, referral programmes</p></div><div class="see">See it in<a href="#push">Push notifications</a><a href="#channels">Email and WhatsApp</a><a href="#retention">Refer and Earn</a></div></div>
+<div class="cap-row"><h3>Campaigns and brand</h3><div><p>One campaign idea, adapted for every placement, in a consistent brand voice.</p><p class="list">Campaign concepts, creative direction, brand voice and tone guides, packaging and print copy</p></div><div class="see">See it in<a href="#campaign">Father's Day</a><a href="#product">San Juan Bowl idea book</a><a href="#voice">Brand voice at scale</a></div></div>
+<div class="cap-row"><h3>Content design and UX writing</h3><div><p>Structure and microcopy for in-app surfaces and product pages.</p><p class="list">Information architecture, category merchandising, empty and error states, landing and product pages</p></div><div class="see">See it in<a href="#categories">All categories page</a><a href="#product">Paybooks product pages</a><a href="#push">Empty and error states</a></div></div>
+<div class="cap-row"><h3>AI content workflows</h3><div><p>Systems that let a team produce on-brand copy faster.</p><p class="list">Custom GPTs, prompt frameworks, copy guardrails</p></div><div class="see">See it in<a href="#voice">Custom GPTs</a></div></div>
 </div>
 </div>
 </section>
 
-<!-- ================= CONTACT ================= -->
 <section class="contact" id="contact">
 <div class="wrap">
 <div class="contact-card">
-<h2>Let's talk content, narrative, systems or anything in between.</h2>
 <div>
-<p>Based in Bengaluru. Open to senior content strategy, content design and content marketing roles.</p>
+<h2>Contact</h2>
+<p class="addr">rrit.bkr@gmail.com</p>
+</div>
+<div>
+<p>Bengaluru. Open to senior content marketing and content strategy roles.</p>
 <div class="ctas">
-<a class="btn pri" href="mailto:rrit.bkr@gmail.com">Email me</a>
+<a class="btn pri" href="mailto:rrit.bkr@gmail.com">Email</a>
 <a class="btn" href="https://www.linkedin.com/in/rritchakraborty02121996/" target="_blank" rel="noopener">LinkedIn</a>
-<a class="btn" href="https://www.figma.com/deck/xRQNkQpZqfXkbH16RUFEcJ/Portfolio---Rrit-Chakraborty" target="_blank" rel="noopener">Figma deck</a>
 </div>
 </div>
 </div>
@@ -754,74 +849,75 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 (function(){
 var $=function(s,c){return (c||document).querySelector(s)},$$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
 var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+var hasIO='IntersectionObserver' in window;
 
-/* nav state */
 var nav=$('#nav');
 addEventListener('scroll',function(){nav.classList.toggle('scrolled',scrollY>8)},{passive:true});
 var links=$$('.nav ul a'),secs=links.map(function(a){return $(a.getAttribute('href'))});
-if('IntersectionObserver' in window){
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var i=secs.indexOf(e.target);links.forEach(function(l,j){l.classList.toggle('on',j===i)})}})},{rootMargin:'-45% 0px -50% 0px'});
-  secs.forEach(function(s){s&&io.observe(s)});
-}
+if(hasIO){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var i=secs.indexOf(e.target);links.forEach(function(l,j){l.classList.toggle('on',j===i)})}})},{rootMargin:'-45% 0px -50% 0px'});secs.forEach(function(s){s&&io.observe(s)})}
 
-/* rewrite demo */
-var pairs=[
- {bt:'Have a sweet tooth? 🍰',bb:'Get biscuits and cakes at honest prices 😋',at:"That 'something sweet' feeling?",ab:"Don't fight it. Get cakes, ice creams & more in 10 mins.",why:['Lead with the benefit','Name the craving, then solve it. "Honest prices" is a claim nobody acts on.']},
- {bt:'Fast fresh...',bb:'... and at your doorstep in 10 mins 🛍️',at:'Out of groceries again?',ab:'Happens. Stock up faster than a store run - no hidden fees',why:['Be instantly clear','Start from the moment the reader is in, not a slogan they have to decode.']},
- {bt:'🎬 Movie Night?',bb:'Popcorn & coke delivered in 10 mins 🍿🥤',at:'🎬 Lights. Camera. Pause.',ab:'The action starts once the popcorn & Coke arrive - get in 10 mins 🍿🥤',why:['Engaging, never extra','Same offer, but it plays along with the plan instead of announcing it.']},
- {bt:"It's time to order again! 🚨🛒",bb:'Grab 25% off whatever you need. Stock up and savour the flavours!',at:'Hunger + empty fridge?',ab:'It never ends well. There’s still time - stock up in 10 mins',why:['Drive instant action','A win-back that gives a reason to open, not an instruction to buy.']},
- {bt:'You left something behind! 🛒',bb:'Complete your order now.',at:'₹20 away from savings 🎉',ab:'Shop ₹89+ to get free delivery in 10 mins - no hidden fees',why:['Trust over hype','Cart nudges work better as a useful fact than a guilt trip.']},
- {bt:'Fasting for Ramadan? 🌙',bb:"Don't worry, we've got snacks. Order now!",at:"🌙 Iftar's close, but we're closer!",ab:'Bringing juices, fruits, snacks & more in 10 mins',why:['Engaging, never extra','Respect the occasion: speak to the evening ritual, not the fast.']}
-];
-var di=0,busy=false,timers=[];
-var bEl=$('#d-before'),aEl=$('#d-after'),why=$('#d-why'),go=$('#d-go'),cnt=$('#d-count');
-function clear(){timers.forEach(clearTimeout);timers=[];busy=false}
-function show(i){
-  clear();var p=pairs[i];
-  $('#d-bt').textContent=p.bt;$('#d-bb').textContent=p.bb;
-  bEl.classList.remove('struck');aEl.hidden=true;$('#d-at').textContent='';$('#d-ab').textContent='';
-  why.innerHTML='<b>Before</b>Generic. Could be any app. Tap rewrite.';
-  go.textContent='Rewrite it';go.disabled=false;cnt.textContent=(i+1)+' of '+pairs.length;
-}
-function type(el,txt,done){
-  if(reduce){el.textContent=txt;done&&done();return}
-  var chars=Array.from(txt),k=0,c=document.createElement('span');c.className='caret';
-  el.textContent='';el.appendChild(c);
-  (function step(){if(k<chars.length){c.insertAdjacentText('beforebegin',chars[k++]);timers.push(setTimeout(step,22))}else{c.remove();done&&done()}})();
-}
-function rewrite(){
-  if(busy)return;var p=pairs[di];
-  if(!aEl.hidden){di=(di+1)%pairs.length;show(di);return}
-  busy=true;go.disabled=true;bEl.classList.add('struck');
-  timers.push(setTimeout(function(){
-    aEl.hidden=false;
-    type($('#d-at'),p.at,function(){type($('#d-ab'),p.ab,function(){
-      why.innerHTML='';var b=document.createElement('b');b.textContent='Principle: '+p.why[0];why.appendChild(b);why.appendChild(document.createTextNode(p.why[1]));
-      busy=false;go.disabled=false;go.textContent='Next rewrite';
-    })});
-  },reduce?0:450));
-}
-go.addEventListener('click',rewrite);
-$('#d-nx').addEventListener('click',function(){di=(di+1)%pairs.length;show(di)});
-show(0);
+/* story */
+var story=(function(){
+  var el=$('#story'),imgs=$$('img',el),bars=$$('.bars i',el),pp=$('.pp',el),k=0,t0=0,elapsed=0,raf=0,playing=false,paused=false,visible=false,active=false,DUR=4500;
+  function paint(p){bars.forEach(function(b,j){b.style.width=(j<k?100:j>k?0:p*100)+'%'})}
+  function show(i){k=(i+imgs.length)%imgs.length;imgs.forEach(function(im,j){im.classList.toggle('on',j===k)});elapsed=0;t0=performance.now();paint(reduce?1:0)}
+  function tick(now){if(!playing)return;var p=(elapsed+(now-t0))/DUR;if(p>=1)show(k+1);else paint(p);raf=requestAnimationFrame(tick)}
+  function play(){if(reduce||paused||playing||!active||!visible)return;playing=true;t0=performance.now();raf=requestAnimationFrame(tick)}
+  function halt(){if(!playing)return;elapsed+=performance.now()-t0;playing=false;cancelAnimationFrame(raf)}
+  $('.tap.next',el).addEventListener('click',function(){show(k+1)});
+  $('.tap.prev',el).addEventListener('click',function(){show(k-1)});
+  pp.addEventListener('click',function(){paused=!paused;pp.setAttribute('aria-label',paused?'Play':'Pause');
+    pp.innerHTML=paused?'<svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><path d="M3 1.5v11l9-5.5z"/></svg>':'<svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><rect x="2" y="1" width="3.5" height="12" rx="1"/><rect x="8.5" y="1" width="3.5" height="12" rx="1"/></svg>';
+    if(paused)halt();else play()});
+  if(reduce)pp.hidden=true;
+  if(hasIO)new IntersectionObserver(function(es){visible=es[0].isIntersecting;if(visible)play();else halt()},{threshold:.4}).observe(el);else visible=true;
+  return{start:function(){active=true;show(0);play()},stop:function(){active=false;halt()}};
+})();
 
-/* tabs */
-var tabs=$$('[role=tab]');
-function sel(t){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;$('#'+x.getAttribute('aria-controls')).hidden=!on})}
-tabs.forEach(function(t,i){
-  t.addEventListener('click',function(){sel(t)});
-  t.addEventListener('keydown',function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){e.preventDefault();var n=tabs[(i+d+tabs.length)%tabs.length];sel(n);n.focus()}});
+/* journey stepper */
+var tabs=$$('.stepper [role=tab]'),stepper=$('.stepper'),cur=0;
+var jp=$('#j-prev'),jn=$('#j-next'),jc=$('#j-count'),jnl=$('#j-next span');
+var names=tabs.map(function(t){return t.dataset.name});
+function go(i,focus){
+  cur=i;
+  tabs.forEach(function(t,j){var on=j===i;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;t.classList.toggle('done',j<i);$('#'+t.getAttribute('aria-controls')).hidden=!on});
+  stepper.style.setProperty('--fill',i/(tabs.length-1));
+  jp.disabled=i===0;jn.disabled=i===tabs.length-1;
+  jnl.textContent=i<tabs.length-1?'Next: '+names[i+1]:'Last step';
+  jc.textContent='Step '+(i+1)+' of '+tabs.length;
+  if(focus)tabs[i].focus();
+  if(i===3)story.start();else story.stop();
+}
+tabs.forEach(function(t,i){t.addEventListener('click',function(){go(i)});
+  t.addEventListener('keydown',function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){e.preventDefault();go((i+d+tabs.length)%tabs.length,true)}})});
+jp.addEventListener('click',function(){if(cur>0)go(cur-1)});
+jn.addEventListener('click',function(){if(cur<tabs.length-1)go(cur+1)});
+go(0);
+
+/* scroll screens */
+$$('.device:not(.story)').forEach(function(d){var s=$('.scr',d),m=$('.meter i',d);
+  function upd(){var max=s.scrollHeight-s.clientHeight;if(max<=0)return;var vis=Math.max(s.clientHeight/s.scrollHeight,.08),track=m.parentNode.clientHeight;
+    m.style.setProperty('--h',vis*100+'%');m.style.setProperty('--t',(s.scrollTop/max)*(track-track*vis)+'px');
+    if(s.scrollTop>40)d.classList.add('used')}
+  s.addEventListener('scroll',upd,{passive:true});$('img',s).addEventListener('load',upd);
+  if(hasIO)new IntersectionObserver(function(es){if(es[0].isIntersecting)upd()}).observe(d);
 });
 
 /* before/after */
-$$('.ba').forEach(function(b){var r=$('input',b);r.addEventListener('input',function(){b.style.setProperty('--pos',r.value+'%')})});
-$$('.seg button').forEach(function(btn){btn.addEventListener('click',function(){
-  $$('.seg button').forEach(function(x){x.setAttribute('aria-pressed',x===btn)});
-  $('#ba-cat-after').src=btn.dataset.src;$('#ba-cat-lab').textContent=btn.dataset.lab;
-})});
+$$('.ba').forEach(function(b){var r=$('input',b),touched=false;
+  r.addEventListener('input',function(){touched=true;b.style.setProperty('--pos',r.value+'%')});
+  if(reduce||!hasIO)return;
+  var o=new IntersectionObserver(function(es){if(!es[0].isIntersecting||touched)return;o.disconnect();
+    var seq=[50,28,72,50],i=0,start=null,from=50;
+    function step(ts){if(touched)return;if(start===null)start=ts;var p=Math.min((ts-start)/550,1),e=p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2,v=from+(seq[i+1]-from)*e;
+      b.style.setProperty('--pos',v+'%');r.value=v;
+      if(p<1)requestAnimationFrame(step);else{i++;from=seq[i];start=null;if(i<seq.length-1)requestAnimationFrame(step)}}
+    setTimeout(function(){requestAnimationFrame(step)},350);
+  },{threshold:.6});o.observe(b);
+});
 
 /* push wall */
-var cats={m:'Everyday moments',o:'Offers',n:'Nudges',s:'Seasonal',t:'Fresh & trust'};
+var cats={m:'Everyday moments',o:'Offers',n:'Cart and win-back',s:'Seasonal',t:'Freshness and trust'};
 var P=[
 ['m','Low battery? Tap to charge 🪫','Energy Drinks aisle just went turbo - up to ₹100 off ⚡'],
 ['m',"Who's cooking? Not you 🧑‍🍳",'Tap. Heat. Eat. Get up to 40% off on ready-to-eat meals in mins. Shop now >>'],
@@ -864,26 +960,28 @@ var P=[
 ['s','Juicy deal: No fee 🍋','Up to ₹100 off Mangoes, Pineapples & more - FREE delivery in mins'],
 ['n',"It's time to level up...",'... from browsing to buying 💸 Shop now, get in mins + FREE delivery above ₹99']
 ];
-var wall=$('#wall'),chips=$('#chips'),note=$('#wall-note');
+var wall=$('#wall'),chips=$('#chips'),note=$('#wall-note'),more=$('#more');
 P.forEach(function(p){var d=document.createElement('div');d.className='pn';d.dataset.c=p[0];
  d.innerHTML='<div class="ico" aria-hidden="true">pincode</div><div><div class="t"><span></span><small>now</small></div><div class="b"></div></div>';
  $('.t span',d).textContent=p[1];$('.b',d).textContent=p[2];wall.appendChild(d)});
-var keys=['all'].concat(Object.keys(cats));
-keys.forEach(function(k){var b=document.createElement('button');b.type='button';b.dataset.k=k;b.setAttribute('aria-pressed',k==='all');
+['all'].concat(Object.keys(cats)).forEach(function(k){var b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed',k==='all');
  var n=k==='all'?P.length:P.filter(function(p){return p[0]===k}).length;
  b.innerHTML=(k==='all'?'All':cats[k])+'<span>'+n+'</span>';chips.appendChild(b);
- b.addEventListener('click',function(){wall.classList.remove('clamp');more.classList.remove('show');$$('button',chips).forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+ b.addEventListener('click',function(){wall.classList.remove('clamp');more.classList.remove('show');
+   $$('button',chips).forEach(function(x){x.setAttribute('aria-pressed',x===b)});
    var c=0;$$('.pn',wall).forEach(function(d){var on=k==='all'||d.dataset.c===k;d.hidden=!on;if(on)c++});
-   note.textContent='Showing '+c+' of '+P.length+' notifications.';});
+   note.textContent='Showing '+c+' of '+P.length+'.';});
 });
-note.textContent='Showing all '+P.length+' notifications.';
-var more=$('#more');more.addEventListener('click',function(){wall.classList.remove('clamp');more.classList.remove('show')});
+more.addEventListener('click',function(){wall.classList.remove('clamp');more.classList.remove('show')});
+note.textContent='Showing all '+P.length+'.';
 
 /* carousel */
-var tr=$('#track');
+var tr=$('#track'),cp=$('#car-prev'),cn=$('#car-next');
 function stepW(){var f=$('figure',tr);return f?f.getBoundingClientRect().width+16:300}
-$('#car-prev').addEventListener('click',function(){tr.scrollBy({left:-stepW(),behavior:reduce?'auto':'smooth'})});
-$('#car-next').addEventListener('click',function(){tr.scrollBy({left:stepW(),behavior:reduce?'auto':'smooth'})});
+function carUpd(){cp.disabled=tr.scrollLeft<4;cn.disabled=tr.scrollLeft>tr.scrollWidth-tr.clientWidth-4}
+tr.addEventListener('scroll',carUpd,{passive:true});addEventListener('resize',carUpd);carUpd();
+cp.addEventListener('click',function(){tr.scrollBy({left:-stepW(),behavior:reduce?'auto':'smooth'})});
+cn.addEventListener('click',function(){tr.scrollBy({left:stepW(),behavior:reduce?'auto':'smooth'})});
 
 /* lightbox */
 var lb=$('#lb'),li=$('img',lb),lp=$('p',lb);
