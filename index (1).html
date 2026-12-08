@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rrit Chakraborty | Content and digital strategy work at TransPerfect</title>
+<meta name="description" content="A selection of the content and digital strategy work Rrit Chakraborty does at TransPerfect: interactive decks, web pages and campaign ideas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+<style>
+:root{--navy:#050533;--navy2:#0c0c52;--teal:#38b6b0;--bg:#f3f4f8;--panel:#fff;--ink:#0d1030;--mute:#5a6178;--line:#e1e4ee;--acc:#0b7a76;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0a0c1e;--panel:#121531;--ink:#eef0fb;--mute:#9aa1bd;--line:#232850;--acc:#4fd1cb;color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 Poppins,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+/* hero */
+.hero{background:radial-gradient(700px 420px at 88% -10%,rgba(56,182,176,.30),transparent 70%),radial-gradient(600px 400px at -5% 110%,rgba(80,70,220,.35),transparent 70%),var(--navy);color:#fff}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0}
+.brand{font-weight:600;letter-spacing:.01em;text-decoration:none}
+nav .links{display:flex;gap:6px}
+nav .links a{font-size:14px;text-decoration:none;color:#c9cdf0;padding:6px 12px;border-radius:99px;transition:background .15s,color .15s}
+nav .links a:hover{background:rgba(255,255,255,.1);color:#fff}
+.heroin{padding:64px 0 80px;max-width:780px}
+.eyebrow{display:inline-block;font-size:13px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);margin:0 0 18px}
+h1{font-size:clamp(32px,5.4vw,54px);line-height:1.06;letter-spacing:-.025em;font-weight:600;margin:0 0 22px}
+h1 em{font-style:normal;color:var(--teal)}
+.lede{font-size:clamp(16px,2.2vw,19px);color:#c9cdf0;margin:0;max-width:62ch}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));border-top:1px solid rgba(255,255,255,.14)}
+.facts div{padding:20px 0 26px;border-right:1px solid rgba(255,255,255,.14);padding-right:20px}
+.facts div:not(:first-child){padding-left:22px}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font-size:22px;font-weight:600}
+.facts span{font-size:13px;color:#a9aed6;letter-spacing:.03em}
+
+/* sections */
+section{padding:72px 0 8px}
+.sh{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 24px;margin-bottom:26px}
+h2{font-size:clamp(26px,4vw,34px);letter-spacing:-.015em;line-height:1.15;margin:0;font-weight:600}
+.sh p{margin:0;color:var(--mute);font-size:15px}
+
+/* work cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
+a.card{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;transition:transform .2s,box-shadow .2s,border-color .2s}
+a.card:hover,a.card:focus-visible{transform:translateY(-5px);box-shadow:0 18px 40px rgba(5,5,51,.18);border-color:var(--teal)}
+.thumb{height:158px;display:grid;place-items:center;background:var(--g)}
+.thumb svg{width:100%;height:100%;display:block}
+.body{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
+.kind{font-size:12px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--acc)}
+a.card h3{font-size:20px;line-height:1.25;margin:6px 0 8px;font-weight:600}
+a.card p{margin:0 0 18px;color:var(--mute);font-size:15px}
+.go{margin-top:auto;font-weight:600;font-size:15px;color:var(--acc);display:inline-flex;gap:8px;align-items:center}
+.go i{font-style:normal;transition:transform .2s}
+a.card:hover .go i{transform:translateX(5px)}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.grp{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px 24px}
+.grp h3{margin:0 0 14px;font-size:13px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--acc)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:14px;padding:5px 13px;border-radius:99px;border:1px solid var(--line);background:var(--bg);transition:border-color .15s,transform .15s}
+.chips span:hover{border-color:var(--teal);transform:translateY(-2px)}
+
+footer{margin-top:72px;border-top:1px solid var(--line);padding:28px 0 44px;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px}
+footer a{color:var(--acc);text-decoration:none;font-weight:500}
+footer a:hover{text-decoration:underline}
+@media (max-width:640px){.facts div{border-right:0;padding-left:0!important;border-bottom:1px solid rgba(255,255,255,.14)}.facts div:last-child{border-bottom:0}.heroin{padding:44px 0 36px}section{padding-top:56px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+<div class="wrap">
+<nav aria-label="Primary">
+<a class="brand" href="#top">Rrit Chakraborty</a>
+<div class="links">
+<a href="#work">Work</a>
+<a href="#skills">Skills</a>
+<a href="https://www.linkedin.com/in/rritchakraborty02121996/" target="_blank" rel="noopener">LinkedIn</a>
+</div>
+</nav>
+<div class="heroin" id="top">
+<p class="eyebrow">Content &amp; Story Specialist · TransPerfect</p>
+<h1>Content and digital marketing strategy for <em>GLTV, GL Live, and other headliner charters.</em></h1>
+<p class="lede">These are some of the things I work on at TransPerfect: content strategy, product storytelling and digital experiences for global hiring and media technology. Open any piece and explore it.</p>
+</div>
+</div>
+</header>
+
+<main class="wrap">
+
+<section id="work" aria-labelledby="work-h">
+<div class="sh"><h2 id="work-h">Selected works</h2><p>Click any card to open the piece.</p></div>
+<div class="grid">
+
+<a class="card" href="content-strategy-deck.html" style="--g:linear-gradient(135deg,#2355e6,#0c0c52)">
+<div class="thumb"><svg viewBox="0 0 320 158" aria-hidden="true"><rect x="62" y="38" width="160" height="92" rx="10" fill="#fff" opacity=".16"/><rect x="82" y="28" width="160" height="92" rx="10" fill="#fff" opacity=".3"/><rect x="102" y="18" width="160" height="92" rx="10" fill="#fff"/><rect x="120" y="38" width="76" height="9" rx="4.5" fill="#0c0c52"/><rect x="120" y="55" width="118" height="5" rx="2.5" fill="#0c0c52" opacity=".3"/><rect x="120" y="67" width="98" height="5" rx="2.5" fill="#0c0c52" opacity=".3"/><rect x="120" y="86" width="40" height="12" rx="6" fill="#38b6b0"/></svg></div>
+<div class="body"><span class="kind">Interactive deck</span><h3>Content Strategy: Paybooks, GL TV, GL Live</h3><p>Messaging, audience and channel strategy across three brands.</p><span class="go">Open deck <i>&rarr;</i></span></div>
+</a>
+
+<a class="card" href="employee-lifecycle-management.html" style="--g:linear-gradient(135deg,#1f9f9a,#0c0c52)">
+<div class="thumb"><svg viewBox="0 0 320 158" aria-hidden="true"><rect x="62" y="20" width="196" height="122" rx="12" fill="#fff"/><path d="M62 32a12 12 0 0 1 12-12h172a12 12 0 0 1 12 12v10H62z" fill="#dfe3f5"/><circle cx="78" cy="31" r="3.5" fill="#0c0c52" opacity=".35"/><circle cx="90" cy="31" r="3.5" fill="#0c0c52" opacity=".35"/><circle cx="102" cy="31" r="3.5" fill="#0c0c52" opacity=".35"/><rect x="78" y="56" width="92" height="10" rx="5" fill="#0c0c52"/><rect x="78" y="74" width="130" height="5" rx="2.5" fill="#0c0c52" opacity=".3"/><rect x="78" y="86" width="110" height="5" rx="2.5" fill="#0c0c52" opacity=".3"/><rect x="78" y="106" width="48" height="16" rx="8" fill="#38b6b0"/><rect x="196" y="54" width="46" height="68" rx="8" fill="#e8ebf8"/></svg></div>
+<div class="body"><span class="kind">Web / module page</span><h3>EOR Employee Lifecycle</h3><p>Product positioning, page structure and compliance-led copy, from hire to exit.</p><span class="go">Open page <i>&rarr;</i></span></div>
+</a>
+
+<a class="card" href="labor-compliance-management.html" style="--g:linear-gradient(135deg,#7a4be0,#0c0c52)">
+<div class="thumb"><svg viewBox="0 0 320 158" aria-hidden="true"><rect x="70" y="20" width="180" height="118" rx="12" fill="#fff"/><g fill="#38b6b0"><circle cx="96" cy="50" r="9"/><circle cx="96" cy="80" r="9"/><circle cx="96" cy="110" r="9"/></g><g fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M91.5 50l3 3 5-6"/><path d="M91.5 80l3 3 5-6"/><path d="M91.5 110l3 3 5-6"/></g><g fill="#0c0c52"><rect x="116" y="45" width="84" height="8" rx="4"/><rect x="116" y="75" width="104" height="8" rx="4"/><rect x="116" y="105" width="68" height="8" rx="4"/></g><g fill="#0c0c52" opacity=".28"><rect x="116" y="58" width="60" height="4" rx="2"/><rect x="116" y="88" width="72" height="4" rx="2"/><rect x="116" y="118" width="50" height="4" rx="2"/></g></svg></div>
+<div class="body"><span class="kind">Web / module page</span><h3>EOR Labor Compliance</h3><p>Regulatory topics turned into clear, scannable B2B content.</p><span class="go">Open page <i>&rarr;</i></span></div>
+</a>
+
+<a class="card" href="payroll-processing.html" style="--g:linear-gradient(135deg,#d6418c,#0c0c52)">
+<div class="thumb"><svg viewBox="0 0 320 158" aria-hidden="true"><rect x="62" y="20" width="196" height="118" rx="12" fill="#fff"/><rect x="80" y="36" width="64" height="9" rx="4.5" fill="#0c0c52"/><rect x="214" y="34" width="26" height="13" rx="6.5" fill="#38b6b0"/><g fill="#0c0c52" opacity=".16"><rect x="84" y="86" width="22" height="42" rx="4"/><rect x="116" y="70" width="22" height="58" rx="4"/></g><g fill="#38b6b0"><rect x="148" y="94" width="22" height="34" rx="4"/></g><g fill="#0c0c52"><rect x="180" y="62" width="22" height="66" rx="4"/><rect x="212" y="78" width="22" height="50" rx="4"/></g></svg></div>
+<div class="body"><span class="kind">Web / module page</span><h3>EOR Payroll Processing</h3><p>Technical payroll workflows explained in plain, conversion-ready language.</p><span class="go">Open page <i>&rarr;</i></span></div>
+</a>
+
+<a class="card" href="San-Juan-Bowl-Idea-Book.pdf" style="--g:linear-gradient(135deg,#e8833a,#0c0c52)">
+<div class="thumb"><svg viewBox="0 0 320 158" aria-hidden="true"><rect x="104" y="16" width="112" height="132" rx="8" fill="#fff"/><path d="M104 24a8 8 0 0 1 8-8h72l32 32v8H104z" fill="#fff"/><rect x="120" y="44" width="80" height="9" rx="4.5" fill="#0c0c52"/><rect x="120" y="62" width="80" height="5" rx="2.5" fill="#0c0c52" opacity=".3"/><rect x="120" y="74" width="64" height="5" rx="2.5" fill="#0c0c52" opacity=".3"/><rect x="120" y="92" width="80" height="34" rx="6" fill="#38b6b0"/><circle cx="160" cy="109" r="9" fill="#fff" opacity=".85"/></svg></div>
+<div class="body"><span class="kind">Idea book · PDF</span><h3>Paybooks × San Juan Bowl</h3><p>Campaign concepts and brand activation ideas for a sponsorship.</p><span class="go">Open PDF <i>&rarr;</i></span></div>
+</a>
+
+</div>
+</section>
+
+<section id="skills" aria-labelledby="skills-h">
+<div class="sh"><h2 id="skills-h">Skills across this work</h2><p>What the pieces above draw on.</p></div>
+<div class="skills">
+<div class="grp"><h3>Content strategy</h3><div class="chips"><span>Content &amp; campaign strategy</span><span>Messaging &amp; positioning</span><span>Brand voice governance</span><span>Audience &amp; buyer persona research</span></div></div>
+<div class="grp"><h3>Digital &amp; campaigns</h3><div class="chips"><span>Digital strategy</span><span>Multi-channel distribution</span><span>Conversion copywriting</span><span>Funnel messaging</span><span>Landing page content</span></div></div>
+<div class="grp"><h3>Search &amp; AI visibility</h3><div class="chips"><span>SEO &amp; search intent</span><span>GEO &amp; AI visibility</span><span>Keyword &amp; content gap analysis</span><span>Content analytics</span></div></div>
+<div class="grp"><h3>Product storytelling</h3><div class="chips"><span>Complex-to-clear B2B narratives</span><span>UX writing &amp; microcopy</span><span>Product &amp; value messaging</span></div></div>
+<div class="grp"><h3>Ways of working</h3><div class="chips"><span>AI-assisted content workflows</span><span>Cross-functional execution</span><span>Stakeholder alignment</span><span>Editorial planning</span></div></div>
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="wrap">
+<span>© 2026 Rrit Chakraborty · Content &amp; Story Specialist, Bengaluru</span>
+<span><a href="https://www.linkedin.com/in/rritchakraborty02121996/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.figma.com/deck/xRQNkQpZqfXkbH16RUFEcJ/Portfolio---Rrit-Chakraborty?node-id=1-116&amp;t=TNe5nXrWWeicbFQs-1" target="_blank" rel="noopener">Full portfolio deck</a></span>
+</div>
+</footer>
+
+</body>
+</html>
