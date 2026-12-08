@@ -10,8 +10,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Schibsted+Grotesk:wght@400;500;600;700;800;900&display=swap">
 <style>
 :root{
-  --paper:#F2F3F7;--card:#FFFFFF;--ink:#171A30;--ink2:#3A3F5C;--mute:#646A86;--line:#D9DCE7;
-  --blue:#2B46E0;--blue-d:#1F35B8;--blue-soft:#E3E7FC;--hl:#FFE98A;--night:#14172B;
+  --paper:#F1F1EC;--card:#FFFFFF;--ink:#172019;--ink2:#3B463F;--mute:#64706A;--line:#DAD9D0;--dk2:#C4D2CA;--dk3:#9FB0A7;
+  --blue:#1F6B52;--blue-d:#15523E;--blue-soft:#D6EBDF;--hl:#F4C04E;--night:#102A20;
   --sans:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
   --serif:"Newsreader",Georgia,serif;
   --r-lg:22px;--r-md:14px;--r-sm:9px;
@@ -28,14 +28,14 @@ button{font:inherit;color:inherit;cursor:pointer}
 .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
 
 /* nav */
-.nav{position:sticky;top:0;z-index:30;background:rgba(242,243,247,.9);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .2s}
+.nav{position:sticky;top:0;z-index:30;background:rgba(241,241,236,.9);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .2s}
 .nav.scrolled{border-bottom-color:var(--line)}
 .nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
 .brand{font-weight:800;font-size:18px;letter-spacing:-.02em;color:var(--ink);text-decoration:none;white-space:nowrap}
 .nav ul{display:flex;gap:2px;list-style:none;margin:0 0 0 auto;padding:0;overflow-x:auto;scrollbar-width:none}
 .nav ul::-webkit-scrollbar{display:none}
 .nav ul a{display:block;padding:7px 12px;border-radius:99px;color:var(--ink2);text-decoration:none;font-size:15px;font-weight:500;white-space:nowrap}
-.nav ul a:hover{background:#E4E6EE;color:var(--ink)}
+.nav ul a:hover{background:#E4E5DE;color:var(--ink)}
 .nav ul a.on{background:var(--ink);color:#fff}
 .nav .mail{flex:none;background:var(--blue);color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:9px 18px;border-radius:99px}
 .nav .mail:hover{background:var(--blue-d);color:#fff}
@@ -60,9 +60,9 @@ button{font:inherit;color:inherit;cursor:pointer}
 .results a{display:grid;grid-template-columns:1fr auto;gap:4px 14px;align-items:center;padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.1);color:#fff;text-decoration:none;transition:background .15s}
 .results a:hover{background:rgba(255,255,255,.2);color:#fff}
 .results b{font-size:18px;line-height:1.3;font-weight:700}
-.results span{grid-column:1;font-size:14px;color:#D3D9FF}
+.results span{grid-column:1;font-size:14px;color:var(--dk2)}
 .results svg{grid-row:1/3;grid-column:2}
-.brands{margin:22px 0 0;font-size:14px;color:#D3D9FF;line-height:1.5}
+.brands{margin:22px 0 0;font-size:14px;color:var(--dk2);line-height:1.5}
 .brands strong{color:#fff;font-weight:600}
 
 /* sections */
@@ -105,12 +105,12 @@ details.how h5{margin:0 0 8px;font-size:15px}
 .stepper::before,.stepper::after{content:"";position:absolute;top:17px;left:12.5%;height:3px;border-radius:3px}
 .stepper::before{right:12.5%;background:rgba(255,255,255,.18)}
 .stepper::after{width:calc(75% * var(--fill));background:var(--hl);transition:width .45s cubic-bezier(.4,0,.2,1)}
-.stepper button{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:10px;width:100%;background:none;border:0;padding:0;color:#A9ADC6;font-weight:600;font-size:15px;text-align:center;line-height:1.25}
+.stepper button{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:10px;width:100%;background:none;border:0;padding:0;color:var(--dk3);font-weight:600;font-size:15px;text-align:center;line-height:1.25}
 .stepper .dot{width:37px;height:37px;border-radius:50%;display:grid;place-items:center;background:var(--night);border:2.5px solid rgba(255,255,255,.3);font-size:15px;font-weight:800;transition:background .3s,border-color .3s,color .3s}
-.stepper .done{color:#DADCEB}
+.stepper .done{color:#DDE7E1}
 .stepper .done .dot{background:var(--hl);border-color:var(--hl);color:var(--ink)}
 .stepper [aria-selected="true"]{color:#fff}
-.stepper [aria-selected="true"] .dot{background:#fff;border-color:#fff;color:var(--ink);box-shadow:0 0 0 6px rgba(255,233,138,.3)}
+.stepper [aria-selected="true"] .dot{background:#fff;border-color:#fff;color:var(--ink);box-shadow:0 0 0 6px rgba(244,192,78,.32)}
 .stepper button:hover .dot{border-color:#fff}
 .stepper .sh{display:none}
 @media (max-width:560px){.stepper .lg{display:none}.stepper .sh{display:inline}.stepper button{font-size:14px}}
@@ -118,19 +118,19 @@ details.how h5{margin:0 0 8px;font-size:15px}
 .panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:28px 48px;align-items:center;min-height:520px}
 @media (max-width:820px){.panel{grid-template-columns:1fr;min-height:0}}
 .panel .pt h5{font-size:26px;line-height:1.15;letter-spacing:-.02em;margin:0 0 10px}
-.panel .pt p{color:#C8CBE0;margin:0 0 12px;font-size:16px}
-.panel .pt ul{margin:0 0 6px;padding-left:18px;color:#DADCEB;font-size:16px}
+.panel .pt p{color:var(--dk2);margin:0 0 12px;font-size:16px}
+.panel .pt ul{margin:0 0 6px;padding-left:18px;color:#DDE7E1;font-size:16px}
 .panel .pt li{margin-bottom:6px}
 .panel .pt li::marker{color:var(--hl)}
 .jnav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:30px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12)}
 .jnav button{display:inline-flex;align-items:center;gap:8px;border-radius:99px;padding:11px 18px;font-weight:600;font-size:15px;border:1.5px solid rgba(255,255,255,.3);background:transparent;color:#fff}
 .jnav button.nx{background:var(--hl);border-color:var(--hl);color:var(--ink)}
 .jnav button:disabled{opacity:.35;cursor:default}
-.jc{font-size:14px;color:#A9ADC6;font-variant-numeric:tabular-nums}
+.jc{font-size:14px;color:var(--dk3);font-variant-numeric:tabular-nums}
 @media (max-width:560px){.jc{display:none}.jnav .pl{display:none}.jnav button{padding:10px 14px;font-size:15px;white-space:nowrap}}
 
 /* devices */
-.device{position:relative;width:min(100%,290px);margin:0 auto;border-radius:44px;border:10px solid #2A2D44;background:#000;overflow:hidden;box-shadow:0 0 0 1px #45496A,0 24px 50px rgba(0,0,0,.35)}
+.device{position:relative;width:min(100%,290px);margin:0 auto;border-radius:44px;border:10px solid #233229;background:#000;overflow:hidden;box-shadow:0 0 0 1px #3E5046,0 24px 50px rgba(0,0,0,.35)}
 .device.tablet{width:min(100%,420px);border-radius:28px;border-width:12px}
 .scr{height:560px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none}
 .scr::-webkit-scrollbar{display:none}
@@ -176,7 +176,7 @@ details.how h5{margin:0 0 8px;font-size:15px}
 .ba .knob{position:absolute;top:50%;left:var(--pos);width:52px;height:52px;margin:-26px 0 0 -26px;border-radius:50%;background:var(--hl);box-shadow:0 0 0 4px rgba(255,255,255,.9),0 6px 18px rgba(0,0,0,.35);display:grid;place-items:center;pointer-events:none}
 .ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
 .ba input:focus-visible~.knob{outline:3px solid var(--blue);outline-offset:4px}
-.ba .lab{position:absolute;top:14px;font-size:13px;font-weight:700;padding:5px 11px;border-radius:99px;background:rgba(20,23,43,.85);color:#fff;pointer-events:none}
+.ba .lab{position:absolute;top:14px;font-size:13px;font-weight:700;padding:5px 11px;border-radius:99px;background:rgba(16,42,32,.85);color:#fff;pointer-events:none}
 .ba .lab.l{left:14px}.ba .lab.r{right:14px;background:var(--blue)}
 .cs2-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 48px;align-items:center}
 @media (max-width:820px){.cs2-grid{grid-template-columns:1fr}}
@@ -219,9 +219,9 @@ details.how h5{margin:0 0 8px;font-size:15px}
 
 /* dark */
 .dark{background:var(--night);color:#fff}
-.dark .shead p{color:#C8CBE0}
+.dark .shead p{color:var(--dk2)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
-.chips button{border:1.5px solid rgba(255,255,255,.22);background:transparent;color:#DADCEB;border-radius:99px;padding:8px 15px;font-weight:600;font-size:15px}
+.chips button{border:1.5px solid rgba(255,255,255,.22);background:transparent;color:#DDE7E1;border-radius:99px;padding:8px 15px;font-weight:600;font-size:15px}
 .chips button span{opacity:.6;margin-left:5px;font-variant-numeric:tabular-nums}
 .chips button[aria-pressed="true"]{background:var(--hl);border-color:var(--hl);color:var(--ink)}
 .wall{columns:3 300px;column-gap:14px}
@@ -234,15 +234,15 @@ details.how h5{margin:0 0 8px;font-size:15px}
 @media (max-width:700px){.wall.clamp .pn:nth-child(n+11){display:none}}
 .more{margin-top:6px;border:1.5px solid rgba(255,255,255,.3);background:transparent;color:#fff;border-radius:99px;padding:10px 18px;font-weight:600;display:none}
 @media (max-width:700px){.more.show{display:inline-block}}
-.wall-note{color:#C8CBE0;font-size:15px;margin:8px 0 0}
+.wall-note{color:var(--dk2);font-size:15px;margin:8px 0 0}
 .empties{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:72px}
 .empties figure{margin:0}
 .empties figcaption{margin-top:12px}
 .empties figcaption b{display:block;font:500 19px/1.25 var(--serif);font-style:italic}
-.empties figcaption span{color:#A9ADC6;font-size:14px}
+.empties figcaption span{color:var(--dk3);font-size:14px}
 @media (max-width:820px){.empties{grid-template-columns:repeat(2,1fr)}}
 .sub-h{font-size:clamp(26px,3vw,34px);letter-spacing:-.03em;line-height:1.1;font-weight:800;margin:0 0 10px}
-.sub-p{color:#C8CBE0;margin:0;max-width:40em}
+.sub-p{color:var(--dk2);margin:0;max-width:40em}
 
 /* wins */
 .wins{display:grid;grid-template-columns:1fr 1fr;gap:28px}
@@ -318,7 +318,7 @@ a.tpc:hover{border-color:var(--blue);transform:translateY(-3px);color:var(--ink)
 @media (max-width:860px){.contact-card{grid-template-columns:1fr}}
 .contact-card h2{font-size:clamp(40px,6vw,72px);line-height:1;letter-spacing:-.045em;font-weight:900;margin:0 0 14px}
 .contact-card .addr{font-size:clamp(18px,2vw,22px);margin:0;color:#fff}
-.contact-card p{color:#C8CBE0;font-size:17px;margin:0 0 22px}
+.contact-card p{color:var(--dk2);font-size:17px;margin:0 0 22px}
 .contact-card .btn{border-color:#fff;color:#fff}
 .contact-card .btn:hover{background:#fff;color:var(--ink)}
 .contact-card .btn.pri{background:var(--hl);border-color:var(--hl);color:var(--ink)}
@@ -336,9 +336,9 @@ footer{padding:0 0 40px;color:var(--mute);font-size:14px}
 .stage.gate .nm{color:var(--hl)}
 .stage q{font:italic 500 20px/1.3 var(--serif);quotes:"\201C" "\201D"}
 .stage p{margin:0;font-size:15px;color:var(--ink2)}
-.stage.gate p{color:#C8CBE0}
+.stage.gate p{color:var(--dk2)}
 .stage .ms{margin-top:auto;padding-top:10px;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
-.stage.gate .ms{border-color:rgba(255,255,255,.18);color:#C8CBE0}
+.stage.gate .ms{border-color:rgba(255,255,255,.18);color:var(--dk2)}
 .stage .ms b{color:inherit;font-weight:700}
 .evid{display:grid;grid-template-columns:auto auto auto 1fr;gap:12px 32px;align-items:center;padding:20px 0 0}
 @media (max-width:700px){.evid{grid-template-columns:repeat(3,auto)}.evid p{grid-column:1/-1}}
@@ -356,7 +356,7 @@ a.deck .go{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-w
 .tp{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))!important}
 
 /* hint: interactive guidance */
-.hint{display:flex;width:fit-content;align-items:center;gap:8px;font-size:14px;font-weight:700;line-height:1.3;color:var(--ink);background:var(--hl);padding:7px 14px 7px 10px;border-radius:99px;margin:0 0 16px;box-shadow:0 0 0 4px rgba(255,233,138,.3)}
+.hint{display:flex;width:fit-content;align-items:center;gap:8px;font-size:14px;font-weight:700;line-height:1.3;color:var(--ink);background:var(--hl);padding:7px 14px 7px 10px;border-radius:99px;margin:0 0 16px;box-shadow:0 0 0 4px rgba(244,192,78,.32)}
 .hint svg{flex:none}
 .hint.center{margin:16px auto 0}
 .ba-wrap .hint{margin:0}
@@ -374,8 +374,8 @@ a.deck .go{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-w
 a.tile{display:flex;flex-direction:column;background:var(--card);border-radius:24px;padding:12px 12px 20px;text-decoration:none;color:var(--ink);border:1.5px solid transparent;transition:border-color .2s,transform .2s}
 a.tile:hover{border-color:var(--ink);transform:translateY(-4px);color:var(--ink)}
 .tile .art{position:relative;display:block;aspect-ratio:4/3;border-radius:16px;overflow:hidden;margin-bottom:16px}
-.tile.t1 .art{background:#DCE2FF}.tile.t2 .art{background:#FFE7BF}.tile.t3 .art{background:#D5EFDF}.tile.t4 .art{background:#E9DEFB}
-.tile .art img{position:absolute;border-radius:10px;box-shadow:0 10px 24px rgba(23,26,48,.22);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.tile.t1 .art{background:#D6EBDF}.tile.t2 .art{background:#F8E3B8}.tile.t3 .art{background:#DCE6EA}.tile.t4 .art{background:#EEDDD3}
+.tile .art img{position:absolute;border-radius:10px;box-shadow:0 10px 24px rgba(16,42,32,.22);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
 .tile .i1{left:8%;top:11%;width:68%;transform:rotate(-4deg)}
 .tile .i2{right:7%;top:38%;width:46%;transform:rotate(5deg)}
 .tile.t3 .i1{left:10%;top:8%;width:42%}.tile.t3 .i2{right:10%;top:20%;width:38%}
@@ -389,15 +389,19 @@ a.tile:hover .i2{transform:rotate(8deg) translate(6px,-6px)}
 .tile .go{margin-top:auto;padding:0 8px;font-weight:700;font-size:15px;display:flex;align-items:center;gap:6px;color:var(--blue)}
 
 /* chapter dividers */
-.chapter{background:var(--blue);color:#fff;padding:72px 0 64px;margin-top:96px;scroll-margin-top:64px}
-.chapter .wrap{display:grid;grid-template-columns:auto minmax(0,1.4fr) minmax(0,1fr);gap:24px 40px;align-items:end}
-@media (max-width:900px){.chapter .wrap{grid-template-columns:auto 1fr}.ch-toc{grid-column:1/-1}}
-.ch-num{font-size:clamp(72px,11vw,150px);line-height:.78;font-weight:900;letter-spacing:-.06em;color:var(--hl)}
-.ch-txt h2{font-size:clamp(36px,5.6vw,68px);line-height:.98;letter-spacing:-.045em;font-weight:900;margin:0 0 12px}
-.ch-txt p{margin:0;color:#DCE1FF;font-size:18px;max-width:32em}
-.ch-toc ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
-.ch-toc a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 16px;border-radius:12px;background:rgba(255,255,255,.12);color:#fff;text-decoration:none;font-weight:600;font-size:16px;transition:background .15s}
-.ch-toc a:hover{background:rgba(255,255,255,.24);color:#fff}
+.chapter{background:var(--night);color:#fff;padding:64px 0 56px;margin-top:104px;scroll-margin-top:64px;position:relative;overflow:hidden}
+.chapter::before{content:"";position:absolute;inset:0;background:radial-gradient(600px 300px at 85% 0%,rgba(244,192,78,.12),transparent 70%),radial-gradient(500px 300px at 0% 100%,rgba(120,200,160,.12),transparent 70%);pointer-events:none}
+.chapter .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px 64px;align-items:end}
+@media (max-width:900px){.chapter .wrap{grid-template-columns:1fr}}
+.ch-num{display:flex;align-items:center;gap:14px;font-size:15px;font-weight:700;letter-spacing:.02em;color:var(--hl);margin-bottom:18px}
+.ch-num::after{content:"";height:1px;width:64px;background:rgba(244,192,78,.5)}
+.ch-txt h2{font-size:clamp(38px,5.8vw,72px);line-height:.98;letter-spacing:-.045em;font-weight:900;margin:0 0 14px}
+.ch-txt p{margin:0;color:var(--dk2);font-size:18px;max-width:32em}
+.ch-toc ul{list-style:none;margin:0;padding:0;border-top:1px solid rgba(255,255,255,.16)}
+.ch-toc li{border-bottom:1px solid rgba(255,255,255,.16)}
+.ch-toc a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 2px;color:#fff;text-decoration:none;font-weight:600;font-size:17px;transition:color .15s,padding .2s}
+.ch-toc a:hover{color:var(--hl);padding-left:8px}
+.ch-toc a svg{color:var(--hl)}
 section.cases{padding-top:56px}
 .sub .shead h2{font-size:clamp(30px,4.2vw,48px)}
 section.block.sub{padding-top:72px}
@@ -408,25 +412,24 @@ section.block.sub{padding-top:72px}
 .stepper.five::before{right:10%}
 .stepper.five::after{width:calc(80% * var(--fill))}
 .tpanel[hidden]{display:none}
-.tl-meta{margin:0 0 16px;color:#C8CBE0;font-size:16px}
+.tl-meta{margin:0 0 16px;color:var(--dk2);font-size:16px}
 .tl-meta b{color:#fff}
 .ideas{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:16px}
 .idea{margin:0;background:rgba(255,255,255,.06);border-radius:var(--r-md);padding:10px 10px 16px}
 .idea .zoom{background:#fff}
-.idea figcaption{padding:12px 4px 0;font-size:15px;color:#C8CBE0;line-height:1.45}
+.idea figcaption{padding:12px 4px 0;font-size:15px;color:var(--dk2);line-height:1.45}
 .idea figcaption b{display:block;color:#fff;font-size:17px;margin:4px 0 4px;line-height:1.25}
-.idea .bk{display:inline-block;font-size:12px;font-weight:700;color:var(--ink);background:#C9D2FF;padding:2px 9px;border-radius:99px}
+.idea .bk{display:inline-block;font-size:12px;font-weight:700;color:var(--ink);background:#CFE6D9;padding:2px 9px;border-radius:99px}
 #sanjuan a.deck img{max-height:320px;width:auto;margin:0 auto}
 
 /* hero v6 */
-h1.hi{font-size:clamp(24px,2.6vw,32px);line-height:1.2;letter-spacing:-.02em;font-weight:600;color:var(--ink2);margin:0 0 14px}
-.disc{list-style:none;margin:0 0 26px;padding:0;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline}
-.disc li{white-space:nowrap;font-size:clamp(30px,4.6vw,62px);line-height:1.02;letter-spacing:-.045em;font-weight:900;color:var(--ink);position:relative;transition:color .4s}
-.disc li:not(:last-child)::after{content:"/";color:var(--line);font-weight:400;margin-left:14px}
-.disc li span{position:relative;z-index:0;display:inline-block}
-.disc li.on{color:var(--blue)}
-.disc li span::before{content:"";position:absolute;left:-3px;right:-3px;bottom:.06em;height:.3em;background:var(--hl);z-index:-1;transform:scaleX(0);transform-origin:left;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
-.disc li.on span::before{transform:scaleX(1)}
+h1.hi{font-size:clamp(20px,2.2vw,26px);line-height:1.25;letter-spacing:-.015em;font-weight:600;color:var(--ink2);margin:0 0 12px}
+.disc{margin:0 0 24px;font-size:clamp(34px,4.6vw,60px);line-height:1.08;letter-spacing:-.04em;font-weight:500;color:var(--ink2);max-width:15em}
+.disc em{font-style:normal;font-weight:800;color:var(--blue);background:linear-gradient(transparent 62%,var(--blue-soft) 62%,var(--blue-soft) 92%,transparent 92%)}
+.now{display:inline-flex;align-items:center;gap:10px;margin:0 0 20px;padding:9px 16px 9px 12px;border-radius:18px;background:var(--card);box-shadow:0 0 0 1.5px var(--line);font-size:16px;color:var(--ink2)}
+.now b{color:var(--ink);font-weight:700}
+.pulse{width:10px;height:10px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 0 rgba(31,107,82,.5);animation:pulse 2s infinite;flex:none}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(31,107,82,0)}100%{box-shadow:0 0 0 0 rgba(31,107,82,0)}}
 .hero-top{align-items:start}
 .hero .lede{margin:0}
 /* get in touch */
@@ -444,7 +447,7 @@ a.tbtn small{display:block;font-size:14px;color:var(--mute);margin-top:2px;overf
 /* contact v6 */
 .contact{padding:110px 0 80px}
 .contact-card{background:var(--hl)!important;color:var(--ink)!important;border-radius:34px;padding:clamp(24px,5vw,56px)!important;display:grid;grid-template-columns:1.1fr 1fr!important;gap:28px 48px;align-items:center!important;position:relative;overflow:hidden}
-.contact-card::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:rgba(43,70,224,.1);right:-120px;top:-160px}
+.contact-card::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:rgba(31,107,82,.12);right:-120px;top:-160px}
 .contact-card > *{position:relative;z-index:1}
 @media (max-width:860px){.contact-card{grid-template-columns:1fr!important}}
 .contact-card h2{color:var(--ink);font-size:clamp(44px,7vw,88px)!important;margin:0!important}
@@ -453,7 +456,7 @@ a.tbtn small{display:block;font-size:14px;color:var(--mute);margin-top:2px;overf
 .contact-card .open{margin:0 0 10px;font-size:15px;font-weight:700;color:var(--ink2)}
 .contact-card .roles{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 .contact-card .roles li{background:var(--ink);color:#fff;font-weight:700;font-size:16px;padding:10px 16px;border-radius:99px}
-.foot-touch{box-shadow:0 18px 40px rgba(23,26,48,.12)}
+.foot-touch{box-shadow:0 18px 40px rgba(16,42,32,.12)}
 .contact-card .touch-h{color:var(--ink);font-size:16px;margin:0 0 4px}
 a.tbtn small{overflow-wrap:normal}
 a.tbtn small.u{overflow-wrap:anywhere}
@@ -461,10 +464,10 @@ a.tbtn small.u{overflow-wrap:anywhere}
 
 /* lightbox */
 dialog.lb{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100vh;margin:0}
-dialog.lb::backdrop{background:rgba(12,14,28,.92)}
+dialog.lb::backdrop{background:rgba(10,24,18,.92)}
 dialog.lb .stage{width:100%;height:100%;display:grid;place-items:center;padding:56px 16px 24px;overflow:auto}
 dialog.lb img{max-width:min(1400px,100%);max-height:calc(100vh - 110px);width:auto;height:auto;border-radius:10px}
-dialog.lb p{color:#E3E5F0;text-align:center;margin:12px 0 0;font-size:15px}
+dialog.lb p{color:#E3EAE6;text-align:center;margin:12px 0 0;font-size:15px}
 dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--ink);font-size:24px;line-height:1}
 
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -493,21 +496,13 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 <div class="hero-top">
 <div>
 <h1 class="hi">Hey, I'm Rrit Chakraborty.</h1>
-<ul class="disc" aria-label="What I do">
-<li><span>Content marketing</span></li>
-<li><span>Content strategy</span></li>
-<li><span>Digital marketing</span></li>
-<li><span>Content design</span></li>
-<li><span>SEO and GEO</span></li>
-</ul>
-<p class="lede">6 years across quick commerce, B2B SaaS and global media tech. I plan and write content for search, CRM (push, WhatsApp, email), campaigns and in-app surfaces. Currently Content &amp; Story Specialist at TransPerfect, Bengaluru.</p>
+<p class="disc">I work across <em>content marketing</em>, <em>content strategy</em>, <em>digital marketing</em> and <em>content design</em>.</p>
+<p class="now"><span class="pulse" aria-hidden="true"></span><span>Currently <b>Content &amp; Story Specialist</b> at <b>TransPerfect</b>, Bengaluru</span></p>
+<p class="lede">6 years across quick commerce, B2B SaaS and global media tech, planning and writing content for search (SEO and GEO), CRM (push, WhatsApp, email), campaigns and in-app surfaces.</p>
 </div>
 <div class="touch hero-touch">
 <p class="touch-h">Get in touch</p>
-<div class="touch-row">
-<a class="tbtn mail-l" href="mailto:rrit.bkr@gmail.com"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="15" height="11" rx="2"/><path d="m3 5.5 7 5.5 7-5.5"/></svg><span><b>Say hello by email</b><small>rrit.bkr@gmail.com</small></span></a>
-<button type="button" class="copy" data-copy="rrit.bkr@gmail.com" aria-label="Copy email address"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="2"/><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2h-6A1.5 1.5 0 0 0 2 3.5v6A1.5 1.5 0 0 0 3.5 11H5"/></svg><span>Copy</span></button>
-</div>
+<a class="tbtn" href="mailto:rrit.bkr@gmail.com"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="15" height="11" rx="2"/><path d="m3 5.5 7 5.5 7-5.5"/></svg><span><b>Say hello by email</b><small>rrit.bkr@gmail.com</small></span></a>
 <a class="tbtn" href="https://www.linkedin.com/in/rritchakraborty02121996/" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M4.5 7.5h2.6V16H4.5zM5.8 3.5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zM8.7 7.5h2.5v1.2c.4-.7 1.3-1.4 2.6-1.4 2.7 0 3.2 1.8 3.2 4.1V16h-2.6v-4.1c0-1 0-2.2-1.4-2.2s-1.6 1.1-1.6 2.1V16H8.7z"/></svg><span><b>Connect on LinkedIn</b><small class="u">linkedin.com/in/rritchakraborty02121996</small></span></a>
 </div>
 </div>
@@ -546,8 +541,7 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 
 <header class="chapter" id="ch1">
 <div class="wrap">
-<span class="ch-num" aria-hidden="true">01</span>
-<div class="ch-txt"><h2>Content and SEO strategy</h2><p>Funnel strategy, search and AI visibility, and long-form content for B2B brands.</p></div>
+<div class="ch-txt"><span class="ch-num">Chapter 01</span><h2>Content and SEO strategy</h2><p>Funnel strategy, search and AI visibility, and long-form content for B2B brands.</p></div>
 <nav class="ch-toc" aria-label="In Content and SEO strategy"><ul><li><a href="#funnel">TransPerfect buyer funnel<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a></li><li><a href="#seo">ComplyJet SEO and GEO<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a></li><li><a href="#writing">Long-form content<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a></li></ul></nav>
 </div>
 </header>
@@ -663,8 +657,7 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 
 <header class="chapter" id="ch2">
 <div class="wrap">
-<span class="ch-num" aria-hidden="true">02</span>
-<div class="ch-txt"><h2>Campaigns and brand</h2><p>Campaign ideas carried across every placement, and the systems that keep a brand voice consistent.</p></div>
+<div class="ch-txt"><span class="ch-num">Chapter 02</span><h2>Campaigns and brand</h2><p>Campaign ideas carried across every placement, and the systems that keep a brand voice consistent.</p></div>
 <nav class="ch-toc" aria-label="In Campaigns and brand"><ul><li><a href="#sanjuan">San Juan Bowl activation<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a></li><li><a href="#campaign">Father's Day campaign<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a></li><li><a href="#voice">Brand voice at scale<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a></li></ul></nav>
 </div>
 </header>
@@ -784,8 +777,7 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 
 <header class="chapter" id="ch3">
 <div class="wrap">
-<span class="ch-num" aria-hidden="true">03</span>
-<div class="ch-txt"><h2>CRM and lifecycle</h2><p>Messaging across push, WhatsApp, email and in-box touchpoints, built to drive orders and referrals.</p></div>
+<div class="ch-txt"><span class="ch-num">Chapter 03</span><h2>CRM and lifecycle</h2><p>Messaging across push, WhatsApp, email and in-box touchpoints, built to drive orders and referrals.</p></div>
 <nav class="ch-toc" aria-label="In CRM and lifecycle"><ul><li><a href="#perishables">Perishables<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a></li><li><a href="#push">Push notifications<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a></li><li><a href="#channels">Email and WhatsApp<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a></li><li><a href="#retention">Retention and merchandising<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a></li></ul></nav>
 </div>
 </header>
@@ -962,8 +954,7 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 
 <header class="chapter" id="ch4">
 <div class="wrap">
-<span class="ch-num" aria-hidden="true">04</span>
-<div class="ch-txt"><h2>Product and on-site content</h2><p>Page structure, merchandising and microcopy for apps and B2B product pages.</p></div>
+<div class="ch-txt"><span class="ch-num">Chapter 04</span><h2>Product and on-site content</h2><p>Page structure, merchandising and microcopy for apps and B2B product pages.</p></div>
 <nav class="ch-toc" aria-label="In Product and on-site content"><ul><li><a href="#categories">All categories page<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a></li><li><a href="#product">Paybooks product pages<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a></li><li><a href="#empty">Empty and error states<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a></li></ul></nav>
 </div>
 </header>
@@ -1056,17 +1047,14 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 <p class="loc"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 18s6-5.2 6-10a6 6 0 1 0-12 0c0 4.8 6 10 6 10z"/><circle cx="10" cy="8" r="2.2"/></svg>Bengaluru, India</p>
 <p class="open">Open to roles in</p>
 <ul class="roles">
-<li>Senior content marketing</li>
+<li>Content marketing</li>
 <li>Content strategy</li>
 <li>Digital marketing strategy</li>
 </ul>
 </div>
 <div class="touch foot-touch">
 <p class="touch-h">Get in touch</p>
-<div class="touch-row">
-<a class="tbtn mail-l" href="mailto:rrit.bkr@gmail.com"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="15" height="11" rx="2"/><path d="m3 5.5 7 5.5 7-5.5"/></svg><span><b>Say hello by email</b><small>rrit.bkr@gmail.com</small></span></a>
-<button type="button" class="copy" data-copy="rrit.bkr@gmail.com" aria-label="Copy email address"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="2"/><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2h-6A1.5 1.5 0 0 0 2 3.5v6A1.5 1.5 0 0 0 3.5 11H5"/></svg><span>Copy</span></button>
-</div>
+<a class="tbtn" href="mailto:rrit.bkr@gmail.com"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="15" height="11" rx="2"/><path d="m3 5.5 7 5.5 7-5.5"/></svg><span><b>Say hello by email</b><small>rrit.bkr@gmail.com</small></span></a>
 <a class="tbtn" href="https://www.linkedin.com/in/rritchakraborty02121996/" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M4.5 7.5h2.6V16H4.5zM5.8 3.5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zM8.7 7.5h2.5v1.2c.4-.7 1.3-1.4 2.6-1.4 2.7 0 3.2 1.8 3.2 4.1V16h-2.6v-4.1c0-1 0-2.2-1.4-2.2s-1.6 1.1-1.6 2.1V16H8.7z"/></svg><span><b>Connect on LinkedIn</b><small class="u">linkedin.com/in/rritchakraborty02121996</small></span></a>
 </div>
 </div>
@@ -1136,15 +1124,9 @@ function stepper(root,onChange){
 stepper($('#journey'),function(i){if(i===3)story.start();else story.stop()});
 stepper($('#gameday'));
 
-/* role highlight */
-var disc=$$('.disc li');
-var di=0;function hl(){disc.forEach(function(l,j){l.classList.toggle('on',j===di)})}
-hl();if(!reduce){setInterval(function(){if(document.hidden)return;di=(di+1)%disc.length;hl()},2200)}
 
-/* copy email */
-$$('.copy').forEach(function(b){b.addEventListener('click',function(){var t=b.dataset.copy,lab=$('span',b);
-  function ok(){b.classList.add('done');lab.textContent='Copied';setTimeout(function(){b.classList.remove('done');lab.textContent='Copy'},1800)}
-  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,function(){location.href='mailto:'+t})}else location.href='mailto:'+t})});
+
+
 
 /* scroll screens */
 $$('.device:not(.story)').forEach(function(d){var s=$('.scr',d),m=$('.meter i',d);
