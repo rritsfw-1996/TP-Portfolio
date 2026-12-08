@@ -126,8 +126,8 @@ details.how h5{margin:0 0 8px;font-size:15px}
 .jnav button{display:inline-flex;align-items:center;gap:8px;border-radius:99px;padding:11px 18px;font-weight:600;font-size:15px;border:1.5px solid rgba(255,255,255,.3);background:transparent;color:#fff}
 .jnav button.nx{background:var(--hl);border-color:var(--hl);color:var(--ink)}
 .jnav button:disabled{opacity:.35;cursor:default}
-#j-count{font-size:14px;color:#A9ADC6;font-variant-numeric:tabular-nums}
-@media (max-width:560px){#j-count{display:none}.jnav .pl{display:none}.jnav button{padding:10px 14px;font-size:15px;white-space:nowrap}}
+.jc{font-size:14px;color:#A9ADC6;font-variant-numeric:tabular-nums}
+@media (max-width:560px){.jc{display:none}.jnav .pl{display:none}.jnav button{padding:10px 14px;font-size:15px;white-space:nowrap}}
 
 /* devices */
 .device{position:relative;width:min(100%,290px);margin:0 auto;border-radius:44px;border:10px solid #2A2D44;background:#000;overflow:hidden;box-shadow:0 0 0 1px #45496A,0 24px 50px rgba(0,0,0,.35)}
@@ -168,7 +168,6 @@ details.how h5{margin:0 0 8px;font-size:15px}
 
 /* before/after */
 .ba-wrap{display:grid;gap:12px;justify-items:center}
-.ba-hint{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:700;color:var(--ink);background:var(--hl);padding:8px 14px;border-radius:99px}
 .ba{position:relative;width:min(100%,340px);border-radius:var(--r-md);overflow:hidden;--pos:50%;touch-action:pan-y;user-select:none}
 .ba img{width:100%;pointer-events:none}
 .ba .after{position:absolute;inset:0;clip-path:inset(0 0 0 var(--pos))}
@@ -356,6 +355,110 @@ a.deck .go{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-w
 .tpc img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;object-position:top;margin-bottom:12px;width:100%;box-shadow:0 1px 0 var(--line)}
 .tp{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))!important}
 
+/* hint: interactive guidance */
+.hint{display:flex;width:fit-content;align-items:center;gap:8px;font-size:14px;font-weight:700;line-height:1.3;color:var(--ink);background:var(--hl);padding:7px 14px 7px 10px;border-radius:99px;margin:0 0 16px;box-shadow:0 0 0 4px rgba(255,233,138,.3)}
+.hint svg{flex:none}
+.hint.center{margin:16px auto 0}
+.ba-wrap .hint{margin:0}
+.cue{background:var(--hl)!important;color:var(--ink)!important}
+
+/* hero v5 */
+.hero{padding:64px 0 40px}
+.hero-top{display:grid;grid-template-columns:1.1fr .9fr;gap:24px 56px;align-items:end;margin-bottom:48px}
+@media (max-width:940px){.hero-top{grid-template-columns:1fr}}
+.hero .role{margin:0}
+.hero .lede{margin-bottom:22px}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media (max-width:1000px){.tiles{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.tiles{grid-template-columns:1fr}}
+a.tile{display:flex;flex-direction:column;background:var(--card);border-radius:24px;padding:12px 12px 20px;text-decoration:none;color:var(--ink);border:1.5px solid transparent;transition:border-color .2s,transform .2s}
+a.tile:hover{border-color:var(--ink);transform:translateY(-4px);color:var(--ink)}
+.tile .art{position:relative;display:block;aspect-ratio:4/3;border-radius:16px;overflow:hidden;margin-bottom:16px}
+.tile.t1 .art{background:#DCE2FF}.tile.t2 .art{background:#FFE7BF}.tile.t3 .art{background:#D5EFDF}.tile.t4 .art{background:#E9DEFB}
+.tile .art img{position:absolute;border-radius:10px;box-shadow:0 10px 24px rgba(23,26,48,.22);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.tile .i1{left:8%;top:11%;width:68%;transform:rotate(-4deg)}
+.tile .i2{right:7%;top:38%;width:46%;transform:rotate(5deg)}
+.tile.t3 .i1{left:10%;top:8%;width:42%}.tile.t3 .i2{right:10%;top:20%;width:38%}
+.tile.t4 .i2{width:32%;top:22%}
+a.tile:hover .i1{transform:rotate(-7deg) translate(-6px,-4px)}
+a.tile:hover .i2{transform:rotate(8deg) translate(6px,-6px)}
+.tile .tn{font-size:14px;font-weight:800;color:var(--blue);padding:0 8px}
+.tile b{font-size:22px;line-height:1.15;letter-spacing:-.025em;padding:2px 8px 10px}
+.tile ul{list-style:none;margin:0 0 14px;padding:0 8px;display:grid;gap:4px;font-size:15px;color:var(--ink2)}
+.tile ul li::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--blue);margin:0 8px 2px 0}
+.tile .go{margin-top:auto;padding:0 8px;font-weight:700;font-size:15px;display:flex;align-items:center;gap:6px;color:var(--blue)}
+
+/* chapter dividers */
+.chapter{background:var(--blue);color:#fff;padding:72px 0 64px;margin-top:96px;scroll-margin-top:64px}
+.chapter .wrap{display:grid;grid-template-columns:auto minmax(0,1.4fr) minmax(0,1fr);gap:24px 40px;align-items:end}
+@media (max-width:900px){.chapter .wrap{grid-template-columns:auto 1fr}.ch-toc{grid-column:1/-1}}
+.ch-num{font-size:clamp(72px,11vw,150px);line-height:.78;font-weight:900;letter-spacing:-.06em;color:var(--hl)}
+.ch-txt h2{font-size:clamp(36px,5.6vw,68px);line-height:.98;letter-spacing:-.045em;font-weight:900;margin:0 0 12px}
+.ch-txt p{margin:0;color:#DCE1FF;font-size:18px;max-width:32em}
+.ch-toc ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.ch-toc a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 16px;border-radius:12px;background:rgba(255,255,255,.12);color:#fff;text-decoration:none;font-weight:600;font-size:16px;transition:background .15s}
+.ch-toc a:hover{background:rgba(255,255,255,.24);color:#fff}
+section.cases{padding-top:56px}
+.sub .shead h2{font-size:clamp(30px,4.2vw,48px)}
+section.block.sub{padding-top:72px}
+
+/* game day */
+.stepper.five{grid-template-columns:repeat(5,1fr)}
+.stepper.five::before,.stepper.five::after{left:10%}
+.stepper.five::before{right:10%}
+.stepper.five::after{width:calc(80% * var(--fill))}
+.tpanel[hidden]{display:none}
+.tl-meta{margin:0 0 16px;color:#C8CBE0;font-size:16px}
+.tl-meta b{color:#fff}
+.ideas{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:16px}
+.idea{margin:0;background:rgba(255,255,255,.06);border-radius:var(--r-md);padding:10px 10px 16px}
+.idea .zoom{background:#fff}
+.idea figcaption{padding:12px 4px 0;font-size:15px;color:#C8CBE0;line-height:1.45}
+.idea figcaption b{display:block;color:#fff;font-size:17px;margin:4px 0 4px;line-height:1.25}
+.idea .bk{display:inline-block;font-size:12px;font-weight:700;color:var(--ink);background:#C9D2FF;padding:2px 9px;border-radius:99px}
+#sanjuan a.deck img{max-height:320px;width:auto;margin:0 auto}
+
+/* hero v6 */
+h1.hi{font-size:clamp(24px,2.6vw,32px);line-height:1.2;letter-spacing:-.02em;font-weight:600;color:var(--ink2);margin:0 0 14px}
+.disc{list-style:none;margin:0 0 26px;padding:0;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline}
+.disc li{white-space:nowrap;font-size:clamp(30px,4.6vw,62px);line-height:1.02;letter-spacing:-.045em;font-weight:900;color:var(--ink);position:relative;transition:color .4s}
+.disc li:not(:last-child)::after{content:"/";color:var(--line);font-weight:400;margin-left:14px}
+.disc li span{position:relative;z-index:0;display:inline-block}
+.disc li.on{color:var(--blue)}
+.disc li span::before{content:"";position:absolute;left:-3px;right:-3px;bottom:.06em;height:.3em;background:var(--hl);z-index:-1;transform:scaleX(0);transform-origin:left;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.disc li.on span::before{transform:scaleX(1)}
+.hero-top{align-items:start}
+.hero .lede{margin:0}
+/* get in touch */
+.touch{background:var(--card);border-radius:24px;padding:22px;display:grid;gap:10px;align-self:end}
+.touch-h{margin:0 0 4px;font-size:16px;font-weight:800;color:var(--ink)}
+.touch-row{display:grid;grid-template-columns:1fr auto;gap:8px}
+a.tbtn{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:16px;background:var(--paper);color:var(--ink);text-decoration:none;border:1.5px solid transparent;transition:border-color .15s,background .15s}
+a.tbtn:hover{border-color:var(--blue);color:var(--ink)}
+a.tbtn svg{flex:none;width:40px;height:40px;padding:10px;border-radius:12px;background:var(--blue);color:#fff}
+a.tbtn b{display:block;font-size:17px;line-height:1.2}
+a.tbtn small{display:block;font-size:14px;color:var(--mute);margin-top:2px;overflow-wrap:anywhere}
+.copy{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-width:72px;border-radius:16px;border:1.5px solid var(--line);background:var(--card);font-size:13px;font-weight:700;color:var(--ink2)}
+.copy:hover{border-color:var(--ink)}
+.copy.done{background:var(--hl);border-color:var(--hl);color:var(--ink)}
+/* contact v6 */
+.contact{padding:110px 0 80px}
+.contact-card{background:var(--hl)!important;color:var(--ink)!important;border-radius:34px;padding:clamp(24px,5vw,56px)!important;display:grid;grid-template-columns:1.1fr 1fr!important;gap:28px 48px;align-items:center!important;position:relative;overflow:hidden}
+.contact-card::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:rgba(43,70,224,.1);right:-120px;top:-160px}
+.contact-card > *{position:relative;z-index:1}
+@media (max-width:860px){.contact-card{grid-template-columns:1fr!important}}
+.contact-card h2{color:var(--ink);font-size:clamp(44px,7vw,88px)!important;margin:0!important}
+.contact-card .loc{display:flex;align-items:center;gap:8px;margin:20px 0 22px;font-size:18px;font-weight:700;color:var(--ink)}
+.contact-card .loc svg{color:var(--blue)}
+.contact-card .open{margin:0 0 10px;font-size:15px;font-weight:700;color:var(--ink2)}
+.contact-card .roles{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.contact-card .roles li{background:var(--ink);color:#fff;font-weight:700;font-size:16px;padding:10px 16px;border-radius:99px}
+.foot-touch{box-shadow:0 18px 40px rgba(23,26,48,.12)}
+.contact-card .touch-h{color:var(--ink);font-size:16px;margin:0 0 4px}
+a.tbtn small{overflow-wrap:normal}
+a.tbtn small.u{overflow-wrap:anywhere}
+@media (max-width:560px){.touch{padding:14px}a.tbtn{padding:12px;gap:10px}a.tbtn svg{width:36px;height:36px;padding:9px}a.tbtn b{font-size:16px}a.tbtn small{font-size:13px}.copy{min-width:60px}}
+
 /* lightbox */
 dialog.lb{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100vh;margin:0}
 dialog.lb::backdrop{background:rgba(12,14,28,.92)}
@@ -373,139 +476,115 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 <div class="wrap">
 <a class="brand" href="#top">Rrit Chakraborty</a>
 <ul>
-<li><a href="#work">Case studies</a></li>
-<li><a href="#push">Push notifications</a></li>
-<li><a href="#channels">Email and WhatsApp</a></li>
-<li><a href="#product">Product marketing</a></li>
-<li><a href="#voice">Brand voice</a></li>
-<li><a href="#writing">Long-form</a></li>
-<li><a href="#skills">Skills</a></li>
+<li><a href="#ch1">Strategy</a></li>
+<li><a href="#ch2">Campaigns</a></li>
+<li><a href="#ch3">CRM</a></li>
+<li><a href="#ch4">Product content</a></li>
+<li><a href="#expertise">Expertise</a></li>
 </ul>
-<a class="mail" href="mailto:rrit.bkr@gmail.com">Email</a>
+<a class="mail" href="#contact">Get in touch</a>
 </div>
 </header>
 
 <main id="top">
 
 <section class="hero">
-<div class="wrap hero-grid">
+<div class="wrap">
+<div class="hero-top">
 <div>
-<h1>Rrit Chakraborty</h1>
-<p class="role">Content and digital marketing strategist</p>
-<p class="lede">6 years across quick commerce, B2B SaaS and global media tech. I plan and write content for search (SEO and GEO), CRM (push, WhatsApp, email), campaigns and in-app surfaces. Currently Content &amp; Story Specialist at TransPerfect, Bengaluru.</p>
-<div class="ctas">
-<a class="btn pri" href="mailto:rrit.bkr@gmail.com">Email</a>
-<a class="btn" href="https://www.linkedin.com/in/rritchakraborty02121996/" target="_blank" rel="noopener">LinkedIn</a>
+<h1 class="hi">Hey, I'm Rrit Chakraborty.</h1>
+<ul class="disc" aria-label="What I do">
+<li><span>Content marketing</span></li>
+<li><span>Content strategy</span></li>
+<li><span>Digital marketing</span></li>
+<li><span>Content design</span></li>
+<li><span>SEO and GEO</span></li>
+</ul>
+<p class="lede">6 years across quick commerce, B2B SaaS and global media tech. I plan and write content for search, CRM (push, WhatsApp, email), campaigns and in-app surfaces. Currently Content &amp; Story Specialist at TransPerfect, Bengaluru.</p>
+</div>
+<div class="touch hero-touch">
+<p class="touch-h">Get in touch</p>
+<div class="touch-row">
+<a class="tbtn mail-l" href="mailto:rrit.bkr@gmail.com"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="15" height="11" rx="2"/><path d="m3 5.5 7 5.5 7-5.5"/></svg><span><b>Say hello by email</b><small>rrit.bkr@gmail.com</small></span></a>
+<button type="button" class="copy" data-copy="rrit.bkr@gmail.com" aria-label="Copy email address"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="2"/><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2h-6A1.5 1.5 0 0 0 2 3.5v6A1.5 1.5 0 0 0 3.5 11H5"/></svg><span>Copy</span></button>
+</div>
+<a class="tbtn" href="https://www.linkedin.com/in/rritchakraborty02121996/" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M4.5 7.5h2.6V16H4.5zM5.8 3.5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zM8.7 7.5h2.5v1.2c.4-.7 1.3-1.4 2.6-1.4 2.7 0 3.2 1.8 3.2 4.1V16h-2.6v-4.1c0-1 0-2.2-1.4-2.2s-1.6 1.1-1.6 2.1V16H8.7z"/></svg><span><b>Connect on LinkedIn</b><small class="u">linkedin.com/in/rritchakraborty02121996</small></span></a>
 </div>
 </div>
-<aside class="results" aria-labelledby="res-h">
-<h2 id="res-h">Selected results</h2>
-<ol>
-<li><a href="#seo"><b>#1 non-brand Google result at Domain Authority 4</b><span>ComplyJet, long-tail SEO</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4v12M5 11l5 5 5-5"/></svg></a></li>
-<li><a href="#seo"><b>Cited in Google AI Overviews for 5+ months</b><span>ComplyJet, GEO</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4v12M5 11l5 5 5-5"/></svg></a></li>
-<li><a href="#perishables"><b>One freshness message across 5 channels</b><span>Pincode, perishables category</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4v12M5 11l5 5 5-5"/></svg></a></li>
-</ol>
-<p class="brands">Brands: <strong>Pincode (PhonePe), ComplyJet, Dunkin', Pitch N Hire, TransPerfect</strong></p>
-</aside>
+<div class="tiles" aria-label="Sections of this portfolio">
+<a class="tile t1" href="#ch1">
+<span class="art" aria-hidden="true"><img class="i1" src="deck-cover.jpg" alt="" loading="eager"><img class="i2" src="aio-3.jpg" alt="" loading="eager"></span>
+<span class="tn">01</span>
+<b>Content and SEO strategy</b>
+<ul><li>TransPerfect buyer funnel</li><li>ComplyJet SEO and GEO</li><li>Long-form content</li></ul>
+<span class="go">Go to section <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></span>
+</a>
+<a class="tile t2" href="#ch2">
+<span class="art" aria-hidden="true"><img class="i1" src="sj-mvp.jpg" alt="" loading="eager"><img class="i2" src="camp-hp.webp" alt="" loading="eager"></span>
+<span class="tn">02</span>
+<b>Campaigns and brand</b>
+<ul><li>San Juan Bowl activation</li><li>Father's Day campaign</li><li>Brand voice at scale</li></ul>
+<span class="go">Go to section <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></span>
+</a>
+<a class="tile t3" href="#ch3">
+<span class="art" aria-hidden="true"><img class="i1" src="email-2.webp" alt="" loading="eager"><img class="i2" src="push-lockscreen.webp" alt="" loading="eager"></span>
+<span class="tn">03</span>
+<b>CRM and lifecycle</b>
+<ul><li>Perishables</li><li>Push notifications</li><li>Email and WhatsApp</li><li>Retention and merchandising</li></ul>
+<span class="go">Go to section <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></span>
+</a>
+<a class="tile t4" href="#ch4">
+<span class="art" aria-hidden="true"><img class="i1" src="eor-payroll.jpg" alt="" loading="eager"><img class="i2" src="cat-v1.webp" alt="" loading="eager"></span>
+<span class="tn">04</span>
+<b>Product and on-site content</b>
+<ul><li>All categories page</li><li>Paybooks product pages</li><li>Empty and error states</li></ul>
+<span class="go">Go to section <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></span>
+</a>
+</div>
 </div>
 </section>
 
-<!-- CASE STUDIES -->
-<section class="block" id="work" style="padding-top:64px">
+<header class="chapter" id="ch1">
 <div class="wrap">
-<div class="shead"><h2>Case studies</h2><p>Problem, role and outcome for each. Expand "Problem and approach" for the full detail.</p></div>
+<span class="ch-num" aria-hidden="true">01</span>
+<div class="ch-txt"><h2>Content and SEO strategy</h2><p>Funnel strategy, search and AI visibility, and long-form content for B2B brands.</p></div>
+<nav class="ch-toc" aria-label="In Content and SEO strategy"><ul><li><a href="#funnel">TransPerfect buyer funnel<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a></li><li><a href="#seo">ComplyJet SEO and GEO<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a></li><li><a href="#writing">Long-form content<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a></li></ul></nav>
+</div>
+</header>
 
-<article class="cs" id="perishables">
+<section class="block cases">
+<div class="wrap">
+<article class="cs" id="funnel">
 <div class="cs-top">
 <div>
-<span class="kind">Full-funnel content marketing</span>
-<h3>Perishables: one freshness message, from push notification to delivery box</h3>
-<p class="hook">Fruit, vegetables, meat and dairy had the lowest trust and highest drop-off in the Pincode app. Users couldn't see sourcing or quality checks, and each channel said something different.</p>
+<span class="kind">Case study: B2B content strategy</span>
+<h3>TransPerfect: one buyer funnel for Paybooks, GL TV and GL Live</h3>
+<p class="hook">Three portfolios sell to three different buyers. This strategy proposal sets out how one content funnel can turn their content into qualified pipeline.</p>
 </div>
 <div class="facts">
-<div class="fact"><h4>My role</h4><p>Mapped the category's content across channels, set the core message and reasons to believe, wrote the copy for each touchpoint and briefed design.</p></div>
-<div class="fact"><h4>What shipped</h4><ul><li>Push and WhatsApp messages built on freshness proof points</li><li>A landing page structure with repeatable trust modules</li><li>Six packaging concepts for boxes and bags</li><li>A post-delivery QR story on how the produce was sourced</li></ul></div>
+<div class="fact"><h4>My role</h4><p>Interviewed subject-matter experts, researched competitors and wrote the strategy, from buyer profiles to the search, AEO and execution plans.</p></div>
+<div class="fact"><h4>What it covers</h4><ul><li>A four-stage funnel built on what each buyer is trying to get done</li><li>A qualifying step per portfolio, so Sales only gets real prospects</li><li>A buyer profile for each portfolio</li><li>Search and AEO plan, execution plan and a measure for each stage</li></ul></div>
 </div>
 </div>
-
-<div class="journey" id="journey">
-<p class="hintline"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h12M11 5l4 4-4 4"/></svg>Customer journey in 4 steps. Select a step, or use Next step.</p>
-<div class="stepper" role="tablist" aria-label="Customer journey">
-<button role="tab" data-name="Push notification" id="t1" aria-controls="p1" aria-selected="true"><span class="dot">1</span><span class="lg">Push notification</span><span class="sh">Push</span></button>
-<button role="tab" data-name="Landing page" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1"><span class="dot">2</span><span class="lg">Landing page</span><span class="sh">Page</span></button>
-<button role="tab" data-name="Packaging" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1"><span class="dot">3</span><span class="lg">Packaging</span><span class="sh">Box</span></button>
-<button role="tab" data-name="QR on the box" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1"><span class="dot">4</span><span class="lg">QR on the box</span><span class="sh">QR</span></button>
+<div class="funnel" role="list" aria-label="Funnel stages, in order">
+<div class="stage" role="listitem"><span class="nm">1. Awareness</span><q>Is this a problem for us?</q><p>Scenario posts, polls, expert posts</p><span class="ms"><b>Measure:</b> interactions per post</span></div>
+<div class="stage" role="listitem"><span class="nm">2. Consideration</span><q>How should we solve it?</q><p>Search-led blogs, guides, one gated asset</p><span class="ms"><b>Measure:</b> clicks and downloads</span></div>
+<div class="stage gate" role="listitem"><span class="nm">3. Qualify</span><q>What would this look like for us?</q><p>Paybooks cost estimate, GL TV trial, GL Live event score</p><span class="ms"><b>Measure:</b> qualified leads, trials</span></div>
+<div class="stage" role="listitem"><span class="nm">4. Decision</span><q>Why you, and can we trust you?</q><p>FAQs, trust pages, IT guides, customer stories</p><span class="ms"><b>Measure:</b> calls, demos, proposals</span></div>
 </div>
-
-<div class="panel" role="tabpanel" id="p1" aria-labelledby="t1">
-<div class="pt"><h5>Lead with one proof point</h5><p>Each notification carries one claim the customer can check later: harvested at peak, never frozen, picked today, trusted brands.</p><ul><li>One reason to believe per message</li><li>The same wording reappears on the page and the box</li></ul></div>
-<div><img src="push-lockscreen.webp" width="684" height="1387" alt="Lock screen with four Pincode notifications: Fresh from farms near you, No freezer meat here, Picked today packed today, Fresh from trusted brands" style="width:min(100%,290px);margin:0 auto" loading="lazy"></div>
+<div class="evid">
+<div><b>4</b><span>SMEs interviewed</span></div>
+<div><b>17</b><span>competitors researched</span></div>
+<div><b>3</b><span>portfolios, one funnel</span></div>
+<p>Every idea in the plan is backed by an SME insight and a competitor finding. Stages follow the Jobs To Be Done forces: push, pull, anxiety and habit.</p>
 </div>
-
-<div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
-<div class="pt"><h5>A landing page built on trust modules</h5><ul><li>Hierarchy rebuilt around reasons to believe</li><li>Clear content sections to structure the scroll</li><li>Repeatable modules, like the quality checklist cards</li><li>Sequencing that works for skimmers</li><li>Standard microcopy for quality cues</li></ul></div>
-<div>
-<div class="device" id="lp-device">
-<div class="scr" tabindex="0" aria-label="Perishables landing page. Scroll to see the full page."><img src="perishables-lp.jpg" width="379" height="6323" alt="Full perishables landing page: The daily fresh market hero, trust strip, categories, quality checklist cards, farm origin cards and dairy brands" loading="lazy"></div>
-<div class="meter" aria-hidden="true"><i></i></div>
-<div class="cue" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v10M4 9l4 4 4-4"/></svg>Scroll inside the screen</div>
-</div>
-</div>
-</div>
-
-<div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
-<div class="pt"><h5>Packaging that carries the message home</h5><p>Six concepts for boxes and bags. Each has one line about freshness or the produce inside.</p></div>
-<div>
-<p class="hintline"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M10 2h4v4M6 14H2v-4M14 2 9 7M2 14l5-5"/></svg>Select a box to enlarge it</p>
-<div class="boxes">
-<button class="zoom" data-cap="Cucumber box with a nutrition panel"><img src="box-cucumber.jpg" width="555" height="720" alt="Cucumber box with a per-serving nutrition panel" loading="lazy"></button>
-<button class="zoom" data-cap="Even the bees want first dibs"><img src="box-bees.jpg" width="705" height="540" alt="Box reading Even the bees want first dibs" loading="lazy"></button>
-<button class="zoom" data-cap="In Himachal, wonky apples become wine"><img src="box-wine.jpg" width="861" height="501" alt="Box reading In Himachal, wonky apples become wine" loading="lazy"></button>
-<button class="zoom" data-cap="French fries aren't French. They're Belgian. And they're delicious."><img src="box-fries.jpg" width="729" height="531" alt="Box reading French fries aren't French. They're Belgian. And they're delicious." loading="lazy"></button>
-<button class="zoom" data-cap="Peel me for a whiff of freshness"><img src="box-orange.jpg" width="594" height="636" alt="Orange sticker reading Peel me for a whiff of freshness" loading="lazy"></button>
-<button class="zoom" data-cap="Peek here for a fresher perspective"><img src="box-fresher.jpg" width="729" height="582" alt="Box with a window reading Peek here for a fresher perspective" loading="lazy"></button>
-</div>
-</div>
-</div>
-
-<div class="panel" role="tabpanel" id="p4" aria-labelledby="t4" hidden>
-<div class="pt"><h5>A QR story on the box</h5><p>Scanning the QR opens three story screens about that batch of produce.</p><ul><li>Picked from distant orchards</li><li>Screened by specialists</li><li>Brought to select stores</li></ul></div>
-<div>
-<div class="device story" id="story">
-<div class="screen">
-<div class="bars" aria-hidden="true"><span><i></i></span><span><i></i></span><span><i></i></span></div>
-<img class="on" src="story-1.jpg" width="548" height="1213" alt="Story screen 1: Picked from distant orchards. Only apples with over 90% red blush make it to the next step.">
-<img src="story-2.jpg" width="549" height="1213" alt="Story screen 2: Screened by specialists. Tested 12 or more on the Brix scale.">
-<img src="story-3.jpg" width="550" height="1213" alt="Story screen 3: Brought to select stores. Firmness-graded to 13 or more.">
-<button type="button" class="tap prev" aria-label="Previous story screen"></button>
-<button type="button" class="tap next" aria-label="Next story screen"></button>
-<button type="button" class="pp" aria-label="Pause"><svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><rect x="2" y="1" width="3.5" height="12" rx="1"/><rect x="8.5" y="1" width="3.5" height="12" rx="1"/></svg></button>
-</div>
-</div>
-<p class="story-help"><span><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 3 5 7l4 4"/></svg>Tap left to go back</span><span>Tap right to skip<svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m5 3 4 4-4 4"/></svg></span></p>
-</div>
-</div>
-
-<div class="jnav">
-<button type="button" id="j-prev" aria-label="Previous step" disabled><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg><span class="pl">Previous step</span></button>
-<span id="j-count">Step 1 of 4</span>
-<button type="button" class="nx" id="j-next"><span>Next step</span><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button>
-</div>
-</div>
-
-<details class="how">
-<summary>Problem and approach <span class="pm" aria-hidden="true"></span></summary>
-<div class="in">
-<div><h5>Problem</h5><ul><li>Perishables was a low-trust, high-drop-off category, with no clarity on sourcing, quality checks or freshness.</li><li>Messaging across push, homepage, landing page, delivery and post-purchase was disconnected.</li><li>New users needed consistent reasons to believe and a familiar offline reference point.</li></ul></div>
-<div><h5>Approach</h5><ul><li>Audited the category's content across push, homepage, landing page, packaging, QR and WhatsApp to find gaps.</li><li>Planned a new-user homepage around a local-market structure (greengrocer, butcher, bakery) and briefed design on it.</li><li>Set the creative direction for packaging lines, delivery bags and doorstep cues.</li><li>Wrote the QR stories and one cross-channel messaging framework built on the same freshness proof points.</li></ul></div>
-</div>
-</details>
+<a class="deck" href="content-strategy-deck.html"><img src="deck-cover.jpg" width="1440" height="900" alt="First slide of the content strategy deck: Turning content into a pipeline engine" loading="lazy"><div><b>Content strategy deck</b><span>16 slides: strategy, three buyer profiles, prospects, search and AEO, execution and appendix. Click through it like a presentation.</span><br><span class="go">Open the deck <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div></a>
 </article>
 
 <article class="cs" id="seo">
 <div class="cs-top">
 <div>
-<span class="kind">SEO and GEO</span>
+<span class="kind">Case study: SEO and GEO</span>
 <h3>ComplyJet: long-tail SEO for a GRC startup at Domain Authority 4</h3>
 <p class="hook">Broad GRC keywords belonged to Vanta, Drata and Sprinto, with far larger SEO budgets. I targeted specific, high-intent questions they hadn't covered.</p>
 </div>
@@ -538,231 +617,10 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 </div>
 </details>
 </article>
-
-<article class="cs" id="funnel">
-<div class="cs-top">
-<div>
-<span class="kind">B2B content strategy</span>
-<h3>TransPerfect: one buyer funnel for Paybooks, GL TV and GL Live</h3>
-<p class="hook">Three portfolios sell to three different buyers. This strategy proposal sets out how one content funnel can turn their content into qualified pipeline.</p>
-</div>
-<div class="facts">
-<div class="fact"><h4>My role</h4><p>Interviewed subject-matter experts, researched competitors and wrote the strategy, from buyer profiles to the search, AEO and execution plans.</p></div>
-<div class="fact"><h4>What it covers</h4><ul><li>A four-stage funnel built on what each buyer is trying to get done</li><li>A qualifying step per portfolio, so Sales only gets real prospects</li><li>A buyer profile for each portfolio</li><li>Search and AEO plan, execution plan and a measure for each stage</li></ul></div>
-</div>
-</div>
-<div class="funnel" role="list" aria-label="Funnel stages, in order">
-<div class="stage" role="listitem"><span class="nm">1. Awareness</span><q>Is this a problem for us?</q><p>Scenario posts, polls, expert posts</p><span class="ms"><b>Measure:</b> interactions per post</span></div>
-<div class="stage" role="listitem"><span class="nm">2. Consideration</span><q>How should we solve it?</q><p>Search-led blogs, guides, one gated asset</p><span class="ms"><b>Measure:</b> clicks and downloads</span></div>
-<div class="stage gate" role="listitem"><span class="nm">3. Qualify</span><q>What would this look like for us?</q><p>Paybooks cost estimate, GL TV trial, GL Live event score</p><span class="ms"><b>Measure:</b> qualified leads, trials</span></div>
-<div class="stage" role="listitem"><span class="nm">4. Decision</span><q>Why you, and can we trust you?</q><p>FAQs, trust pages, IT guides, customer stories</p><span class="ms"><b>Measure:</b> calls, demos, proposals</span></div>
-</div>
-<div class="evid">
-<div><b>4</b><span>SMEs interviewed</span></div>
-<div><b>17</b><span>competitors researched</span></div>
-<div><b>3</b><span>portfolios, one funnel</span></div>
-<p>Every idea in the plan is backed by an SME insight and a competitor finding. Stages follow the Jobs To Be Done forces: push, pull, anxiety and habit.</p>
-</div>
-<a class="deck" href="content-strategy-deck.html"><img src="deck-cover.jpg" width="1440" height="900" alt="First slide of the content strategy deck: Turning content into a pipeline engine" loading="lazy"><div><b>Content strategy deck</b><span>16 slides: strategy, three buyer profiles, prospects, search and AEO, execution and appendix. Click through it like a presentation.</span><br><span class="go">Open the deck <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div></a>
-</article>
-
-<article class="cs" id="campaign">
-<div class="cs-top">
-<div>
-<span class="kind">Campaign</span>
-<h3>Father's Day: one campaign theme, homepage to footer</h3>
-<p class="hook">Topical campaigns usually lost their thread between the homepage and the landing page. This one kept a single theme, dad jokes, across every placement.</p>
-</div>
-<div class="facts">
-<div class="fact"><h4>My role</h4><p>Wrote the campaign arc and every header, banner and descriptor. Cleared copy with legal and set pacing and placement with design.</p></div>
-<div class="fact"><h4>Tone brief</h4><p>Warm and witty, not cringey. Each joke sits above a related product.</p></div>
-</div>
-</div>
-<p class="hintline"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M10 2h4v4M6 14H2v-4M14 2 9 7M2 14l5-5"/></svg>Select any image to enlarge it</p>
-<div class="bento">
-<figure class="a"><button class="zoom" data-cap="Homepage title bar: He gave us his best stories. It's your turn."><img src="camp-hp.webp" width="920" height="690" alt="Homepage title bar: Father's Day special, He gave us his best stories, It's your turn" loading="lazy"></button><figcaption>Homepage title bar</figcaption></figure>
-<figure class="b"><button class="zoom" data-cap="Landing page title bar: The man. The myth. The legend."><img src="camp-lp.webp" width="582" height="710" alt="Landing page title bar: The man. The myth. The legend." loading="lazy"></button><figcaption>Landing page title bar</figcaption></figure>
-<figure class="c"><button class="zoom" data-cap="Section header: I used to hate facial hair, but then it grew on me"><img src="camp-sh1.webp" width="687" height="533" alt="Section header joke about facial hair above grooming products" loading="lazy"></button><figcaption>Section header, grooming</figcaption></figure>
-<figure class="d"><button class="zoom" data-cap="Section header: Why don't eggs tell jokes? Because they'd crack each other up"><img src="camp-sh2.webp" width="687" height="533" alt="Section header egg joke above cook-for-him products" loading="lazy"></button><figcaption>Section header, cooking</figcaption></figure>
-<div class="stack c">
-<figure><button class="zoom" data-cap="Banner: Roop tera mastanaa, with unending life advice"><img src="camp-b1.webp" width="807" height="270" alt="Banner: Speakers for remixing Roop tera mastanaa with unending life advice" loading="lazy"></button></figure>
-<figure><button class="zoom" data-cap="Banner: Disco dancer, healthy bites for leg kicks and spins"><img src="camp-b2.webp" width="807" height="294" alt="Banner: Healthy bites to rock those Disco Dancer leg kicks and spins" loading="lazy"></button><figcaption>Landing page banners</figcaption></figure>
-</div>
-<figure class="d"><button class="zoom" data-cap="Footer: I would tell you a construction joke, but I'm still working on it"><img src="camp-footer.webp" width="771" height="533" alt="Footer: Last one, promise. I would tell you a construction joke, but I'm still working on it" loading="lazy"></button><figcaption>Landing page footer</figcaption></figure>
-</div>
-</article>
-
-<article class="cs" id="categories">
-<div class="cs-top">
-<div>
-<span class="kind">Category merchandising</span>
-<h3>"All categories" page: rebuilt for faster browsing</h3>
-<p class="hook">The old page was a flat grid of equal-weight, text-led tiles: the same long, low-clarity layout competitors used.</p>
-</div>
-<div class="facts">
-<div class="fact"><h4>My role</h4><p>Defined the category grouping and naming, and worked with design on the visual system.</p></div>
-<div class="fact"><h4>What shipped</h4><ul><li>A bento grid where product imagery identifies each category</li><li>Quick-access tabs for the most-used categories</li><li>Grouping logic that product and growth teams can extend for seasonal changes</li></ul></div>
-</div>
-</div>
-<div class="cs2-grid">
-<div class="ba-wrap">
-<span class="ba-hint"><svg width="20" height="20" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 6-5 5 5 5M15 6l5 5-5 5"/></svg>Drag the handle to compare</span>
-<div class="ba" style="--pos:50%">
-<img src="cat-before.webp" width="648" height="1311" alt="Before: a flat grid of category tiles">
-<div class="after"><img src="cat-v1.webp" width="648" height="1311" alt="After: a bento grid of categories with product imagery and quick-access tabs"></div>
-<div class="bar"></div>
-<div class="knob" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 22 22" fill="none" stroke="#171A30" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m7 6-5 5 5 5M15 6l5 5-5 5"/></svg></div>
-<span class="lab l">Before</span><span class="lab r">After</span>
-<input type="range" min="0" max="100" value="50" aria-label="Compare the old and new category page">
-</div>
-</div>
-<div class="compare">
-<div><b>Before</b><p>Equal-weight tiles with long text labels. Every category competes for attention, so the page reads as one long list.</p></div>
-<div><b>After</b><p>Tile sizes and product imagery set the order. Tabs at the top cover Fresh, Pharma, Cleaning, Treats and Flowers.</p></div>
-</div>
-</div>
-<details class="how">
-<summary>Problem and approach <span class="pm" aria-hidden="true"></span></summary>
-<div class="in">
-<div><h5>Problem</h5><ul><li>Category pages were generic and literal.</li><li>Flat lists and inconsistent grouping made discovery hard.</li><li>The structure didn't match how people shop.</li></ul></div>
-<div><h5>Approach</h5><ul><li>Regrouped categories around household needs and how each category is shopped.</li><li>Replaced long, uniform lists with a bento grid, curated rows and carousels.</li><li>Matched each group's label, imagery and grid size to reduce scanning effort.</li></ul></div>
-</div>
-</details>
-</article>
 </div>
 </section>
 
-<section class="block dark" id="push" style="padding-bottom:96px">
-<div class="wrap">
-<div class="shead"><h2>Push notifications</h2><p>40 notifications I wrote for Pincode, as live text. Filter by type.</p></div>
-<div class="chips" role="group" aria-label="Filter notifications by type" id="chips"></div>
-<div class="wall clamp" id="wall"></div>
-<button type="button" class="more show" id="more">Show all 40 notifications</button>
-<p class="wall-note" id="wall-note"></p>
-<div class="empties">
-<div style="grid-column:1/-1;margin-bottom:6px"><h3 class="sub-h">Empty and error states</h3><p class="sub-p">In-app messages rewritten to say what happened and what to do next, in the brand's voice.</p></div>
-<figure><button class="zoom" data-cap="Empty state: Lost without directions"><img src="empty-1.webp" width="594" height="1222" alt="Address screen: Lost without directions. Tell us where to send the goodies." loading="lazy"></button><figcaption><b>Lost without directions</b><span>No saved address</span></figcaption></figure>
-<figure><button class="zoom" data-cap="Error state: Search party deployed... came back empty-handed"><img src="empty-2.webp" width="594" height="1222" alt="Search screen: Search party deployed... came back empty-handed, with a Retry button" loading="lazy"></button><figcaption><b>Search party deployed…</b><span>No search results</span></figcaption></figure>
-<figure><button class="zoom" data-cap="Empty state: We haven't moved in yet"><img src="empty-3.webp" width="594" height="1222" alt="Location screen: We haven't moved in yet. But you'll be the first to know when we do." loading="lazy"></button><figcaption><b>We haven't moved in yet</b><span>Area not serviceable</span></figcaption></figure>
-<figure><button class="zoom" data-cap="Empty state: It's lonely in here"><img src="empty-4.webp" width="594" height="1222" alt="Cart screen: It's lonely in here. Add some company (snacks, maybe?)" loading="lazy"></button><figcaption><b>It's lonely in here…</b><span>Empty cart</span></figcaption></figure>
-</div>
-</div>
-</section>
-
-<section class="block" id="retention">
-<div class="wrap">
-<div class="shead"><h2>Retention and merchandising</h2><p>In-app and in-box touchpoints reworked for engagement and referrals.</p></div>
-<div class="wins">
-<article class="win">
-<div><h3>Themed section headers</h3><p>Static header space used for seasonal themes: a Teacher's Day "surprise test" where the products are the answer options, and a "Healthy Mixtape" styled as playlist cards.</p></div>
-<div class="ba-wrap">
-<span class="ba-hint"><svg width="20" height="20" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 6-5 5 5 5M15 6l5 5-5 5"/></svg>Drag the handle to compare</span>
-<div class="ba" style="--pos:50%">
-<img src="sh-before.webp" width="648" height="1331" alt="Before: plain festival banners above product grids" loading="lazy">
-<div class="after"><img src="sh-now.webp" width="648" height="1331" alt="After: Healthy Mixtape playlist cards and a Teacher's Day surprise test header" loading="lazy"></div>
-<div class="bar"></div><div class="knob" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 22 22" fill="none" stroke="#171A30" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m7 6-5 5 5 5M15 6l5 5-5 5"/></svg></div>
-<span class="lab l">Before</span><span class="lab r">After</span>
-<input type="range" min="0" max="100" value="50" aria-label="Compare old and new section headers">
-</div>
-</div>
-</article>
-<article class="win">
-<div><h3>Refer and Earn</h3><p>A text-heavy referral page redesigned as a single gift card with one offer and one call to action. Rewards logic and exposure frequency set with CRM and growth.</p></div>
-<div class="ba-wrap">
-<span class="ba-hint"><svg width="20" height="20" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 6-5 5 5 5M15 6l5 5-5 5"/></svg>Drag the handle to compare</span>
-<div class="ba" style="--pos:50%">
-<img src="refer-before.webp" width="666" height="1364" alt="Before: Refer and Earn page with a QR code and three paragraphs of steps" loading="lazy">
-<div class="after"><img src="refer-now.webp" width="666" height="1364" alt="After: gift-card styled Refer and Earn page with a single Send an invite button" loading="lazy"></div>
-<div class="bar"></div><div class="knob" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 22 22" fill="none" stroke="#171A30" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m7 6-5 5 5 5M15 6l5 5-5 5"/></svg></div>
-<span class="lab l">Before</span><span class="lab r">After</span>
-<input type="range" min="0" max="100" value="50" aria-label="Compare old and new Refer and Earn page">
-</div>
-</div>
-</article>
-<article class="win wide">
-<div><h3>Order insert postcard</h3><p>A postcard in each order. The front shows a partner store owner; the back explains the local-store model in four lines and links to the app with a QR code.</p><p class="small" style="margin-top:12px">Messaging, layout direction and placement with marketing.</p></div>
-<div class="pc">
-<button class="zoom" data-cap="Postcard front"><img src="postcard-front.jpg" width="912" height="1392" alt="Postcard front: a hand holding a phone showing a local store owner handing over a Pincode bag" loading="lazy"></button>
-<button class="zoom" data-cap="Postcard back"><img src="postcard-back.jpg" width="1400" height="939" alt="Postcard back: Dear neighbour, We're Pincode, your 10-minute delivery app, powered by the stores you already know and love" loading="lazy"></button>
-</div>
-</article>
-</div>
-</div>
-</section>
-
-<section class="block" id="channels">
-<div class="wrap">
-<div class="shead"><h2>Email and WhatsApp</h2><p>Campaign emailers for Dunkin' and WhatsApp creatives for Pincode. Copy and visual direction.</p></div>
-<div class="car-bar">
-<p><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h12M11 5l4 4-4 4"/></svg>6 emailers. Use the arrows or scroll sideways.</p>
-<div class="car-ctl"><button type="button" id="car-prev" aria-label="Previous emailer" disabled><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3 5 9l6 6"/></svg></button><button type="button" id="car-next" aria-label="Next emailer"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m7 3 6 6-6 6"/></svg></button></div>
-</div>
-<div class="track" id="track" tabindex="0" aria-label="Dunkin' emailers">
-<figure><button class="zoom" data-cap="Dunkin' x Kozy Beats: Matcha Drop Party"><img src="email-1.webp" width="960" height="1200" alt="Emailer: Matcha Drop Party, free entry" loading="lazy"></button><figcaption>Matcha Drop Party</figcaption></figure>
-<figure><button class="zoom" data-cap="Dunkin': Your next matcha moment is on us"><img src="email-2.webp" width="958" height="1384" alt="Emailer: Your next matcha moment is on us" loading="lazy"></button><figcaption>Matcha loyalty offer</figcaption></figure>
-<figure><button class="zoom" data-cap="Dunkin': Father's Day gift bundle"><img src="email-3.webp" width="957" height="1391" alt="Emailer: Father's Day gift bundle" loading="lazy"></button><figcaption>Father's Day bundle</figcaption></figure>
-<figure><button class="zoom" data-cap="Dunkin': Summer break student offers"><img src="email-4.webp" width="878" height="1422" alt="Emailer: Summer break student offers" loading="lazy"></button><figcaption>Summer break offers</figcaption></figure>
-<figure><button class="zoom" data-cap="Dunkin': Celebrate Philippines National Day with us"><img src="email-5.webp" width="966" height="1391" alt="Emailer: Celebrate Philippines National Day with us" loading="lazy"></button><figcaption>Philippines National Day</figcaption></figure>
-<figure><button class="zoom" data-cap="Dunkin': Catch them before it's too late"><img src="email-6.webp" width="958" height="1390" alt="Emailer: Catch them before it's too late, Mini Monster mystery box" loading="lazy"></button><figcaption>Mini Monster mystery box</figcaption></figure>
-</div>
-<div class="ch-row">
-<div><h3>WhatsApp creatives</h3><p>One message per creative, readable at a glance. Part of push-to-WhatsApp-to-landing-page flows.</p></div>
-<div class="wa">
-<button class="zoom" data-cap="WhatsApp: All items in all sizes"><img src="wa-1.webp" width="1043" height="579" alt="WhatsApp creative: All items in all sizes, single serve, family pack" loading="lazy"></button>
-<button class="zoom" data-cap="WhatsApp: Fresh from your trusted local stores"><img src="wa-2.webp" width="1022" height="581" alt="WhatsApp creative: Fresh from your trusted local stores" loading="lazy"></button>
-<button class="zoom" data-cap="WhatsApp: A sale for every room in the house"><img src="wa-3.webp" width="1044" height="604" alt="WhatsApp creative: A sale for every room in the house" loading="lazy"></button>
-<button class="zoom" data-cap="WhatsApp: She survived you. A treat, just for that."><img src="wa-4.webp" width="1062" height="602" alt="WhatsApp creative for Mother's Day: She survived you. A treat, just for that." loading="lazy"></button>
-</div>
-</div>
-</div>
-</section>
-
-<section class="block" id="product">
-<div class="wrap">
-<div class="shead"><h2>B2B product marketing</h2><p>Product pages and a sponsorship concept for TransPerfect Paybooks, the company's Employer of Record brand.</p></div>
-<div class="tp">
-<a class="tpc" href="employee-lifecycle-management.html"><img src="eor-lifecycle.jpg" width="1440" height="900" alt="" loading="lazy"><span class="k">Web / module page</span><h3>EOR employee lifecycle</h3><p>Positioning and page structure for managing employees from joining to exit.</p><span class="go">Open the page <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
-<a class="tpc" href="labor-compliance-management.html"><img src="eor-compliance.jpg" width="1440" height="900" alt="" loading="lazy"><span class="k">Web / module page</span><h3>EOR labor compliance</h3><p>Statutory deductions, filings and labour law changes, explained for HR buyers.</p><span class="go">Open the page <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
-<a class="tpc" href="payroll-processing.html"><img src="eor-payroll.jpg" width="1440" height="900" alt="" loading="lazy"><span class="k">Web / module page</span><h3>EOR payroll processing</h3><p>Payroll from input collection to payslip, in plain language.</p><span class="go">Open the page <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
-<a class="tpc" href="San-Juan-Bowl-Idea-Book.pdf"><img src="idea-cover.jpg" width="935" height="780" alt="" loading="lazy"><span class="k">Sponsorship idea book (PDF)</span><h3>Paybooks × San Juan Bowl</h3><p>18 activation ideas for TransPerfect's college football bowl game in Puerto Rico, mapped to the fan's game day.</p><span class="go">Open the PDF <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
-</div>
-</div>
-</section>
-
-<section class="block" id="voice">
-<div class="wrap">
-<div class="shead"><h2>Brand voice at scale</h2><p>A tone guide and custom GPTs so the team could produce on-brand push, WhatsApp and banner copy across categories.</p></div>
-<div class="sys">
-<article class="win">
-<div><h3>Tone guide and example bank</h3><p>Brand persona, audience cohorts, content pillars, a content checklist, and bad and good examples for each message type.</p></div>
-<div class="device tablet" id="tg-device">
-<div class="scr" tabindex="0" aria-label="Tone guide excerpt. Scroll to read."><img src="tone-guide.jpg" width="574" height="5942" alt="Tone guide pages: The Pincode persona, key differentiators, audience cohorts, content pillars, content checklist, content ecosystem and bad and good push and WhatsApp examples" loading="lazy"></div>
-<div class="meter" aria-hidden="true"><i></i></div>
-<div class="cue" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v10M4 9l4 4 4-4"/></svg>Scroll inside the screen</div>
-</div>
-<div><h4 style="margin:4px 0 0;font-size:16px">The five content rules</h4>
-<ul class="principles">
-<li><b>Be instantly clear</b><span>If India 2 hesitates, rewrite. No fluff, no guesswork.</span></li>
-<li><b>Lead with the benefit</b><span>Why should they care? Say it upfront.</span></li>
-<li><b>Engaging, never extra</b><span>Effortless for India 1 Alpha, efficient for India 1.</span></li>
-<li><b>Trust over hype</b><span>No gimmicks. Reliable, credible, straight-up.</span></li>
-<li><b>Drive instant action</b><span>Less thinking, more tapping.</span></li>
-</ul></div>
-</article>
-<article class="win">
-<div><h3>Custom GPTs for on-brand copy</h3><p>Prompt frameworks that generate copy within the tone guide's rules.</p></div>
-<ol class="gpt-flow">
-<li><span><b>Choose the format:</b> push title and body, WhatsApp message, banner header and subheader, or carousel header.</span></li>
-<li><span><b>Choose the category:</b> fruit and veg, pharma, snacks, breakfast, beauty or home, each with its own version.</span></li>
-<li><span><b>Add context:</b> cohort, timing and the reason to believe the message needs.</span></li>
-<li><span><b>Output within guardrails:</b> tone, length, benefit first, emoji limits, consistent offer wording and no repeats across channels.</span></li>
-</ol>
-</article>
-</div>
-</div>
-</section>
-
-<section class="block" id="writing">
+<section class="block sub" id="writing">
 <div class="wrap">
 <div class="shead"><h2>Long-form content</h2><p>B2B compliance blogs, news articles and technical documentation.</p></div>
 <div class="writing">
@@ -803,17 +661,388 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 </div>
 </section>
 
-
-
-<section class="block" id="skills">
+<header class="chapter" id="ch2">
 <div class="wrap">
-<div class="shead"><h2>Skills</h2><p>What each area covers, and where to see it on this page.</p></div>
+<span class="ch-num" aria-hidden="true">02</span>
+<div class="ch-txt"><h2>Campaigns and brand</h2><p>Campaign ideas carried across every placement, and the systems that keep a brand voice consistent.</p></div>
+<nav class="ch-toc" aria-label="In Campaigns and brand"><ul><li><a href="#sanjuan">San Juan Bowl activation<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a></li><li><a href="#campaign">Father's Day campaign<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a></li><li><a href="#voice">Brand voice at scale<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a></li></ul></nav>
+</div>
+</header>
+
+<section class="block cases">
+<div class="wrap">
+<article class="cs" id="sanjuan">
+<div class="cs-top">
+<div>
+<span class="kind">Case study: Sponsorship activation</span>
+<h3>San Juan Bowl: 18 ways to launch Paybooks on game day</h3>
+<p class="hook">TransPerfect owns the first FBS college football bowl game in Puerto Rico. The idea book uses it to launch TransPerfect Paybooks, the new Employer of Record brand, with ideas that each echo hiring: day-one badges, offer letters, "hire there" moments.</p>
+</div>
+<div class="facts">
+<div class="fact"><h4>My role</h4><p>Wrote the concept and all 18 ideas, grouped them into five buckets and a finale, and mapped them to the fan's game day.</p></div>
+<div class="fact"><h4>The event</h4><ul><li>TransPerfect San Juan Bowl, 16 December 2026</li><li>Hiram Bithorn Stadium, San Juan</li><li>ACC vs Sun Belt</li></ul></div>
+</div>
+</div>
+<div class="journey" id="gameday">
+<p class="hint"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>Select a moment of the game, or use Next</p>
+<div class="stepper five" role="tablist" aria-label="Game day timeline">
+<button role="tab" data-name="Gates open" id="s1" aria-controls="q1" aria-selected="true"><span class="dot">1</span><span class="lg">Gates open</span><span class="sh">Gates</span></button>
+<button role="tab" data-name="Kickoff" id="s2" aria-controls="q2" aria-selected="false" tabindex="-1"><span class="dot">2</span><span class="lg">Kickoff</span><span class="sh">Kickoff</span></button>
+<button role="tab" data-name="Every play" id="s3" aria-controls="q3" aria-selected="false" tabindex="-1"><span class="dot">3</span><span class="lg">Every play</span><span class="sh">Plays</span></button>
+<button role="tab" data-name="Halftime" id="s4" aria-controls="q4" aria-selected="false" tabindex="-1"><span class="dot">4</span><span class="lg">Halftime</span><span class="sh">Halftime</span></button>
+<button role="tab" data-name="Final whistle" id="s5" aria-controls="q5" aria-selected="false" tabindex="-1"><span class="dot">5</span><span class="lg">Final whistle</span><span class="sh">Whistle</span></button>
+</div>
+<div class="tpanel" role="tabpanel" id="q1" aria-labelledby="s1">
+<p class="tl-meta"><b>Gates open</b> Before kickoff. 4 ideas.</p>
+<div class="ideas"><figure class="idea"><button class="zoom" data-cap="Onboard at the Gate: Fans pick up a "Day One" team badge with a start date and a raffle number, drawn at halftime."><img src="sj-badge.jpg" width="833" height="686" alt="Illustration for Onboard at the Gate" loading="lazy"></button><figcaption><span class="bk">Game day</span><b>Onboard at the Gate</b>Fans pick up a "Day One" team badge with a start date and a raffle number, drawn at halftime.</figcaption></figure><figure class="idea"><button class="zoom" data-cap="Bring Your Team: Local businesses bring their staff in matching colours. The best-dressed crew wins."><img src="sj-crew.jpg" width="546" height="448" alt="Illustration for Bring Your Team" loading="lazy"></button><figcaption><span class="bk">Fan fun</span><b>Bring Your Team</b>Local businesses bring their staff in matching colours. The best-dressed crew wins.</figcaption></figure><figure class="idea"><button class="zoom" data-cap="Paybooks Fan Zone: Passing and kicking challenges with a live leaderboard."><img src="sj-fanzone.jpg" width="546" height="446" alt="Illustration for Paybooks Fan Zone" loading="lazy"></button><figcaption><span class="bk">Fan fun</span><b>Paybooks Fan Zone</b>Passing and kicking challenges with a live leaderboard.</figcaption></figure><figure class="idea"><button class="zoom" data-cap="The Paybooks Playbook: Paybooks sounds like playbook, so fans get a pocket one."><img src="sj-playbook.jpg" width="544" height="448" alt="Illustration for The Paybooks Playbook" loading="lazy"></button><figcaption><span class="bk">Fan fun</span><b>The Paybooks Playbook</b>Paybooks sounds like playbook, so fans get a pocket one.</figcaption></figure></div>
+</div>
+<div class="tpanel" role="tabpanel" id="q2" aria-labelledby="s2" hidden>
+<p class="tl-meta"><b>Kickoff</b> The opening moment. 3 ideas.</p>
+<div class="ideas"><figure class="idea"><button class="zoom" data-cap="Cara o Cruz Coin Toss: A giant coin, called live in English and Spanish."><img src="sj-coin.jpg" width="832" height="686" alt="Illustration for Cara o Cruz Coin Toss" loading="lazy"></button><figcaption><span class="bk">Local flavour</span><b>Cara o Cruz Coin Toss</b>A giant coin, called live in English and Spanish.</figcaption></figure><figure class="idea"><button class="zoom" data-cap="Official Game-Ball Partner: Paybooks branding on the one thing every eye follows."><img src="sj-ball.jpg" width="833" height="686" alt="Illustration for Official Game-Ball Partner" loading="lazy"></button><figcaption><span class="bk">Game day</span><b>Official Game-Ball Partner</b>Paybooks branding on the one thing every eye follows.</figcaption></figure><figure class="idea"><button class="zoom" data-cap="Coquí, the Cheer Frog: Puerto Rico's tiny tree frog leads the crowd."><img src="sj-coqui.jpg" width="830" height="686" alt="Illustration for Coquí, the Cheer Frog" loading="lazy"></button><figcaption><span class="bk">Local flavour</span><b>Coquí, the Cheer Frog</b>Puerto Rico's tiny tree frog leads the crowd.</figcaption></figure></div>
+</div>
+<div class="tpanel" role="tabpanel" id="q3" aria-labelledby="s3" hidden>
+<p class="tl-meta"><b>Every play</b> All four quarters. 6 ideas.</p>
+<div class="ideas"><figure class="idea"><button class="zoom" data-cap="Touchdown, Anywhere: Each touchdown drops a pin on a new country: hire there with Paybooks."><img src="sj-touchdown.jpg" width="540" height="446" alt="Illustration for Touchdown, Anywhere" loading="lazy"></button><figcaption><span class="bk">Big screen</span><b>Touchdown, Anywhere</b>Each touchdown drops a pin on a new country: hire there with Paybooks.</figcaption></figure><figure class="idea"><button class="zoom" data-cap="The Perfect Kick: Branded goalpost pads light up on every kick through the posts."><img src="sj-kick.jpg" width="836" height="686" alt="Illustration for The Perfect Kick" loading="lazy"></button><figcaption><span class="bk">Game day</span><b>The Perfect Kick</b>Branded goalpost pads light up on every kick through the posts.</figcaption></figure><figure class="idea"><button class="zoom" data-cap="The Paybooks Pass: The longest pass of the game gets the Paybooks name."><img src="sj-pass.jpg" width="832" height="686" alt="Illustration for The Paybooks Pass" loading="lazy"></button><figcaption><span class="bk">Headline</span><b>The Paybooks Pass</b>The longest pass of the game gets the Paybooks name.</figcaption></figure><figure class="idea"><button class="zoom" data-cap="Fan of the Quarter: An employee-of-the-month certificate for the loudest fan."><img src="sj-fan.jpg" width="540" height="446" alt="Illustration for Fan of the Quarter" loading="lazy"></button><figcaption><span class="bk">Big screen</span><b>Fan of the Quarter</b>An employee-of-the-month certificate for the loudest fan.</figcaption></figure><figure class="idea"><button class="zoom" data-cap="The Team Behind the Team: Ushers, groundskeepers and vendors get their big-screen moment."><img src="sj-team.jpg" width="540" height="446" alt="Illustration for The Team Behind the Team" loading="lazy"></button><figcaption><span class="bk">Big screen</span><b>The Team Behind the Team</b>Ushers, groundskeepers and vendors get their big-screen moment.</figcaption></figure><figure class="idea"><button class="zoom" data-cap="Blank Speech Bubbles: Cheer props, some left blank for fans to write their own."><img src="sj-bubbles.jpg" width="544" height="446" alt="Illustration for Blank Speech Bubbles" loading="lazy"></button><figcaption><span class="bk">Fan fun</span><b>Blank Speech Bubbles</b>Cheer props, some left blank for fans to write their own.</figcaption></figure></div>
+</div>
+<div class="tpanel" role="tabpanel" id="q4" aria-labelledby="s4" hidden>
+<p class="tl-meta"><b>Halftime</b> The big break. 2 ideas.</p>
+<div class="ideas"><figure class="idea"><button class="zoom" data-cap="The Paybooks Halftime Show: A headline Puerto Rican artist, presented by Paybooks. Proposed: Young Miko."><img src="sj-halftime.jpg" width="884" height="728" alt="Illustration for The Paybooks Halftime Show" loading="lazy"></button><figcaption><span class="bk">Finale</span><b>The Paybooks Halftime Show</b>A headline Puerto Rican artist, presented by Paybooks. Proposed: Young Miko.</figcaption></figure><figure class="idea"><button class="zoom" data-cap="Halftime Tryouts: Three fans, one spot on the team. The winner gets "signed"."><img src="sj-tryouts.jpg" width="544" height="448" alt="Illustration for Halftime Tryouts" loading="lazy"></button><figcaption><span class="bk">Fan fun</span><b>Halftime Tryouts</b>Three fans, one spot on the team. The winner gets "signed".</figcaption></figure></div>
+</div>
+<div class="tpanel" role="tabpanel" id="q5" aria-labelledby="s5" hidden>
+<p class="tl-meta"><b>Final whistle</b> And overtime. 3 ideas.</p>
+<div class="ideas"><figure class="idea"><button class="zoom" data-cap="Game MVP: An MVP award presented by Paybooks, optionally revealed as an offer letter."><img src="sj-mvp.jpg" width="834" height="686" alt="Illustration for Game MVP" loading="lazy"></button><figcaption><span class="bk">Headline</span><b>Game MVP</b>An MVP award presented by Paybooks, optionally revealed as an offer letter.</figcaption></figure><figure class="idea"><button class="zoom" data-cap="Stick With the Team: Fans still seated at the whistle get a giveaway. Bigger in overtime."><img src="sj-stick.jpg" width="833" height="686" alt="Illustration for Stick With the Team" loading="lazy"></button><figcaption><span class="bk">Game day</span><b>Stick With the Team</b>Fans still seated at the whistle get a giveaway. Bigger in overtime.</figcaption></figure><figure class="idea"><button class="zoom" data-cap="Limited-Edition Merch: San Juan Bowl × Paybooks jerseys, tees, caps and footballs."><img src="sj-merch.jpg" width="544" height="446" alt="Illustration for Limited-Edition Merch" loading="lazy"></button><figcaption><span class="bk">Fan fun</span><b>Limited-Edition Merch</b>San Juan Bowl × Paybooks jerseys, tees, caps and footballs.</figcaption></figure></div>
+</div>
+<div class="jnav">
+<button type="button" class="jp" aria-label="Previous moment" disabled><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg><span class="pl">Previous</span></button>
+<span class="jc">Moment 1 of 5</span>
+<button type="button" class="jn nx"><span>Next</span><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button>
+</div>
+</div>
+<a class="deck" href="San-Juan-Bowl-Idea-Book.pdf"><img src="idea-cover.jpg" width="935" height="780" alt="Cover of the idea book: Hire anywhere. Build everywhere." loading="lazy"><div><b>Idea book</b><span>6-page PDF with every idea, its illustration and how it plays out in the stadium.</span><br><span class="go">Open the PDF <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div></a>
+</article>
+
+<article class="cs" id="campaign">
+<div class="cs-top">
+<div>
+<span class="kind">Case study: Campaign</span>
+<h3>Father's Day: one campaign theme, homepage to footer</h3>
+<p class="hook">Topical campaigns usually lost their thread between the homepage and the landing page. This one kept a single theme, dad jokes, across every placement.</p>
+</div>
+<div class="facts">
+<div class="fact"><h4>My role</h4><p>Wrote the campaign arc and every header, banner and descriptor. Cleared copy with legal and set pacing and placement with design.</p></div>
+<div class="fact"><h4>Tone brief</h4><p>Warm and witty, not cringey. Each joke sits above a related product.</p></div>
+</div>
+</div>
+<p class="hint"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M10 2h4v4M6 14H2v-4M14 2 9 7M2 14l5-5"/></svg>Select any image to enlarge it</p>
+<div class="bento">
+<figure class="a"><button class="zoom" data-cap="Homepage title bar: He gave us his best stories. It's your turn."><img src="camp-hp.webp" width="920" height="690" alt="Homepage title bar: Father's Day special, He gave us his best stories, It's your turn" loading="lazy"></button><figcaption>Homepage title bar</figcaption></figure>
+<figure class="b"><button class="zoom" data-cap="Landing page title bar: The man. The myth. The legend."><img src="camp-lp.webp" width="582" height="710" alt="Landing page title bar: The man. The myth. The legend." loading="lazy"></button><figcaption>Landing page title bar</figcaption></figure>
+<figure class="c"><button class="zoom" data-cap="Section header: I used to hate facial hair, but then it grew on me"><img src="camp-sh1.webp" width="687" height="533" alt="Section header joke about facial hair above grooming products" loading="lazy"></button><figcaption>Section header, grooming</figcaption></figure>
+<figure class="d"><button class="zoom" data-cap="Section header: Why don't eggs tell jokes? Because they'd crack each other up"><img src="camp-sh2.webp" width="687" height="533" alt="Section header egg joke above cook-for-him products" loading="lazy"></button><figcaption>Section header, cooking</figcaption></figure>
+<div class="stack c">
+<figure><button class="zoom" data-cap="Banner: Roop tera mastanaa, with unending life advice"><img src="camp-b1.webp" width="807" height="270" alt="Banner: Speakers for remixing Roop tera mastanaa with unending life advice" loading="lazy"></button></figure>
+<figure><button class="zoom" data-cap="Banner: Disco dancer, healthy bites for leg kicks and spins"><img src="camp-b2.webp" width="807" height="294" alt="Banner: Healthy bites to rock those Disco Dancer leg kicks and spins" loading="lazy"></button><figcaption>Landing page banners</figcaption></figure>
+</div>
+<figure class="d"><button class="zoom" data-cap="Footer: I would tell you a construction joke, but I'm still working on it"><img src="camp-footer.webp" width="771" height="533" alt="Footer: Last one, promise. I would tell you a construction joke, but I'm still working on it" loading="lazy"></button><figcaption>Landing page footer</figcaption></figure>
+</div>
+</article>
+</div>
+</section>
+
+<section class="block sub" id="voice">
+<div class="wrap">
+<div class="shead"><h2>Brand voice at scale</h2><p>A tone guide and custom GPTs so the team could produce on-brand push, WhatsApp and banner copy across categories.</p></div>
+<div class="sys">
+<article class="win">
+<div><h3>Tone guide and example bank</h3><p>Brand persona, audience cohorts, content pillars, a content checklist, and bad and good examples for each message type.</p></div>
+<div class="device tablet" id="tg-device">
+<div class="scr" tabindex="0" aria-label="Tone guide excerpt. Scroll to read."><img src="tone-guide.jpg" width="574" height="5942" alt="Tone guide pages: The Pincode persona, key differentiators, audience cohorts, content pillars, content checklist, content ecosystem and bad and good push and WhatsApp examples" loading="lazy"></div>
+<div class="meter" aria-hidden="true"><i></i></div>
+<div class="cue" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v10M4 9l4 4 4-4"/></svg>Scroll inside the screen</div>
+</div>
+<div><h4 style="margin:4px 0 0;font-size:16px">The five content rules</h4>
+<ul class="principles">
+<li><b>Be instantly clear</b><span>If India 2 hesitates, rewrite. No fluff, no guesswork.</span></li>
+<li><b>Lead with the benefit</b><span>Why should they care? Say it upfront.</span></li>
+<li><b>Engaging, never extra</b><span>Effortless for India 1 Alpha, efficient for India 1.</span></li>
+<li><b>Trust over hype</b><span>No gimmicks. Reliable, credible, straight-up.</span></li>
+<li><b>Drive instant action</b><span>Less thinking, more tapping.</span></li>
+</ul></div>
+</article>
+<article class="win">
+<div><h3>Custom GPTs for on-brand copy</h3><p>Prompt frameworks that generate copy within the tone guide's rules.</p></div>
+<ol class="gpt-flow">
+<li><span><b>Choose the format:</b> push title and body, WhatsApp message, banner header and subheader, or carousel header.</span></li>
+<li><span><b>Choose the category:</b> fruit and veg, pharma, snacks, breakfast, beauty or home, each with its own version.</span></li>
+<li><span><b>Add context:</b> cohort, timing and the reason to believe the message needs.</span></li>
+<li><span><b>Output within guardrails:</b> tone, length, benefit first, emoji limits, consistent offer wording and no repeats across channels.</span></li>
+</ol>
+</article>
+</div>
+</div>
+</section>
+
+<header class="chapter" id="ch3">
+<div class="wrap">
+<span class="ch-num" aria-hidden="true">03</span>
+<div class="ch-txt"><h2>CRM and lifecycle</h2><p>Messaging across push, WhatsApp, email and in-box touchpoints, built to drive orders and referrals.</p></div>
+<nav class="ch-toc" aria-label="In CRM and lifecycle"><ul><li><a href="#perishables">Perishables<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a></li><li><a href="#push">Push notifications<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a></li><li><a href="#channels">Email and WhatsApp<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a></li><li><a href="#retention">Retention and merchandising<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a></li></ul></nav>
+</div>
+</header>
+
+<section class="block cases">
+<div class="wrap">
+<article class="cs" id="perishables">
+<div class="cs-top">
+<div>
+<span class="kind">Case study: Full-funnel content marketing</span>
+<h3>Perishables: one freshness message, from push notification to delivery box</h3>
+<p class="hook">Fruit, vegetables, meat and dairy had the lowest trust and highest drop-off in the Pincode app. Users couldn't see sourcing or quality checks, and each channel said something different.</p>
+</div>
+<div class="facts">
+<div class="fact"><h4>My role</h4><p>Mapped the category's content across channels, set the core message and reasons to believe, wrote the copy for each touchpoint and briefed design.</p></div>
+<div class="fact"><h4>What shipped</h4><ul><li>Push and WhatsApp messages built on freshness proof points</li><li>A landing page structure with repeatable trust modules</li><li>Six packaging concepts for boxes and bags</li><li>A post-delivery QR story on how the produce was sourced</li></ul></div>
+</div>
+</div>
+
+<div class="journey" id="journey">
+<p class="hint"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>Select a step, or use Next</p>
+<div class="stepper" role="tablist" aria-label="Customer journey">
+<button role="tab" data-name="Push notification" id="t1" aria-controls="p1" aria-selected="true"><span class="dot">1</span><span class="lg">Push notification</span><span class="sh">Push</span></button>
+<button role="tab" data-name="Landing page" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1"><span class="dot">2</span><span class="lg">Landing page</span><span class="sh">Page</span></button>
+<button role="tab" data-name="Packaging" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1"><span class="dot">3</span><span class="lg">Packaging</span><span class="sh">Box</span></button>
+<button role="tab" data-name="QR on the box" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1"><span class="dot">4</span><span class="lg">QR on the box</span><span class="sh">QR</span></button>
+</div>
+
+<div class="panel" role="tabpanel" id="p1" aria-labelledby="t1">
+<div class="pt"><h5>Lead with one proof point</h5><p>Each notification carries one claim the customer can check later: harvested at peak, never frozen, picked today, trusted brands.</p><ul><li>One reason to believe per message</li><li>The same wording reappears on the page and the box</li></ul></div>
+<div><img src="push-lockscreen.webp" width="684" height="1387" alt="Lock screen with four Pincode notifications: Fresh from farms near you, No freezer meat here, Picked today packed today, Fresh from trusted brands" style="width:min(100%,290px);margin:0 auto" loading="lazy"></div>
+</div>
+
+<div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+<div class="pt"><h5>A landing page built on trust modules</h5><ul><li>Hierarchy rebuilt around reasons to believe</li><li>Clear content sections to structure the scroll</li><li>Repeatable modules, like the quality checklist cards</li><li>Sequencing that works for skimmers</li><li>Standard microcopy for quality cues</li></ul></div>
+<div>
+<div class="device" id="lp-device">
+<div class="scr" tabindex="0" aria-label="Perishables landing page. Scroll to see the full page."><img src="perishables-lp.jpg" width="379" height="6323" alt="Full perishables landing page: The daily fresh market hero, trust strip, categories, quality checklist cards, farm origin cards and dairy brands" loading="lazy"></div>
+<div class="meter" aria-hidden="true"><i></i></div>
+<div class="cue" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v10M4 9l4 4 4-4"/></svg>Scroll inside the screen</div>
+</div>
+</div>
+</div>
+
+<div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+<div class="pt"><h5>Packaging that carries the message home</h5><p>Six concepts for boxes and bags. Each has one line about freshness or the produce inside.</p></div>
+<div>
+<p class="hint"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M10 2h4v4M6 14H2v-4M14 2 9 7M2 14l5-5"/></svg>Select a box to enlarge it</p>
+<div class="boxes">
+<button class="zoom" data-cap="Cucumber box with a nutrition panel"><img src="box-cucumber.jpg" width="555" height="720" alt="Cucumber box with a per-serving nutrition panel" loading="lazy"></button>
+<button class="zoom" data-cap="Even the bees want first dibs"><img src="box-bees.jpg" width="705" height="540" alt="Box reading Even the bees want first dibs" loading="lazy"></button>
+<button class="zoom" data-cap="In Himachal, wonky apples become wine"><img src="box-wine.jpg" width="861" height="501" alt="Box reading In Himachal, wonky apples become wine" loading="lazy"></button>
+<button class="zoom" data-cap="French fries aren't French. They're Belgian. And they're delicious."><img src="box-fries.jpg" width="729" height="531" alt="Box reading French fries aren't French. They're Belgian. And they're delicious." loading="lazy"></button>
+<button class="zoom" data-cap="Peel me for a whiff of freshness"><img src="box-orange.jpg" width="594" height="636" alt="Orange sticker reading Peel me for a whiff of freshness" loading="lazy"></button>
+<button class="zoom" data-cap="Peek here for a fresher perspective"><img src="box-fresher.jpg" width="729" height="582" alt="Box with a window reading Peek here for a fresher perspective" loading="lazy"></button>
+</div>
+</div>
+</div>
+
+<div class="panel" role="tabpanel" id="p4" aria-labelledby="t4" hidden>
+<div class="pt"><h5>A QR story on the box</h5><p>Scanning the QR opens three story screens about that batch of produce.</p><ul><li>Picked from distant orchards</li><li>Screened by specialists</li><li>Brought to select stores</li></ul></div>
+<div>
+<div class="device story" id="story">
+<div class="screen">
+<div class="bars" aria-hidden="true"><span><i></i></span><span><i></i></span><span><i></i></span></div>
+<img class="on" src="story-1.jpg" width="548" height="1213" alt="Story screen 1: Picked from distant orchards. Only apples with over 90% red blush make it to the next step.">
+<img src="story-2.jpg" width="549" height="1213" alt="Story screen 2: Screened by specialists. Tested 12 or more on the Brix scale.">
+<img src="story-3.jpg" width="550" height="1213" alt="Story screen 3: Brought to select stores. Firmness-graded to 13 or more.">
+<button type="button" class="tap prev" aria-label="Previous story screen"></button>
+<button type="button" class="tap next" aria-label="Next story screen"></button>
+<button type="button" class="pp" aria-label="Pause"><svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><rect x="2" y="1" width="3.5" height="12" rx="1"/><rect x="8.5" y="1" width="3.5" height="12" rx="1"/></svg></button>
+</div>
+</div>
+<p class="hint center"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>Tap right to skip, left to go back</p>
+</div>
+</div>
+
+<div class="jnav">
+<button type="button" class="jp" aria-label="Previous step" disabled><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg><span class="pl">Previous step</span></button>
+<span class="jc">Step 1 of 4</span>
+<button type="button" class="jn nx"><span>Next step</span><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button>
+</div>
+</div>
+
+<details class="how">
+<summary>Problem and approach <span class="pm" aria-hidden="true"></span></summary>
+<div class="in">
+<div><h5>Problem</h5><ul><li>Perishables was a low-trust, high-drop-off category, with no clarity on sourcing, quality checks or freshness.</li><li>Messaging across push, homepage, landing page, delivery and post-purchase was disconnected.</li><li>New users needed consistent reasons to believe and a familiar offline reference point.</li></ul></div>
+<div><h5>Approach</h5><ul><li>Audited the category's content across push, homepage, landing page, packaging, QR and WhatsApp to find gaps.</li><li>Planned a new-user homepage around a local-market structure (greengrocer, butcher, bakery) and briefed design on it.</li><li>Set the creative direction for packaging lines, delivery bags and doorstep cues.</li><li>Wrote the QR stories and one cross-channel messaging framework built on the same freshness proof points.</li></ul></div>
+</div>
+</details>
+</article>
+</div>
+</section>
+
+<section class="block sub dark" id="push" style="padding-bottom:96px">
+<div class="wrap">
+<div class="shead"><h2>Push notifications</h2><p>40 notifications I wrote for Pincode, as live text. Filter by type.</p></div>
+<p class="hint"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>Filter by type</p>
+<div class="chips" role="group" aria-label="Filter notifications by type" id="chips"></div>
+<div class="wall clamp" id="wall"></div>
+<button type="button" class="more show" id="more">Show all 40 notifications</button>
+<p class="wall-note" id="wall-note"></p>
+</div>
+</section>
+
+<section class="block sub" id="channels">
+<div class="wrap">
+<div class="shead"><h2>Email and WhatsApp</h2><p>Campaign emailers for Dunkin' and WhatsApp creatives for Pincode. Copy and visual direction.</p></div>
+<div class="car-bar">
+<p class="hint" style="margin:0"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>Use the arrows or scroll sideways</p>
+<div class="car-ctl"><button type="button" id="car-prev" aria-label="Previous emailer" disabled><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3 5 9l6 6"/></svg></button><button type="button" id="car-next" aria-label="Next emailer"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m7 3 6 6-6 6"/></svg></button></div>
+</div>
+<div class="track" id="track" tabindex="0" aria-label="Dunkin' emailers">
+<figure><button class="zoom" data-cap="Dunkin' x Kozy Beats: Matcha Drop Party"><img src="email-1.webp" width="960" height="1200" alt="Emailer: Matcha Drop Party, free entry" loading="lazy"></button><figcaption>Matcha Drop Party</figcaption></figure>
+<figure><button class="zoom" data-cap="Dunkin': Your next matcha moment is on us"><img src="email-2.webp" width="958" height="1384" alt="Emailer: Your next matcha moment is on us" loading="lazy"></button><figcaption>Matcha loyalty offer</figcaption></figure>
+<figure><button class="zoom" data-cap="Dunkin': Father's Day gift bundle"><img src="email-3.webp" width="957" height="1391" alt="Emailer: Father's Day gift bundle" loading="lazy"></button><figcaption>Father's Day bundle</figcaption></figure>
+<figure><button class="zoom" data-cap="Dunkin': Summer break student offers"><img src="email-4.webp" width="878" height="1422" alt="Emailer: Summer break student offers" loading="lazy"></button><figcaption>Summer break offers</figcaption></figure>
+<figure><button class="zoom" data-cap="Dunkin': Celebrate Philippines National Day with us"><img src="email-5.webp" width="966" height="1391" alt="Emailer: Celebrate Philippines National Day with us" loading="lazy"></button><figcaption>Philippines National Day</figcaption></figure>
+<figure><button class="zoom" data-cap="Dunkin': Catch them before it's too late"><img src="email-6.webp" width="958" height="1390" alt="Emailer: Catch them before it's too late, Mini Monster mystery box" loading="lazy"></button><figcaption>Mini Monster mystery box</figcaption></figure>
+</div>
+<div class="ch-row">
+<div><h3>WhatsApp creatives</h3><p>One message per creative, readable at a glance. Part of push-to-WhatsApp-to-landing-page flows.</p></div>
+<div class="wa">
+<button class="zoom" data-cap="WhatsApp: All items in all sizes"><img src="wa-1.webp" width="1043" height="579" alt="WhatsApp creative: All items in all sizes, single serve, family pack" loading="lazy"></button>
+<button class="zoom" data-cap="WhatsApp: Fresh from your trusted local stores"><img src="wa-2.webp" width="1022" height="581" alt="WhatsApp creative: Fresh from your trusted local stores" loading="lazy"></button>
+<button class="zoom" data-cap="WhatsApp: A sale for every room in the house"><img src="wa-3.webp" width="1044" height="604" alt="WhatsApp creative: A sale for every room in the house" loading="lazy"></button>
+<button class="zoom" data-cap="WhatsApp: She survived you. A treat, just for that."><img src="wa-4.webp" width="1062" height="602" alt="WhatsApp creative for Mother's Day: She survived you. A treat, just for that." loading="lazy"></button>
+</div>
+</div>
+</div>
+</section>
+
+<section class="block sub" id="retention">
+<div class="wrap">
+<div class="shead"><h2>Retention and merchandising</h2><p>In-app and in-box touchpoints reworked for engagement and referrals.</p></div>
+<div class="wins">
+<article class="win">
+<div><h3>Themed section headers</h3><p>Static header space used for seasonal themes: a Teacher's Day "surprise test" where the products are the answer options, and a "Healthy Mixtape" styled as playlist cards.</p></div>
+<div class="ba-wrap">
+<span class="hint"><svg width="18" height="18" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 6-5 5 5 5M15 6l5 5-5 5"/></svg>Drag the handle to compare</span>
+<div class="ba" style="--pos:50%">
+<img src="sh-before.webp" width="648" height="1331" alt="Before: plain festival banners above product grids" loading="lazy">
+<div class="after"><img src="sh-now.webp" width="648" height="1331" alt="After: Healthy Mixtape playlist cards and a Teacher's Day surprise test header" loading="lazy"></div>
+<div class="bar"></div><div class="knob" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 22 22" fill="none" stroke="#171A30" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m7 6-5 5 5 5M15 6l5 5-5 5"/></svg></div>
+<span class="lab l">Before</span><span class="lab r">After</span>
+<input type="range" min="0" max="100" value="50" aria-label="Compare old and new section headers">
+</div>
+</div>
+</article>
+<article class="win">
+<div><h3>Refer and Earn</h3><p>A text-heavy referral page redesigned as a single gift card with one offer and one call to action. Rewards logic and exposure frequency set with CRM and growth.</p></div>
+<div class="ba-wrap">
+<span class="hint"><svg width="18" height="18" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 6-5 5 5 5M15 6l5 5-5 5"/></svg>Drag the handle to compare</span>
+<div class="ba" style="--pos:50%">
+<img src="refer-before.webp" width="666" height="1364" alt="Before: Refer and Earn page with a QR code and three paragraphs of steps" loading="lazy">
+<div class="after"><img src="refer-now.webp" width="666" height="1364" alt="After: gift-card styled Refer and Earn page with a single Send an invite button" loading="lazy"></div>
+<div class="bar"></div><div class="knob" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 22 22" fill="none" stroke="#171A30" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m7 6-5 5 5 5M15 6l5 5-5 5"/></svg></div>
+<span class="lab l">Before</span><span class="lab r">After</span>
+<input type="range" min="0" max="100" value="50" aria-label="Compare old and new Refer and Earn page">
+</div>
+</div>
+</article>
+<article class="win wide">
+<div><h3>Order insert postcard</h3><p>A postcard in each order. The front shows a partner store owner; the back explains the local-store model in four lines and links to the app with a QR code.</p><p class="small" style="margin-top:12px">Messaging, layout direction and placement with marketing.</p></div>
+<div class="pc">
+<button class="zoom" data-cap="Postcard front"><img src="postcard-front.jpg" width="912" height="1392" alt="Postcard front: a hand holding a phone showing a local store owner handing over a Pincode bag" loading="lazy"></button>
+<button class="zoom" data-cap="Postcard back"><img src="postcard-back.jpg" width="1400" height="939" alt="Postcard back: Dear neighbour, We're Pincode, your 10-minute delivery app, powered by the stores you already know and love" loading="lazy"></button>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<header class="chapter" id="ch4">
+<div class="wrap">
+<span class="ch-num" aria-hidden="true">04</span>
+<div class="ch-txt"><h2>Product and on-site content</h2><p>Page structure, merchandising and microcopy for apps and B2B product pages.</p></div>
+<nav class="ch-toc" aria-label="In Product and on-site content"><ul><li><a href="#categories">All categories page<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a></li><li><a href="#product">Paybooks product pages<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a></li><li><a href="#empty">Empty and error states<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a></li></ul></nav>
+</div>
+</header>
+
+<section class="block cases">
+<div class="wrap">
+<article class="cs" id="categories">
+<div class="cs-top">
+<div>
+<span class="kind">Case study: Category merchandising</span>
+<h3>"All categories" page: rebuilt for faster browsing</h3>
+<p class="hook">The old page was a flat grid of equal-weight, text-led tiles: the same long, low-clarity layout competitors used.</p>
+</div>
+<div class="facts">
+<div class="fact"><h4>My role</h4><p>Defined the category grouping and naming, and worked with design on the visual system.</p></div>
+<div class="fact"><h4>What shipped</h4><ul><li>A bento grid where product imagery identifies each category</li><li>Quick-access tabs for the most-used categories</li><li>Grouping logic that product and growth teams can extend for seasonal changes</li></ul></div>
+</div>
+</div>
+<div class="cs2-grid">
+<div class="ba-wrap">
+<span class="hint"><svg width="18" height="18" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 6-5 5 5 5M15 6l5 5-5 5"/></svg>Drag the handle to compare</span>
+<div class="ba" style="--pos:50%">
+<img src="cat-before.webp" width="648" height="1311" alt="Before: a flat grid of category tiles">
+<div class="after"><img src="cat-v1.webp" width="648" height="1311" alt="After: a bento grid of categories with product imagery and quick-access tabs"></div>
+<div class="bar"></div>
+<div class="knob" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 22 22" fill="none" stroke="#171A30" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m7 6-5 5 5 5M15 6l5 5-5 5"/></svg></div>
+<span class="lab l">Before</span><span class="lab r">After</span>
+<input type="range" min="0" max="100" value="50" aria-label="Compare the old and new category page">
+</div>
+</div>
+<div class="compare">
+<div><b>Before</b><p>Equal-weight tiles with long text labels. Every category competes for attention, so the page reads as one long list.</p></div>
+<div><b>After</b><p>Tile sizes and product imagery set the order. Tabs at the top cover Fresh, Pharma, Cleaning, Treats and Flowers.</p></div>
+</div>
+</div>
+<details class="how">
+<summary>Problem and approach <span class="pm" aria-hidden="true"></span></summary>
+<div class="in">
+<div><h5>Problem</h5><ul><li>Category pages were generic and literal.</li><li>Flat lists and inconsistent grouping made discovery hard.</li><li>The structure didn't match how people shop.</li></ul></div>
+<div><h5>Approach</h5><ul><li>Regrouped categories around household needs and how each category is shopped.</li><li>Replaced long, uniform lists with a bento grid, curated rows and carousels.</li><li>Matched each group's label, imagery and grid size to reduce scanning effort.</li></ul></div>
+</div>
+</details>
+</article>
+</div>
+</section>
+
+<section class="block sub" id="product">
+<div class="wrap">
+<div class="shead"><h2>Paybooks product pages</h2><p>Employer of Record module pages for TransPerfect Paybooks: positioning, structure and copy.</p></div>
+<div class="tp">
+<a class="tpc" href="employee-lifecycle-management.html"><img src="eor-lifecycle.jpg" width="1440" height="900" alt="" loading="lazy"><span class="k">Web / module page</span><h3>EOR employee lifecycle</h3><p>Positioning and page structure for managing employees from joining to exit.</p><span class="go">Open the page <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+<a class="tpc" href="labor-compliance-management.html"><img src="eor-compliance.jpg" width="1440" height="900" alt="" loading="lazy"><span class="k">Web / module page</span><h3>EOR labor compliance</h3><p>Statutory deductions, filings and labour law changes, explained for HR buyers.</p><span class="go">Open the page <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+<a class="tpc" href="payroll-processing.html"><img src="eor-payroll.jpg" width="1440" height="900" alt="" loading="lazy"><span class="k">Web / module page</span><h3>EOR payroll processing</h3><p>Payroll from input collection to payslip, in plain language.</p><span class="go">Open the page <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+</div>
+</div>
+</section>
+
+<section class="block sub dark" id="empty" style="padding-bottom:96px">
+<div class="wrap">
+<div class="shead"><h2>Empty and error states</h2><p>In-app messages rewritten to say what happened and what to do next, in the brand's voice.</p></div>
+<p class="hint"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M10 2h4v4M6 14H2v-4M14 2 9 7M2 14l5-5"/></svg>Select any screen to enlarge it</p>
+<div class="empties">
+<figure><button class="zoom" data-cap="Empty state: Lost without directions"><img src="empty-1.webp" width="594" height="1222" alt="Address screen: Lost without directions. Tell us where to send the goodies." loading="lazy"></button><figcaption><b>Lost without directions</b><span>No saved address</span></figcaption></figure>
+<figure><button class="zoom" data-cap="Error state: Search party deployed... came back empty-handed"><img src="empty-2.webp" width="594" height="1222" alt="Search screen: Search party deployed... came back empty-handed, with a Retry button" loading="lazy"></button><figcaption><b>Search party deployed…</b><span>No search results</span></figcaption></figure>
+<figure><button class="zoom" data-cap="Empty state: We haven't moved in yet"><img src="empty-3.webp" width="594" height="1222" alt="Location screen: We haven't moved in yet. But you'll be the first to know when we do." loading="lazy"></button><figcaption><b>We haven't moved in yet</b><span>Area not serviceable</span></figcaption></figure>
+<figure><button class="zoom" data-cap="Empty state: It's lonely in here"><img src="empty-4.webp" width="594" height="1222" alt="Cart screen: It's lonely in here. Add some company (snacks, maybe?)" loading="lazy"></button><figcaption><b>It's lonely in here…</b><span>Empty cart</span></figcaption></figure>
+</div>
+</div>
+</section>
+
+<section class="block" id="expertise">
+<div class="wrap">
+<div class="shead"><h2>Areas of expertise</h2><p>What each area covers, and where to see it on this page.</p></div>
 <div class="caps">
 <div class="cap-row"><h3>Content marketing strategy</h3><div><p>Decide what each channel says, to whom, and in what order.</p><p class="list">Content ecosystems, B2B funnel strategy, messaging and positioning, audience and competitor research, campaign and editorial planning</p></div><div class="see">See it in<a href="#perishables">Perishables</a><a href="#funnel">TransPerfect buyer funnel</a></div></div>
 <div class="cap-row"><h3>SEO and GEO</h3><div><p>Rank for high-intent queries and get cited in AI answers.</p><p class="list">Competitor gap analysis, intent mapping, keyword clustering, on-page and technical SEO, AI Overview optimisation. Ahrefs, Semrush, Search Console, Analytics</p></div><div class="see">See it in<a href="#seo">ComplyJet</a><a href="#writing">B2B compliance blogs</a></div></div>
 <div class="cap-row"><h3>CRM and lifecycle</h3><div><p>Push, WhatsApp and email that drive opens and orders.</p><p class="list">Push notifications, WhatsApp journeys, emailers, cart and win-back nudges, referral programmes</p></div><div class="see">See it in<a href="#push">Push notifications</a><a href="#channels">Email and WhatsApp</a><a href="#retention">Refer and Earn</a></div></div>
-<div class="cap-row"><h3>Campaigns and brand</h3><div><p>One campaign idea, adapted for every placement, in a consistent brand voice.</p><p class="list">Campaign concepts, creative direction, brand voice and tone guides, packaging and print copy</p></div><div class="see">See it in<a href="#campaign">Father's Day</a><a href="#product">San Juan Bowl idea book</a><a href="#voice">Brand voice at scale</a></div></div>
-<div class="cap-row"><h3>Content design and UX writing</h3><div><p>Structure and microcopy for in-app surfaces and product pages.</p><p class="list">Information architecture, category merchandising, empty and error states, landing and product pages</p></div><div class="see">See it in<a href="#categories">All categories page</a><a href="#product">Paybooks product pages</a><a href="#push">Empty and error states</a></div></div>
+<div class="cap-row"><h3>Campaigns and brand</h3><div><p>One campaign idea, adapted for every placement, in a consistent brand voice.</p><p class="list">Campaign concepts, creative direction, brand voice and tone guides, packaging and print copy</p></div><div class="see">See it in<a href="#campaign">Father's Day</a><a href="#sanjuan">San Juan Bowl activation</a><a href="#voice">Brand voice at scale</a></div></div>
+<div class="cap-row"><h3>Content design and UX writing</h3><div><p>Structure and microcopy for in-app surfaces and product pages.</p><p class="list">Information architecture, category merchandising, empty and error states, landing and product pages</p></div><div class="see">See it in<a href="#categories">All categories page</a><a href="#product">Paybooks product pages</a><a href="#empty">Empty and error states</a></div></div>
 <div class="cap-row"><h3>AI content workflows</h3><div><p>Systems that let a team produce on-brand copy faster.</p><p class="list">Custom GPTs, prompt frameworks, copy guardrails</p></div><div class="see">See it in<a href="#voice">Custom GPTs</a></div></div>
 </div>
 </div>
@@ -822,20 +1051,28 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 <section class="contact" id="contact">
 <div class="wrap">
 <div class="contact-card">
-<div>
-<h2>Contact</h2>
-<p class="addr">rrit.bkr@gmail.com</p>
+<div class="cc-l">
+<h2>Let's talk.</h2>
+<p class="loc"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 18s6-5.2 6-10a6 6 0 1 0-12 0c0 4.8 6 10 6 10z"/><circle cx="10" cy="8" r="2.2"/></svg>Bengaluru, India</p>
+<p class="open">Open to roles in</p>
+<ul class="roles">
+<li>Senior content marketing</li>
+<li>Content strategy</li>
+<li>Digital marketing strategy</li>
+</ul>
 </div>
-<div>
-<p>Bengaluru. Open to senior content marketing and content strategy roles.</p>
-<div class="ctas">
-<a class="btn pri" href="mailto:rrit.bkr@gmail.com">Email</a>
-<a class="btn" href="https://www.linkedin.com/in/rritchakraborty02121996/" target="_blank" rel="noopener">LinkedIn</a>
+<div class="touch foot-touch">
+<p class="touch-h">Get in touch</p>
+<div class="touch-row">
+<a class="tbtn mail-l" href="mailto:rrit.bkr@gmail.com"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="15" height="11" rx="2"/><path d="m3 5.5 7 5.5 7-5.5"/></svg><span><b>Say hello by email</b><small>rrit.bkr@gmail.com</small></span></a>
+<button type="button" class="copy" data-copy="rrit.bkr@gmail.com" aria-label="Copy email address"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="2"/><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2h-6A1.5 1.5 0 0 0 2 3.5v6A1.5 1.5 0 0 0 3.5 11H5"/></svg><span>Copy</span></button>
 </div>
+<a class="tbtn" href="https://www.linkedin.com/in/rritchakraborty02121996/" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M4.5 7.5h2.6V16H4.5zM5.8 3.5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zM8.7 7.5h2.5v1.2c.4-.7 1.3-1.4 2.6-1.4 2.7 0 3.2 1.8 3.2 4.1V16h-2.6v-4.1c0-1 0-2.2-1.4-2.2s-1.6 1.1-1.6 2.1V16H8.7z"/></svg><span><b>Connect on LinkedIn</b><small class="u">linkedin.com/in/rritchakraborty02121996</small></span></a>
 </div>
 </div>
 </div>
 </section>
+
 </main>
 
 <footer><div class="wrap">© 2026 Rrit Chakraborty</div></footer>
@@ -854,7 +1091,9 @@ var hasIO='IntersectionObserver' in window;
 var nav=$('#nav');
 addEventListener('scroll',function(){nav.classList.toggle('scrolled',scrollY>8)},{passive:true});
 var links=$$('.nav ul a'),secs=links.map(function(a){return $(a.getAttribute('href'))});
-if(hasIO){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var i=secs.indexOf(e.target);links.forEach(function(l,j){l.classList.toggle('on',j===i)})}})},{rootMargin:'-45% 0px -50% 0px'});secs.forEach(function(s){s&&io.observe(s)})}
+var chEnds={ch1:'ch2',ch2:'ch3',ch3:'ch4',ch4:'expertise'};
+function navUpd(){var y=scrollY+innerHeight*.4,on=-1;secs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top+scrollY<=y)on=i});links.forEach(function(l,j){l.classList.toggle('on',j===on)})}
+addEventListener('scroll',navUpd,{passive:true});navUpd();
 
 /* story */
 var story=(function(){
@@ -874,25 +1113,38 @@ var story=(function(){
   return{start:function(){active=true;show(0);play()},stop:function(){active=false;halt()}};
 })();
 
-/* journey stepper */
-var tabs=$$('.stepper [role=tab]'),stepper=$('.stepper'),cur=0;
-var jp=$('#j-prev'),jn=$('#j-next'),jc=$('#j-count'),jnl=$('#j-next span');
-var names=tabs.map(function(t){return t.dataset.name});
-function go(i,focus){
-  cur=i;
-  tabs.forEach(function(t,j){var on=j===i;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;t.classList.toggle('done',j<i);$('#'+t.getAttribute('aria-controls')).hidden=!on});
-  stepper.style.setProperty('--fill',i/(tabs.length-1));
-  jp.disabled=i===0;jn.disabled=i===tabs.length-1;
-  jnl.textContent=i<tabs.length-1?'Next: '+names[i+1]:'Last step';
-  jc.textContent='Step '+(i+1)+' of '+tabs.length;
-  if(focus)tabs[i].focus();
-  if(i===3)story.start();else story.stop();
+/* steppers */
+function stepper(root,onChange){
+  var tabs=$$('[role=tab]',root),bar=$('.stepper',root),cur=0,jp=$('.jp',root),jn=$('.jn',root),jc=$('.jc',root),jnl=$('.jn span',root);
+  var unit=jc.textContent.split(' ')[0];
+  function go(i,focus){
+    cur=i;
+    tabs.forEach(function(t,j){var on=j===i;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;t.classList.toggle('done',j<i);$('#'+t.getAttribute('aria-controls')).hidden=!on});
+    bar.style.setProperty('--fill',i/(tabs.length-1));
+    jp.disabled=i===0;jn.disabled=i===tabs.length-1;
+    jnl.textContent=i<tabs.length-1?'Next: '+tabs[i+1].dataset.name:'Last '+unit.toLowerCase();
+    jc.textContent=unit+' '+(i+1)+' of '+tabs.length;
+    if(focus)tabs[i].focus();
+    onChange&&onChange(i);
+  }
+  tabs.forEach(function(t,i){t.addEventListener('click',function(){go(i)});
+    t.addEventListener('keydown',function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){e.preventDefault();go((i+d+tabs.length)%tabs.length,true)}})});
+  jp.addEventListener('click',function(){if(cur>0)go(cur-1)});
+  jn.addEventListener('click',function(){if(cur<tabs.length-1)go(cur+1)});
+  go(0);
 }
-tabs.forEach(function(t,i){t.addEventListener('click',function(){go(i)});
-  t.addEventListener('keydown',function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){e.preventDefault();go((i+d+tabs.length)%tabs.length,true)}})});
-jp.addEventListener('click',function(){if(cur>0)go(cur-1)});
-jn.addEventListener('click',function(){if(cur<tabs.length-1)go(cur+1)});
-go(0);
+stepper($('#journey'),function(i){if(i===3)story.start();else story.stop()});
+stepper($('#gameday'));
+
+/* role highlight */
+var disc=$$('.disc li');
+var di=0;function hl(){disc.forEach(function(l,j){l.classList.toggle('on',j===di)})}
+hl();if(!reduce){setInterval(function(){if(document.hidden)return;di=(di+1)%disc.length;hl()},2200)}
+
+/* copy email */
+$$('.copy').forEach(function(b){b.addEventListener('click',function(){var t=b.dataset.copy,lab=$('span',b);
+  function ok(){b.classList.add('done');lab.textContent='Copied';setTimeout(function(){b.classList.remove('done');lab.textContent='Copy'},1800)}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,function(){location.href='mailto:'+t})}else location.href='mailto:'+t})});
 
 /* scroll screens */
 $$('.device:not(.story)').forEach(function(d){var s=$('.scr',d),m=$('.meter i',d);
