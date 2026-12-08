@@ -476,6 +476,51 @@ a.tbtn small.u{overflow-wrap:anywhere}
 .vid{border-radius:var(--r-md);overflow:hidden;background:#000;box-shadow:0 1px 0 var(--line)}
 .vid video{display:block;width:100%;height:auto}
 
+/* in-page viewers */
+.viewer{margin-top:28px}
+.viewer-bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 16px;margin-bottom:14px}
+.vb-actions{display:flex;gap:8px}
+.vbtn{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-size:14px;font-weight:600;text-decoration:none}
+.vbtn:hover{border-color:var(--ink);color:var(--ink)}
+.deck-frame{position:relative;width:100%;aspect-ratio:1440/900;border-radius:var(--r-lg);overflow:hidden;background:#F4F3EF;box-shadow:0 0 0 1px var(--line),0 20px 44px rgba(0,0,0,.12)}
+.deck-frame iframe{position:absolute;left:0;top:0;width:1440px;height:900px;border:0;transform-origin:0 0;transform:scale(var(--s,.5))}
+.deck-frame:fullscreen{border-radius:0;box-shadow:none;background:#F4F3EF}
+.deck-mobile{display:none;position:relative;text-decoration:none}
+.deck-mobile img{border-radius:var(--r-md);box-shadow:0 0 0 1px var(--line)}
+.deck-mobile .hint{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);margin:0;white-space:nowrap}
+@media (max-width:700px){.deck-frame,#deckview .vb-actions,#deckview .viewer-bar .hint{display:none}.deck-mobile{display:block}#deckview .viewer-bar{margin:0}}
+.book-grid{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:20px 28px;align-items:center}
+@media (max-width:820px){.book-grid{grid-template-columns:1fr}.book-toc{order:2}}
+.book-toc{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.book-toc button{width:100%;display:flex;align-items:center;gap:12px;text-align:left;padding:11px 14px;border-radius:12px;border:1.5px solid transparent;background:var(--paper);color:var(--ink2);font-weight:600;font-size:15px}
+.book-toc button span{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;flex:none;background:var(--card);font-size:13px;font-weight:700;box-shadow:0 0 0 1px var(--line)}
+.book-toc button:hover{border-color:var(--line);color:var(--ink)}
+.book-toc button[aria-current="true"]{border-color:var(--ink);color:var(--ink);background:var(--card)}
+.book-toc button[aria-current="true"] span{background:var(--hl);color:var(--on-hl);box-shadow:none}
+@media (max-width:820px){.book-toc{grid-auto-flow:column;grid-auto-columns:max-content;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}.book-toc::-webkit-scrollbar{display:none}}
+.book-stage{position:relative;border-radius:var(--r-lg);background:var(--night);padding:22px 64px 52px;touch-action:pan-y}
+.book-stage:focus-visible{outline:3px solid var(--hl);outline-offset:3px}
+.pages{position:relative;margin:0 auto;width:min(100%,calc((100vh - 220px) * 1200 / 1553),520px);aspect-ratio:1200/1553}
+.pages img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;border-radius:6px;box-shadow:0 14px 34px rgba(0,0,0,.4);opacity:0;transform:translateX(16px);transition:opacity .35s,transform .35s;pointer-events:none}
+.pages img.on{opacity:1;transform:none;pointer-events:auto}
+.pages img.left{transform:translateX(-16px)}
+.pg{position:absolute;top:calc(50% - 15px);width:46px;height:46px;margin-top:-23px;border-radius:50%;border:0;background:var(--hl);color:var(--on-hl);display:grid;place-items:center;box-shadow:0 6px 16px rgba(0,0,0,.35)}
+.pg.prev{left:10px}.pg.next{right:10px}
+.pg:disabled{opacity:.3;cursor:default}
+.pgn{position:absolute;left:0;right:0;bottom:16px;margin:0;text-align:center;font-size:14px;font-weight:600;color:var(--dk2)}
+.book-stage:fullscreen{display:grid;place-items:center;padding:24px 80px 56px;border-radius:0}
+.book-stage:fullscreen .pages{width:min(100%,calc((100vh - 100px) * 1200 / 1553))}
+@media (max-width:560px){.book-stage{padding:16px 16px 52px}.pg{top:auto;bottom:6px;margin:0;width:40px;height:40px}.pgn{bottom:16px}}
+
+/* role markers */
+.markers{list-style:none;margin:0 0 22px;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.markers li{display:inline-flex;align-items:center;gap:7px;padding:6px 12px 6px 10px;border-radius:99px;border:1.5px solid var(--line);background:var(--card);font-size:14px;font-weight:500;color:var(--ink)}
+.markers li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--blue)}
+/* looping animation */
+.loopvid{position:relative;border-radius:var(--r-md);overflow:hidden;background:#F7D6B8}
+.loopvid video{display:block;width:100%;height:auto;transform:scale(1.012)}
+.loopvid .lv-btn{position:absolute;right:10px;bottom:10px;width:34px;height:34px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;display:grid;place-items:center}
+
 /* lightbox */
 dialog.lb{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100vh;margin:0}
 dialog.lb::backdrop{background:rgba(10,24,18,.92)}
@@ -511,7 +556,7 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 <div class="hero-top">
 <div>
 <h1 class="hi">Hey, I'm Rrit Chakraborty.</h1>
-<p class="disc">Content marketing, content strategy, digital marketing and content design.</p>
+<ul class="markers" aria-label="Areas I work in"><li>Content marketing</li><li>Content strategy</li><li>Digital marketing</li><li>Content design</li></ul>
 <p class="now"><span class="pulse" aria-hidden="true"></span><span>Currently <b>Content &amp; Story Specialist</b> at <b>TransPerfect</b>, Bengaluru</span></p>
 <p class="lede">6 years across quick commerce, B2B SaaS and global media tech, planning and writing content for search (SEO and GEO), CRM (push, WhatsApp, email), campaigns and in-app surfaces.</p>
 </div>
@@ -575,13 +620,14 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 <div class="fact"><h4>What it covers</h4><ul><li>A four-stage funnel built on what each buyer is trying to get done</li><li>A qualifying step per portfolio, so Sales only gets real prospects</li><li>A buyer profile for each portfolio</li><li>Search and AEO plan, execution plan and a measure for each stage</li></ul></div>
 </div>
 </div>
-<div class="funnel" role="list" aria-label="Funnel stages, in order">
-<div class="stage" role="listitem"><span class="nm">1. Awareness</span><q>Is this a problem for us?</q><p>Scenario posts, polls, expert posts</p><span class="ms"><b>Measure:</b> interactions per post</span></div>
-<div class="stage" role="listitem"><span class="nm">2. Consideration</span><q>How should we solve it?</q><p>Search-led blogs, guides, one gated asset</p><span class="ms"><b>Measure:</b> clicks and downloads</span></div>
-<div class="stage gate" role="listitem"><span class="nm">3. Qualify</span><q>What would this look like for us?</q><p>Paybooks cost estimate, GL TV trial, GL Live event score</p><span class="ms"><b>Measure:</b> qualified leads, trials</span></div>
-<div class="stage" role="listitem"><span class="nm">4. Decision</span><q>Why you, and can we trust you?</q><p>FAQs, trust pages, IT guides, customer stories</p><span class="ms"><b>Measure:</b> calls, demos, proposals</span></div>
+<div class="viewer" id="deckview" style="margin-top:8px">
+<div class="viewer-bar">
+<p class="hint" style="margin:0"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>Use the arrows at the bottom of the deck, or your keyboard</p>
+<div class="vb-actions"><button type="button" class="vbtn" data-fs="#deckframe" aria-label="View the deck full screen"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6V2h4M14 6V2h-4M2 10v4h4M14 10v4h-4"/></svg><span>Full screen</span></button><a class="vbtn" href="content-strategy-deck.html" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 3h7v7M13 3 3 13"/></svg><span>New tab</span></a></div>
 </div>
-<a class="deck" href="content-strategy-deck.html"><img src="deck-cover.jpg" width="1440" height="900" alt="First slide of the content strategy deck: Turning content into a pipeline engine" loading="lazy"><div><b>Content strategy deck</b><span>16 slides: strategy, three buyer profiles, prospects, search and AEO, execution and appendix. Click through it like a presentation.</span><br><span class="go">Open the deck <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div></a>
+<div class="deck-frame" id="deckframe"><iframe src="content-strategy-deck.html" title="Content strategy deck, 16 slides" loading="lazy" width="1440" height="900"></iframe></div>
+<a class="deck-mobile" href="content-strategy-deck.html"><img src="deck-cover.jpg" width="1440" height="900" alt="First slide of the content strategy deck" loading="lazy"><span class="hint"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 3h7v7M13 3 3 13"/></svg>Open the 16-slide deck</span></a>
+</div>
 </article>
 
 <article class="cs" id="seo">
@@ -685,42 +731,21 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 <div class="fact"><h4>The event</h4><ul><li>TransPerfect San Juan Bowl, 16 December 2026</li><li>Hiram Bithorn Stadium, San Juan</li><li>ACC vs Sun Belt</li></ul></div>
 </div>
 </div>
-<div class="journey" id="gameday">
-<p class="hint"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>Select a moment of the game, or use Next</p>
-<div class="stepper five" role="tablist" aria-label="Game day timeline">
-<button role="tab" data-name="Gates open" id="s1" aria-controls="q1" aria-selected="true"><span class="dot">1</span><span class="lg">Gates open</span><span class="sh">Gates</span></button>
-<button role="tab" data-name="Kickoff" id="s2" aria-controls="q2" aria-selected="false" tabindex="-1"><span class="dot">2</span><span class="lg">Kickoff</span><span class="sh">Kickoff</span></button>
-<button role="tab" data-name="Every play" id="s3" aria-controls="q3" aria-selected="false" tabindex="-1"><span class="dot">3</span><span class="lg">Every play</span><span class="sh">Plays</span></button>
-<button role="tab" data-name="Halftime" id="s4" aria-controls="q4" aria-selected="false" tabindex="-1"><span class="dot">4</span><span class="lg">Halftime</span><span class="sh">Halftime</span></button>
-<button role="tab" data-name="Final whistle" id="s5" aria-controls="q5" aria-selected="false" tabindex="-1"><span class="dot">5</span><span class="lg">Final whistle</span><span class="sh">Whistle</span></button>
+<div class="viewer book" id="bookview" style="margin-top:8px">
+<div class="viewer-bar">
+<p class="hint" style="margin:0"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>Flip through the idea book with the arrows, or pick a page</p>
+<div class="vb-actions"><button type="button" class="vbtn" data-fs="#bookstage" aria-label="View the idea book full screen"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6V2h4M14 6V2h-4M2 10v4h4M14 10v4h-4"/></svg><span>Full screen</span></button><a class="vbtn" href="San-Juan-Bowl-Idea-Book.pdf" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 3h7v7M13 3 3 13"/></svg><span>PDF</span></a></div>
 </div>
-<div class="tpanel" role="tabpanel" id="q1" aria-labelledby="s1">
-<p class="tl-meta"><b>Gates open</b> Before kickoff. 4 ideas.</p>
-<div class="ideas"><figure class="idea"><button class="zoom" data-cap="Onboard at the Gate: Fans pick up a "Day One" team badge with a start date and a raffle number, drawn at halftime."><img src="sj-badge.jpg" width="833" height="686" alt="Illustration for Onboard at the Gate" loading="lazy"></button><figcaption><span class="bk">Game day</span><b>Onboard at the Gate</b>Fans pick up a "Day One" team badge with a start date and a raffle number, drawn at halftime.</figcaption></figure><figure class="idea"><button class="zoom" data-cap="Bring Your Team: Local businesses bring their staff in matching colours. The best-dressed crew wins."><img src="sj-crew.jpg" width="546" height="448" alt="Illustration for Bring Your Team" loading="lazy"></button><figcaption><span class="bk">Fan fun</span><b>Bring Your Team</b>Local businesses bring their staff in matching colours. The best-dressed crew wins.</figcaption></figure><figure class="idea"><button class="zoom" data-cap="Paybooks Fan Zone: Passing and kicking challenges with a live leaderboard."><img src="sj-fanzone.jpg" width="546" height="446" alt="Illustration for Paybooks Fan Zone" loading="lazy"></button><figcaption><span class="bk">Fan fun</span><b>Paybooks Fan Zone</b>Passing and kicking challenges with a live leaderboard.</figcaption></figure><figure class="idea"><button class="zoom" data-cap="The Paybooks Playbook: Paybooks sounds like playbook, so fans get a pocket one."><img src="sj-playbook.jpg" width="544" height="448" alt="Illustration for The Paybooks Playbook" loading="lazy"></button><figcaption><span class="bk">Fan fun</span><b>The Paybooks Playbook</b>Paybooks sounds like playbook, so fans get a pocket one.</figcaption></figure></div>
-</div>
-<div class="tpanel" role="tabpanel" id="q2" aria-labelledby="s2" hidden>
-<p class="tl-meta"><b>Kickoff</b> The opening moment. 3 ideas.</p>
-<div class="ideas"><figure class="idea"><button class="zoom" data-cap="Cara o Cruz Coin Toss: A giant coin, called live in English and Spanish."><img src="sj-coin.jpg" width="832" height="686" alt="Illustration for Cara o Cruz Coin Toss" loading="lazy"></button><figcaption><span class="bk">Local flavour</span><b>Cara o Cruz Coin Toss</b>A giant coin, called live in English and Spanish.</figcaption></figure><figure class="idea"><button class="zoom" data-cap="Official Game-Ball Partner: Paybooks branding on the one thing every eye follows."><img src="sj-ball.jpg" width="833" height="686" alt="Illustration for Official Game-Ball Partner" loading="lazy"></button><figcaption><span class="bk">Game day</span><b>Official Game-Ball Partner</b>Paybooks branding on the one thing every eye follows.</figcaption></figure><figure class="idea"><button class="zoom" data-cap="Coquí, the Cheer Frog: Puerto Rico's tiny tree frog leads the crowd."><img src="sj-coqui.jpg" width="830" height="686" alt="Illustration for Coquí, the Cheer Frog" loading="lazy"></button><figcaption><span class="bk">Local flavour</span><b>Coquí, the Cheer Frog</b>Puerto Rico's tiny tree frog leads the crowd.</figcaption></figure></div>
-</div>
-<div class="tpanel" role="tabpanel" id="q3" aria-labelledby="s3" hidden>
-<p class="tl-meta"><b>Every play</b> All four quarters. 6 ideas.</p>
-<div class="ideas"><figure class="idea"><button class="zoom" data-cap="Touchdown, Anywhere: Each touchdown drops a pin on a new country: hire there with Paybooks."><img src="sj-touchdown.jpg" width="540" height="446" alt="Illustration for Touchdown, Anywhere" loading="lazy"></button><figcaption><span class="bk">Big screen</span><b>Touchdown, Anywhere</b>Each touchdown drops a pin on a new country: hire there with Paybooks.</figcaption></figure><figure class="idea"><button class="zoom" data-cap="The Perfect Kick: Branded goalpost pads light up on every kick through the posts."><img src="sj-kick.jpg" width="836" height="686" alt="Illustration for The Perfect Kick" loading="lazy"></button><figcaption><span class="bk">Game day</span><b>The Perfect Kick</b>Branded goalpost pads light up on every kick through the posts.</figcaption></figure><figure class="idea"><button class="zoom" data-cap="The Paybooks Pass: The longest pass of the game gets the Paybooks name."><img src="sj-pass.jpg" width="832" height="686" alt="Illustration for The Paybooks Pass" loading="lazy"></button><figcaption><span class="bk">Headline</span><b>The Paybooks Pass</b>The longest pass of the game gets the Paybooks name.</figcaption></figure><figure class="idea"><button class="zoom" data-cap="Fan of the Quarter: An employee-of-the-month certificate for the loudest fan."><img src="sj-fan.jpg" width="540" height="446" alt="Illustration for Fan of the Quarter" loading="lazy"></button><figcaption><span class="bk">Big screen</span><b>Fan of the Quarter</b>An employee-of-the-month certificate for the loudest fan.</figcaption></figure><figure class="idea"><button class="zoom" data-cap="The Team Behind the Team: Ushers, groundskeepers and vendors get their big-screen moment."><img src="sj-team.jpg" width="540" height="446" alt="Illustration for The Team Behind the Team" loading="lazy"></button><figcaption><span class="bk">Big screen</span><b>The Team Behind the Team</b>Ushers, groundskeepers and vendors get their big-screen moment.</figcaption></figure><figure class="idea"><button class="zoom" data-cap="Blank Speech Bubbles: Cheer props, some left blank for fans to write their own."><img src="sj-bubbles.jpg" width="544" height="446" alt="Illustration for Blank Speech Bubbles" loading="lazy"></button><figcaption><span class="bk">Fan fun</span><b>Blank Speech Bubbles</b>Cheer props, some left blank for fans to write their own.</figcaption></figure></div>
-</div>
-<div class="tpanel" role="tabpanel" id="q4" aria-labelledby="s4" hidden>
-<p class="tl-meta"><b>Halftime</b> The big break. 2 ideas.</p>
-<div class="ideas"><figure class="idea"><button class="zoom" data-cap="The Paybooks Halftime Show: A headline Puerto Rican artist, presented by Paybooks. Proposed: Young Miko."><img src="sj-halftime.jpg" width="884" height="728" alt="Illustration for The Paybooks Halftime Show" loading="lazy"></button><figcaption><span class="bk">Finale</span><b>The Paybooks Halftime Show</b>A headline Puerto Rican artist, presented by Paybooks. Proposed: Young Miko.</figcaption></figure><figure class="idea"><button class="zoom" data-cap="Halftime Tryouts: Three fans, one spot on the team. The winner gets "signed"."><img src="sj-tryouts.jpg" width="544" height="448" alt="Illustration for Halftime Tryouts" loading="lazy"></button><figcaption><span class="bk">Fan fun</span><b>Halftime Tryouts</b>Three fans, one spot on the team. The winner gets "signed".</figcaption></figure></div>
-</div>
-<div class="tpanel" role="tabpanel" id="q5" aria-labelledby="s5" hidden>
-<p class="tl-meta"><b>Final whistle</b> And overtime. 3 ideas.</p>
-<div class="ideas"><figure class="idea"><button class="zoom" data-cap="Game MVP: An MVP award presented by Paybooks, optionally revealed as an offer letter."><img src="sj-mvp.jpg" width="834" height="686" alt="Illustration for Game MVP" loading="lazy"></button><figcaption><span class="bk">Headline</span><b>Game MVP</b>An MVP award presented by Paybooks, optionally revealed as an offer letter.</figcaption></figure><figure class="idea"><button class="zoom" data-cap="Stick With the Team: Fans still seated at the whistle get a giveaway. Bigger in overtime."><img src="sj-stick.jpg" width="833" height="686" alt="Illustration for Stick With the Team" loading="lazy"></button><figcaption><span class="bk">Game day</span><b>Stick With the Team</b>Fans still seated at the whistle get a giveaway. Bigger in overtime.</figcaption></figure><figure class="idea"><button class="zoom" data-cap="Limited-Edition Merch: San Juan Bowl × Paybooks jerseys, tees, caps and footballs."><img src="sj-merch.jpg" width="544" height="446" alt="Illustration for Limited-Edition Merch" loading="lazy"></button><figcaption><span class="bk">Fan fun</span><b>Limited-Edition Merch</b>San Juan Bowl × Paybooks jerseys, tees, caps and footballs.</figcaption></figure></div>
-</div>
-<div class="jnav">
-<button type="button" class="jp" aria-label="Previous moment" disabled><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg><span class="pl">Previous</span></button>
-<span class="jc">Moment 1 of 5</span>
-<button type="button" class="jn nx"><span>Next</span><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button>
+<div class="book-grid">
+<ol class="book-toc" aria-label="Pages"><li><button type="button" aria-current="true"><span>1</span>Cover and overview</button></li><li><button type="button" aria-current="false"><span>2</span>Game day</button></li><li><button type="button" aria-current="false"><span>3</span>Big screen and headline</button></li><li><button type="button" aria-current="false"><span>4</span>Local flavour</button></li><li><button type="button" aria-current="false"><span>5</span>Fan fun</button></li><li><button type="button" aria-current="false"><span>6</span>Halftime show and timeline</button></li></ol>
+<div class="book-stage" id="bookstage" tabindex="0" aria-roledescription="carousel" aria-label="San Juan Bowl idea book">
+<div class="pages"><img src="sj-page-1.jpg" width="1200" height="1553" alt="Idea book page 1: Cover and overview" loading="lazy" class="on"><img src="sj-page-2.jpg" width="1200" height="1553" alt="Idea book page 2: Game day" loading="lazy"><img src="sj-page-3.jpg" width="1200" height="1553" alt="Idea book page 3: Big screen and headline" loading="lazy"><img src="sj-page-4.jpg" width="1200" height="1553" alt="Idea book page 4: Local flavour" loading="lazy"><img src="sj-page-5.jpg" width="1200" height="1553" alt="Idea book page 5: Fan fun" loading="lazy"><img src="sj-page-6.jpg" width="1200" height="1553" alt="Idea book page 6: Halftime show and timeline" loading="lazy"></div>
+<button type="button" class="pg prev" aria-label="Previous page"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6"/></svg></button>
+<button type="button" class="pg next" aria-label="Next page"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7.5 4 6 6-6 6"/></svg></button>
+<p class="pgn" aria-live="polite">Page 1 of 6</p>
 </div>
 </div>
-<a class="deck" href="San-Juan-Bowl-Idea-Book.pdf"><img src="idea-cover.jpg" width="935" height="780" alt="Cover of the idea book: Hire anywhere. Build everywhere." loading="lazy"><div><b>Idea book</b><span>6-page PDF with every idea, its illustration and how it plays out in the stadium.</span><br><span class="go">Open the PDF <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div></a>
+</div>
 </article>
 
 <article class="cs" id="campaign">
@@ -737,7 +762,7 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 </div>
 <p class="hint"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M10 2h4v4M6 14H2v-4M14 2 9 7M2 14l5-5"/></svg>Select any image to enlarge it</p>
 <div class="bento">
-<figure class="a"><button class="zoom" data-cap="Homepage title bar: He gave us his best stories. It's your turn."><img src="camp-hp.webp" width="920" height="690" alt="Homepage title bar: Father's Day special, He gave us his best stories, It's your turn" loading="lazy"></button><figcaption>Homepage title bar</figcaption></figure>
+<figure class="a"><div class="loopvid"><video autoplay muted loop playsinline preload="auto" poster="camp-hp.webp" width="920" height="690" aria-label="Animated homepage title bar: He gave us his best stories, then worst jokes, then only day off. It's your turn."><source src="fathers-day-titlebar.mp4" type="video/mp4"></video><button type="button" class="lv-btn" aria-label="Pause animation"><svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><rect x="2" y="1" width="3.5" height="12" rx="1"/><rect x="8.5" y="1" width="3.5" height="12" rx="1"/></svg></button></div><figcaption>Homepage title bar: the line changes from best stories, to worst jokes, to only day off</figcaption></figure>
 <figure class="b"><button class="zoom" data-cap="Landing page title bar: The man. The myth. The legend."><img src="camp-lp.webp" width="582" height="710" alt="Landing page title bar: The man. The myth. The legend." loading="lazy"></button><figcaption>Landing page title bar</figcaption></figure>
 <figure class="c"><button class="zoom" data-cap="Section header: I used to hate facial hair, but then it grew on me"><img src="camp-sh1.webp" width="687" height="533" alt="Section header joke about facial hair above grooming products" loading="lazy"></button><figcaption>Section header, grooming</figcaption></figure>
 <figure class="d"><button class="zoom" data-cap="Section header: Why don't eggs tell jokes? Because they'd crack each other up"><img src="camp-sh2.webp" width="687" height="533" alt="Section header egg joke above cook-for-him products" loading="lazy"></button><figcaption>Section header, cooking</figcaption></figure>
@@ -1119,6 +1144,37 @@ var story=(function(){
   lab();b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';root.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}lab()});
 })();
 
+/* deck: scale the 1440x900 deck to fit */
+(function(){var f=$('#deckframe');if(!f)return;var ifr=$('iframe',f);
+  function fit(){var w=f.clientWidth,h=f.clientHeight;f.style.setProperty('--s',Math.min(w/1440,h/900))}
+  fit();addEventListener('resize',fit);document.addEventListener('fullscreenchange',fit);
+  if('ResizeObserver' in window)new ResizeObserver(fit).observe(f);
+})();
+/* full screen buttons */
+$$('[data-fs]').forEach(function(b){var t=$(b.dataset.fs);if(!t.requestFullscreen){b.hidden=true;return}
+  b.addEventListener('click',function(){if(document.fullscreenElement)document.exitFullscreen();else t.requestFullscreen().catch(function(){})})});
+/* idea book */
+(function(){var st=$('#bookstage');if(!st)return;var imgs=$$('.pages img',st),toc=$$('#bookview .book-toc button'),pv=$('.pg.prev',st),nx=$('.pg.next',st),n=$('.pgn',st),k=0;
+  function show(i){if(i<0||i>=imgs.length)return;var dir=i>k;imgs.forEach(function(im,j){im.classList.toggle('on',j===i);im.classList.toggle('left',j<i)});
+    toc.forEach(function(b,j){b.setAttribute('aria-current',j===i)});k=i;pv.disabled=i===0;nx.disabled=i===imgs.length-1;n.textContent='Page '+(i+1)+' of '+imgs.length;
+    if(imgs[i+1])imgs[i+1].loading='eager'}
+  pv.addEventListener('click',function(){show(k-1)});nx.addEventListener('click',function(){show(k+1)});
+  toc.forEach(function(b,j){b.addEventListener('click',function(){show(j)})});
+  st.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();show(k+1)}else if(e.key==='ArrowLeft'){e.preventDefault();show(k-1)}});
+  var x0=null;st.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+  st.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)show(k+(dx<0?1:-1));x0=null});
+  imgs.forEach(function(im){im.addEventListener('click',function(){var lb=$('#lb');$('img',lb).src=im.src;$('img',lb).alt=im.alt;$('p',lb).textContent=im.alt;if(lb.showModal)lb.showModal()});im.style.cursor='zoom-in'});
+  show(0);
+})();
+
+/* looping animations */
+$$('.loopvid').forEach(function(w){var v=$('video',w),b=$('.lv-btn',w);
+  var PA='<svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><rect x="2" y="1" width="3.5" height="12" rx="1"/><rect x="8.5" y="1" width="3.5" height="12" rx="1"/></svg>',PL='<svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><path d="M3 1.5v11l9-5.5z"/></svg>';
+  function sync(){b.innerHTML=v.paused?PL:PA;b.setAttribute('aria-label',v.paused?'Play animation':'Pause animation')}
+  if(reduce){v.removeAttribute('autoplay');v.pause()}
+  b.addEventListener('click',function(){if(v.paused)v.play();else v.pause();sync()});v.addEventListener('play',sync);v.addEventListener('pause',sync);sync();
+});
+
 /* steppers */
 function stepper(root,onChange){
   var tabs=$$('[role=tab]',root),bar=$('.stepper',root),cur=0,jp=$('.jp',root),jn=$('.jn',root),jc=$('.jc',root),jnl=$('.jn span',root);
@@ -1140,7 +1196,7 @@ function stepper(root,onChange){
   go(0);
 }
 stepper($('#journey'),function(i){if(i===3)story.start();else story.stop()});
-stepper($('#gameday'));
+if($('#gameday'))stepper($('#gameday'));
 
 
 
