@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rrit Chakraborty | Content and digital marketing strategist</title>
-<meta name="description" content="Rrit Chakraborty, content and digital marketing strategist in Bengaluru: SEO and GEO, CRM messaging, campaigns and content strategy. Case studies and work samples.">
+<meta name="description" content="Rrit Chakraborty, content and digital marketing strategist in Bengaluru: AI visibility (GEO, AEO), search, CRM messaging, campaigns and content strategy. Case studies and work samples.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Schibsted+Grotesk:wght@400;500;600;700;800;900&display=swap">
@@ -521,6 +521,36 @@ a.tbtn small.u{overflow-wrap:anywhere}
 .loopvid video{display:block;width:100%;height:auto;transform:scale(1.012)}
 .loopvid .lv-btn{position:absolute;right:10px;bottom:10px;width:34px;height:34px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;display:grid;place-items:center}
 
+/* areas */
+.areas{list-style:none;margin:4px 0 24px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 22px;max-width:34em}
+@media (max-width:560px){.areas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.areas li{position:relative;padding:10px 0 0;border-top:2px solid var(--blue);font-size:17px;font-weight:600;line-height:1.25;color:var(--ink)}
+/* video play overlay */
+.vid{position:relative}
+.vplay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;border:0;padding:0;background:rgba(10,12,18,.35);color:#fff;cursor:pointer;transition:background .2s}
+.vplay:hover{background:rgba(10,12,18,.2)}
+.vp-ic{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:var(--hl);color:var(--on-hl);box-shadow:0 10px 30px rgba(0,0,0,.35);transition:transform .2s}
+.vp-ic svg{margin-left:3px}
+.vplay:hover .vp-ic{transform:scale(1.08)}
+.vp-l{font-size:15px;font-weight:700;background:rgba(10,12,18,.72);padding:7px 14px;border-radius:99px}
+.vid.playing .vplay{display:none}
+/* usage journey */
+.uj-h{margin:6px 0 16px;font-size:17px}
+.uj{list-style:none;margin:0;padding:0;counter-reset:u;position:relative}
+.uj li{counter-increment:u;position:relative;padding:0 0 22px 50px;display:flex;flex-direction:column;gap:4px}
+.uj li::before{content:counter(u);position:absolute;left:0;top:-3px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--card);box-shadow:0 0 0 2px var(--blue);color:var(--blue);font-weight:700;font-size:14px;z-index:1}
+.uj li::after{content:"";position:absolute;left:15px;top:30px;bottom:-2px;width:2px;background:var(--line)}
+.uj li:last-child{padding-bottom:0}
+.uj li:last-child::after{display:none}
+.uj li.end::before{content:"";background:var(--blue);box-shadow:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m3.5 8.3 3 3L12.5 5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:center}
+.uj b{font-size:16px;color:var(--ink)}
+.uj li > span{font-size:15px;color:var(--ink2)}
+.uj-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.uj-chips span{font-size:13px;font-weight:600;padding:4px 10px;border-radius:99px;background:var(--paper);color:var(--ink2);border:1px solid var(--line)}
+.uj-chips span.ok{display:inline-flex;align-items:center;gap:5px;background:var(--blue-soft);border-color:transparent;color:var(--ink)}
+.uj-chips span.ok svg{color:var(--blue)}
+.uj-brief{margin-top:6px;align-self:flex-start;font-size:14px;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:9px 12px;box-shadow:inset 3px 0 0 var(--blue)}
+
 /* lightbox */
 dialog.lb{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100vh;margin:0}
 dialog.lb::backdrop{background:rgba(10,24,18,.92)}
@@ -556,9 +586,9 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 <div class="hero-top">
 <div>
 <h1 class="hi">Hey, I'm Rrit Chakraborty.</h1>
-<ul class="markers" aria-label="Areas I work in"><li>Content marketing</li><li>Content strategy</li><li>Digital marketing</li><li>Content design</li></ul>
+<ul class="areas" aria-label="Areas I work in"><li>Content marketing</li><li>Content strategy</li><li>Digital marketing</li><li>Content design</li><li>Content management</li><li>UX writing</li></ul>
 <p class="now"><span class="pulse" aria-hidden="true"></span><span>Currently <b>Content &amp; Story Specialist</b> at <b>TransPerfect</b>, Bengaluru</span></p>
-<p class="lede">6 years across quick commerce, B2B SaaS and global media tech, planning and writing content for search (SEO and GEO), CRM (push, WhatsApp, email), campaigns and in-app surfaces.</p>
+<p class="lede">6 years across quick commerce, B2B SaaS and global media tech, planning and writing content for AI visibility and search (GEO, AEO, SEO), CRM (push, WhatsApp, email), campaigns and in-app surfaces.</p>
 </div>
 <div class="touch hero-touch">
 <p class="touch-h">Get in touch</p>
@@ -570,8 +600,8 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 <a class="tile t1" href="#ch1">
 <span class="art" aria-hidden="true"><img class="i1" src="deck-cover.jpg" alt="" loading="eager"><img class="i2" src="aio-3.jpg" alt="" loading="eager"></span>
 <span class="tn">01</span>
-<b>Content and SEO strategy</b>
-<ul><li>TransPerfect buyer funnel</li><li>ComplyJet SEO and GEO</li><li>Long-form content</li></ul>
+<b>Content and AI visibility strategy</b>
+<ul><li>TransPerfect buyer funnel</li><li>ComplyJet AI visibility</li><li>Long-form content</li></ul>
 <span class="go">Go to section <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></span>
 </a>
 <a class="tile t2" href="#ch2">
@@ -601,8 +631,8 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 
 <header class="chapter" id="ch1">
 <div class="wrap">
-<div class="ch-txt"><span class="ch-num">Chapter 01</span><h2>Content and SEO strategy</h2><p>Funnel strategy, search and AI visibility, and long-form content for B2B brands.</p></div>
-<nav class="ch-toc" aria-label="In Content and SEO strategy"><ul><li><a href="#funnel">TransPerfect buyer funnel<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a></li><li><a href="#seo">ComplyJet SEO and GEO<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a></li><li><a href="#writing">Long-form content<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a></li></ul></nav>
+<div class="ch-txt"><span class="ch-num">Chapter 01</span><h2>Content and AI visibility strategy</h2><p>Funnel strategy, AI visibility (GEO and AEO), search and long-form content for B2B brands.</p></div>
+<nav class="ch-toc" aria-label="In Content and AI visibility strategy"><ul><li><a href="#funnel">TransPerfect buyer funnel<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a></li><li><a href="#seo">ComplyJet AI visibility<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a></li><li><a href="#writing">Long-form content<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a></li></ul></nav>
 </div>
 </header>
 
@@ -613,11 +643,11 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 <div>
 <span class="kind">Case study: B2B content strategy</span>
 <h3>TransPerfect: one buyer funnel for Paybooks, GL TV and GL Live</h3>
-<p class="hook">Three portfolios sell to three different buyers. This strategy proposal sets out how one content funnel can turn their content into qualified pipeline.</p>
+<p class="hook">Three portfolios sell to three very different buyers. This strategy proposal starts from who those buyers are and what they are trying to get done, then sets out one content funnel that turns that into qualified pipeline.</p>
 </div>
 <div class="facts">
-<div class="fact"><h4>My role</h4><p>Interviewed subject-matter experts, researched competitors and wrote the strategy, from buyer profiles to the search, AEO and execution plans.</p></div>
-<div class="fact"><h4>What it covers</h4><ul><li>A four-stage funnel built on what each buyer is trying to get done</li><li>A qualifying step per portfolio, so Sales only gets real prospects</li><li>A buyer profile for each portfolio</li><li>Search and AEO plan, execution plan and a measure for each stage</li></ul></div>
+<div class="fact"><h4>My role</h4><p>Interviewed subject-matter experts, researched competitors and built the strategy around three buyer personas, through to the AEO, search and execution plans.</p></div>
+<div class="fact"><h4>What it covers</h4><ul><li>Three buyer personas, one per portfolio: Sarah, a tech founder hiring in India (Paybooks); Mark, an internal comms lead (GL TV); Charles, a global events director (GL Live)</li><li>Each persona's job to be done, and what pushes, pulls, worries and holds them back</li><li>A stage-by-stage journey per persona, with a qualifying step so Sales only gets real prospects</li><li>AEO and search plan, execution plan and a measure for each stage</li></ul></div>
 </div>
 </div>
 <div class="viewer" id="deckview" style="margin-top:8px">
@@ -633,35 +663,39 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 <article class="cs" id="seo">
 <div class="cs-top">
 <div>
-<span class="kind">Case study: SEO and GEO</span>
-<h3>ComplyJet: long-tail SEO for a GRC startup at Domain Authority 4</h3>
-<p class="hook">Broad GRC keywords belonged to Vanta, Drata and Sprinto, with far larger SEO budgets. I targeted specific, high-intent questions they hadn't covered.</p>
+<span class="kind">Case study: AI visibility (GEO and AEO)</span>
+<h3>ComplyJet: cited by Google's AI answers at Domain Authority 4</h3>
+<p class="hook">Vanta, Drata and Sprinto owned the broad GRC keywords. A competitor gap analysis showed the specific, high-intent compliance questions they had left unanswered. I built content to answer those questions in a form AI answer engines quote, and Google ranks.</p>
 </div>
 <div class="facts">
-<div class="fact"><h4>My role</h4><p>Owned strategy and execution: competitor gap analysis, intent mapping, keyword clustering, information architecture and writing.</p></div>
-<div class="fact"><h4>Results</h4><ul><li>Domain Authority grew within the first 60 days</li><li>#1 non-brand rankings, directly below the vendor's own documentation</li><li>Articles cited in Google AI Overviews 5+ months after publishing</li></ul></div>
+<div class="fact"><h4>My role</h4><p>Owned strategy and writing: competitor gap analysis, intent mapping, topic clusters, and articles structured for AI answer engines and search.</p></div>
+<div class="fact"><h4>Impact</h4><ul><li>Cited as a source in Google AI Overviews for 4 high-intent queries, still live 5+ months after publishing</li><li>#1 non-brand result for Vanta product queries, directly below Vanta's own pages</li><li>Domain Authority grew within the first 60 days</li></ul></div>
 </div>
 </div>
-<div class="big-stat"><b>#2</b><span>overall for "Vanta's pen testing services", and the top result not owned by Vanta. Captured 1 May 2026.</span></div>
-<button class="zoom" data-cap="Search results: ComplyJet ranking directly below Vanta's own pages"><img src="serp-1.jpg" width="2000" height="1101" alt="Google results for Vanta's pen testing services and Vanta trust center, with ComplyJet ranking directly below Vanta" loading="lazy"></button>
-<div class="split">
-<div><h4>Structured for AI search</h4><p>Buyers increasingly research software through AI assistants. Each article uses direct definitions, question-and-answer blocks, comparison tables and headings that match the query, so AI Overviews can quote it.</p></div>
-<div><ul class="linklist">
-<li><a href="https://www.complyjet.com/blog/vanta-trust-center" target="_blank" rel="noopener">Is the Vanta Trust Center worth it? <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 3h7v7M13 3 3 13"/></svg></a></li>
-<li><a href="https://www.complyjet.com/blog/vanta-pen-testing" target="_blank" rel="noopener">Vanta's pen testing services explained <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 3h7v7M13 3 3 13"/></svg></a></li>
-</ul></div>
-</div>
+<div class="big-stat"><b>4</b><span>AI Overview citations for queries buyers ask while choosing a compliance platform: PHI vs PCI vs PII, 2026 GDPR compliance, SOC 2 controls list, and GRC vs IRM.</span></div>
+<p class="hint"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M10 2h4v4M6 14H2v-4M14 2 9 7M2 14l5-5"/></svg>Select a result to enlarge it</p>
 <div class="aio">
 <button class="zoom" data-cap="AI Overview: PHI vs PCI vs PII"><img src="aio-1.jpg" width="1380" height="741" alt="Google AI Overview for PHI vs PCI vs PII citing ComplyJet" loading="lazy"></button>
 <button class="zoom" data-cap="AI Overview: 2026 GDPR compliance"><img src="aio-2.jpg" width="1344" height="741" alt="Google AI Overview for 2026 GDPR compliance citing ComplyJet" loading="lazy"></button>
 <button class="zoom" data-cap="AI Overview: SOC 2 controls list"><img src="aio-3.jpg" width="1380" height="735" alt="Google AI Overview for SOC 2 controls list citing ComplyJet" loading="lazy"></button>
 <button class="zoom" data-cap="AI Overview: GRC vs IRM"><img src="aio-4.jpg" width="1344" height="735" alt="Google AI Overview for GRC vs IRM citing ComplyJet" loading="lazy"></button>
 </div>
+<div class="split">
+<div><h4>Built to be quoted by AI</h4><p>Buyers now research software through AI assistants, so each article opens with a direct definition and answers follow-up questions in their own blocks. Comparison tables, short paragraphs and question-led headings make the content easy for answer engines to lift and cite.</p></div>
+<div><h4>Ranking where competitors left gaps</h4><p>The same gap analysis found Vanta product questions that Vanta's own pages didn't fully answer. ComplyJet's guides rank #2 overall for "Vanta's pen testing services", the top result not owned by Vanta (captured 1 May 2026).</p></div>
+</div>
+<div class="split" style="margin-top:0;align-items:center">
+<button class="zoom" data-cap="Search results: ComplyJet ranking directly below Vanta's own pages"><img src="serp-1.jpg" width="2000" height="1101" alt="Google results for Vanta's pen testing services and Vanta trust center, with ComplyJet ranking directly below Vanta" loading="lazy"></button>
+<div><ul class="linklist">
+<li><a href="https://www.complyjet.com/blog/vanta-trust-center" target="_blank" rel="noopener">Is the Vanta Trust Center worth it? <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 3h7v7M13 3 3 13"/></svg></a></li>
+<li><a href="https://www.complyjet.com/blog/vanta-pen-testing" target="_blank" rel="noopener">Vanta's pen testing services explained <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 3h7v7M13 3 3 13"/></svg></a></li>
+</ul></div>
+</div>
 <details class="how">
 <summary>Problem and approach <span class="pm" aria-hidden="true"></span></summary>
 <div class="in">
-<div><h5>Intent and gap mapping</h5><ul><li>Mapped the specific compliance questions SaaS founders search for, instead of broad product comparisons.</li><li>Audited Vanta, Drata, Sprinto and others to find low-difficulty, high-intent gaps.</li><li>Positioned ComplyJet as the recommended option within those informational searches.</li></ul></div>
-<div><h5>Structure and on-page</h5><ul><li>Question-and-answer blocks for multi-part compliance questions.</li><li>Heading, sentence and paragraph patterns that AI models parse cleanly.</li><li>Lists, comparison tables and definitions for answer snippets.</li><li>Topic clusters, internal linking, URL structure and schema-ready headings.</li></ul>
+<div><h5>Gap analysis and intent</h5><ul><li>Audited Vanta, Drata, Sprinto and others to find high-intent compliance questions with weak or missing answers.</li><li>Mapped the specific questions SaaS founders ask search engines and AI assistants, instead of broad product comparisons.</li><li>Grouped them into topic clusters so each article supports the others.</li></ul></div>
+<div><h5>Structured for answer engines</h5><ul><li>Direct definitions and question-and-answer blocks for multi-part compliance questions.</li><li>Headings, sentences and paragraphs written the way AI models parse and quote text.</li><li>Comparison tables and lists for answer snippets.</li><li>Internal linking, URL structure and schema-ready headings as the search foundation.</li></ul>
 <div class="tools"><span>Ahrefs</span><span>Semrush</span><span>Google Search Console</span><span>Google Analytics</span></div></div>
 </div>
 </details>
@@ -797,15 +831,21 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 </ul></div>
 </article>
 <article class="win">
-<div><h3>Custom GPTs for on-brand copy</h3><p>Prompt frameworks that generate copy within the tone guide's rules. Here, the push notification GPT writes Ganesh Chaturthi pooja-essentials notifications, with and without an offer.</p></div>
-<div><p class="hint"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg>Play the 1-minute demo</p>
-<div class="vid"><video controls playsinline preload="none" poster="custom-gpt-poster.jpg" width="1440" height="1104" aria-label="Screen recording of the custom GPT generating push notifications"><source src="custom-gpt-demo.mp4" type="video/mp4"></video></div></div>
-<ol class="gpt-flow">
-<li><span><b>Choose the format:</b> push title and body, WhatsApp message, banner header and subheader, or carousel header.</span></li>
-<li><span><b>Choose the category:</b> fruit and veg, pharma, snacks, breakfast, beauty or home, each with its own version.</span></li>
-<li><span><b>Add context:</b> cohort, timing and the reason to believe the message needs.</span></li>
-<li><span><b>Output within guardrails:</b> tone, length, benefit first, emoji limits, consistent offer wording and no repeats across channels.</span></li>
+<div><h3>Custom GPTs for on-brand copy</h3><p>Prompt frameworks that generate copy within the tone guide's rules. In the demo, the push notification GPT writes Ganesh Chaturthi pooja-essentials notifications, with and without an offer.</p></div>
+<div class="vid" id="gptvid">
+<video playsinline preload="none" poster="custom-gpt-poster.jpg" width="1440" height="1104" aria-label="Screen recording of the custom GPT generating push notifications"><source src="custom-gpt-demo.mp4" type="video/mp4"></video>
+<button type="button" class="vplay" aria-label="Play the 1-minute demo"><span class="vp-ic"><svg width="22" height="22" viewBox="0 0 22 22" fill="currentColor" aria-hidden="true"><path d="M7 4.5v13l11-6.5z"/></svg></span><span class="vp-l">Play the 1-minute demo</span></button>
+</div>
+<div>
+<h4 class="uj-h">How a writer uses it</h4>
+<ol class="uj">
+<li><b>Pick the format</b><span>One mode per surface.</span><span class="uj-chips"><span class="">Push title and body</span><span class="">WhatsApp</span><span class="">Banner</span><span class="">Carousel header</span></span></li>
+<li><b>Pick the category</b><span>Each category has its own version of the rules.</span><span class="uj-chips"><span class="">Fruit and veg</span><span class="">Pharma</span><span class="">Snacks</span><span class="">Breakfast</span><span class="">Beauty</span><span class="">Home</span></span></li>
+<li><b>Type a one-line brief</b><span>Occasion, product and offer. Cohort, timing and the reason to believe can be added.</span><span class="uj-brief">Ganesh Chaturthi - pooja essentials - no offer</span></li>
+<li><b>Get on-brand options</b><span>Several variants, each checked against the tone guide.</span><span class="uj-chips"><span class="ok"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 7.3 2.6 2.6L11 4.5"/></svg>Tone</span><span class="ok"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 7.3 2.6 2.6L11 4.5"/></svg>Length</span><span class="ok"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 7.3 2.6 2.6L11 4.5"/></svg>Benefit first</span><span class="ok"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 7.3 2.6 2.6L11 4.5"/></svg>Emoji limits</span><span class="ok"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 7.3 2.6 2.6L11 4.5"/></svg>Offer wording</span><span class="ok"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 7.3 2.6 2.6L11 4.5"/></svg>No repeats across channels</span></span></li>
+<li class="end"><b>Ready to schedule</b><span>Copy arrives within the tone guide, so review is quick.</span></li>
 </ol>
+</div>
 </article>
 </div>
 </div>
@@ -1065,8 +1105,8 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 <div class="wrap">
 <div class="shead"><h2>Areas of expertise</h2><p>What each area covers, and where to see it on this page.</p></div>
 <div class="caps">
-<div class="cap-row"><h3>Content marketing strategy</h3><div><p>Decide what each channel says, to whom, and in what order.</p><p class="list">Content ecosystems, B2B funnel strategy, messaging and positioning, audience and competitor research, campaign and editorial planning</p></div><div class="see">See it in<a href="#perishables">Perishables</a><a href="#funnel">TransPerfect buyer funnel</a></div></div>
-<div class="cap-row"><h3>SEO and GEO</h3><div><p>Rank for high-intent queries and get cited in AI answers.</p><p class="list">Competitor gap analysis, intent mapping, keyword clustering, on-page and technical SEO, AI Overview optimisation. Ahrefs, Semrush, Search Console, Analytics</p></div><div class="see">See it in<a href="#seo">ComplyJet</a><a href="#writing">B2B compliance blogs</a></div></div>
+<div class="cap-row"><h3>Content marketing strategy</h3><div><p>Decide what each channel says, to whom, and in what order.</p><p class="list">Content ecosystems, B2B funnel strategy, buyer personas, messaging and positioning, competitor research, campaign and editorial planning</p></div><div class="see">See it in<a href="#perishables">Perishables</a><a href="#funnel">TransPerfect buyer funnel</a></div></div>
+<div class="cap-row"><h3>AI visibility and search</h3><div><p>Get cited in AI answers and rank for high-intent queries, starting from what competitors missed.</p><p class="list">GEO and AEO, AI Overview optimisation, competitor gap analysis, intent mapping, topic clusters, on-page and technical SEO. Ahrefs, Semrush, Search Console, Analytics</p></div><div class="see">See it in<a href="#seo">ComplyJet</a><a href="#writing">B2B compliance blogs</a></div></div>
 <div class="cap-row"><h3>CRM and lifecycle</h3><div><p>Push, WhatsApp and email that drive opens and orders.</p><p class="list">Push notifications, WhatsApp journeys, emailers, cart and win-back nudges, referral programmes</p></div><div class="see">See it in<a href="#push">Push notifications</a><a href="#channels">Email and WhatsApp</a><a href="#retention">Refer and Earn</a></div></div>
 <div class="cap-row"><h3>Campaigns and brand</h3><div><p>One campaign idea, adapted for every placement, in a consistent brand voice.</p><p class="list">Campaign concepts, creative direction, brand voice and tone guides, packaging and print copy</p></div><div class="see">See it in<a href="#campaign">Father's Day</a><a href="#sanjuan">San Juan Bowl activation</a><a href="#voice">Brand voice at scale</a></div></div>
 <div class="cap-row"><h3>Content design and UX writing</h3><div><p>Structure and microcopy for in-app surfaces and product pages.</p><p class="list">Information architecture, category merchandising, empty and error states, landing and product pages</p></div><div class="see">See it in<a href="#categories">All categories page</a><a href="#product">Paybooks product pages</a><a href="#empty">Empty and error states</a></div></div>
@@ -1174,6 +1214,12 @@ $$('.loopvid').forEach(function(w){var v=$('video',w),b=$('.lv-btn',w);
   if(reduce){v.removeAttribute('autoplay');v.pause()}
   b.addEventListener('click',function(){if(v.paused)v.play();else v.pause();sync()});v.addEventListener('play',sync);v.addEventListener('pause',sync);sync();
 });
+
+/* demo video overlay */
+(function(){var w=$('#gptvid');if(!w)return;var v=$('video',w),b=$('.vplay',w);
+  b.addEventListener('click',function(){w.classList.add('playing');v.controls=true;v.play();v.focus()});
+  v.addEventListener('ended',function(){w.classList.remove('playing');v.controls=false});
+})();
 
 /* steppers */
 function stepper(root,onChange){
