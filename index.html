@@ -3,6 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Rrit Chakraborty | Content and digital marketing strategist">
+<meta property="og:description" content="Case studies in AI search and SEO, CRM and lifecycle messaging, campaigns and on-site content.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rritsfw-1996.github.io/TP-Portfolio/">
 <title>Rrit Chakraborty | Content and digital marketing strategist</title>
 <meta name="description" content="Rrit Chakraborty, content and digital marketing strategist in Bengaluru: AI visibility (GEO, AEO), search, CRM messaging, campaigns and content strategy. Case studies and work samples.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -11,8 +15,8 @@
 <script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <style>
 :root{
-  --paper:#F3F2EE;--card:#FFFFFF;--ink:#17181C;--ink2:#3E4049;--mute:#6A6C75;--line:#DEDCD5;--dk2:#C7C9D1;--dk3:#9FA2AD;
-  --blue:#8C5E0A;--blue-d:#6F4A06;--blue-soft:#F5E7C6;--hl:#E9B949;--night:#17181C;--on-acc:#FFFFFF;--on-hl:#17181C;--nav-bg:rgba(243,242,238,.88);--tile1:#F3E6C8;--tile2:#E7E4DC;--tile3:#ECE3D3;--tile4:#E2E4E9;--band-line:transparent;
+  --paper:#F2F3F5;--card:#FFFFFF;--ink:#14161B;--ink2:#3A3D46;--mute:#666973;--line:#DADDE3;--dk2:#C7C9D1;--dk3:#9FA2AD;
+  --blue:#7A5E00;--blue-d:#5F4900;--blue-soft:#ECEEF2;--hl:#EDBF2F;--night:#16181D;--on-acc:#FFFFFF;--on-hl:#14161B;--nav-bg:rgba(242,243,245,.88);--tile1:#E9ECF0;--tile2:#E4E7EC;--tile3:#ECEEF2;--tile4:#E1E4EA;--band-line:transparent;
   --sans:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
   --serif:"Newsreader",Georgia,serif;
   --r-lg:22px;--r-md:14px;--r-sm:9px;
@@ -34,7 +38,11 @@ button{font:inherit;color:inherit;cursor:pointer}
 .nav{position:sticky;top:0;z-index:30;background:var(--nav-bg);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .2s}
 .nav.scrolled{border-bottom-color:var(--line)}
 .nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
-.brand{font-weight:800;font-size:18px;letter-spacing:-.02em;color:var(--ink);text-decoration:none;white-space:nowrap}
+.brand{display:flex;flex-direction:column;gap:1px;color:var(--ink);text-decoration:none;white-space:nowrap;line-height:1.15}
+.brand .b-t{font-weight:800;font-size:17px;letter-spacing:-.02em}
+.brand .b-loc{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:500;color:var(--mute)}
+.brand .b-loc svg{color:var(--blue);flex:none}
+@media (max-width:560px){.brand .b-t{font-size:15px}.brand .b-loc{font-size:11.5px}}
 .nav ul{display:flex;gap:2px;list-style:none;margin:0 0 0 auto;padding:0;overflow-x:auto;scrollbar-width:none}
 .nav ul::-webkit-scrollbar{display:none}
 .nav ul a{display:block;padding:7px 12px;border-radius:99px;color:var(--ink2);text-decoration:none;font-size:15px;font-weight:500;white-space:nowrap}
@@ -49,7 +57,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .hero{padding:72px 0 40px}
 .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:end}
 @media (max-width:940px){.hero-grid{grid-template-columns:1fr;gap:36px}}
-.hero h1{font-size:clamp(50px,8vw,104px);line-height:.95;letter-spacing:-.03em;font-weight:700;margin:0 0 18px}
+.hero h1{font-size:clamp(50px,8vw,104px);line-height:.95;letter-spacing:-.03em;font-weight:700;margin:0 0 18px;color:var(--blue)}
 .role{font-size:clamp(24px,3vw,34px);line-height:1.15;letter-spacing:-.025em;font-weight:700;color:var(--blue);margin:0 0 22px}
 .lede{font-size:clamp(17px,1.9vw,19px);line-height:1.6;color:var(--ink2);max-width:36em;margin:0 0 28px}
 .ctas{display:flex;flex-wrap:wrap;gap:10px}
@@ -200,7 +208,10 @@ details.how h5{margin:0 0 8px;font-size:15px}
 .big-stat{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;align-items:center;margin:0 0 20px;padding:22px 24px;border-radius:var(--r-lg);background:var(--blue-soft)}
 .big-stat b{font-size:clamp(52px,7vw,88px);line-height:.9;letter-spacing:-.03em;font-weight:700;color:var(--blue)}
 .big-stat span{font-size:17px;color:var(--ink2);max-width:32em}
-.aio{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.aio{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+.aio .zoom{display:block;line-height:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#222226}
+.aio .zoom::after{top:auto;bottom:8px}
+.aio .zoom img{display:block;width:100%;height:auto;aspect-ratio:1364/723;object-fit:cover;object-position:top left;border-radius:0}
 @media (max-width:640px){.aio{grid-template-columns:1fr}}
 .linklist{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .linklist a{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px 16px;border-radius:var(--r-sm);background:var(--paper);color:var(--ink);text-decoration:none;font-weight:500;font-size:16px;transition:background .15s}
@@ -426,7 +437,7 @@ section.block.sub{padding-top:72px}
 #sanjuan a.deck img{max-height:320px;width:auto;margin:0 auto}
 
 /* hero v6 */
-h1.hi{font-size:clamp(40px,5.2vw,64px);line-height:1.02;letter-spacing:-.035em;font-weight:700;color:var(--ink);margin:0 0 14px}
+h1.hi{font-size:clamp(40px,5.2vw,64px);line-height:1.02;letter-spacing:-.035em;font-weight:700;color:var(--blue);margin:0 0 14px}
 .disc{margin:0 0 22px;font-size:clamp(20px,2.1vw,26px);line-height:1.35;letter-spacing:-.01em;font-weight:500;color:var(--blue);max-width:26em}
 .disc em{font-style:normal}
 .now{display:inline-flex;align-items:center;gap:10px;margin:0 0 20px;padding:9px 16px 9px 12px;border-radius:18px;background:var(--card);box-shadow:0 0 0 1.5px var(--line);font-size:16px;color:var(--ink2)}
@@ -482,9 +493,9 @@ a.tbtn small.u{overflow-wrap:anywhere}
 .vb-actions{display:flex;gap:8px}
 .vbtn{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-size:14px;font-weight:600;text-decoration:none}
 .vbtn:hover{border-color:var(--ink);color:var(--ink)}
-.deck-frame{position:relative;width:100%;aspect-ratio:1440/900;border-radius:var(--r-lg);overflow:hidden;background:#F4F3EF;box-shadow:0 0 0 1px var(--line),0 20px 44px rgba(0,0,0,.12)}
+.deck-frame{position:relative;width:100%;aspect-ratio:1440/900;border-radius:var(--r-lg);overflow:hidden;background:#F2F3F5;box-shadow:0 0 0 1px var(--line),0 20px 44px rgba(0,0,0,.12)}
 .deck-frame iframe{position:absolute;left:0;top:0;width:1440px;height:900px;border:0;transform-origin:0 0;transform:scale(var(--s,.5))}
-.deck-frame:fullscreen{border-radius:0;box-shadow:none;background:#F4F3EF}
+.deck-frame:fullscreen{border-radius:0;box-shadow:none;background:#F2F3F5}
 .deck-mobile{display:none;position:relative;text-decoration:none}
 .deck-mobile img{border-radius:var(--r-md);box-shadow:0 0 0 1px var(--line)}
 .deck-mobile .hint{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);margin:0;white-space:nowrap}
@@ -517,7 +528,7 @@ a.tbtn small.u{overflow-wrap:anywhere}
 .markers li{display:inline-flex;align-items:center;gap:7px;padding:6px 12px 6px 10px;border-radius:99px;border:1.5px solid var(--line);background:var(--card);font-size:14px;font-weight:500;color:var(--ink)}
 .markers li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--blue)}
 /* looping animation */
-.loopvid{position:relative;border-radius:var(--r-md);overflow:hidden;background:#F7D6B8}
+.loopvid{position:relative;border-radius:var(--r-md);overflow:hidden;background:var(--tile2)}
 .loopvid video{display:block;width:100%;height:auto;transform:scale(1.012)}
 .loopvid .lv-btn{position:absolute;right:10px;bottom:10px;width:34px;height:34px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;display:grid;place-items:center}
 
@@ -592,6 +603,63 @@ a.tbtn small.u{overflow-wrap:anywhere}
 .lmore{margin-top:8px;border:0;background:none;padding:6px 0;font:inherit;font-weight:700;font-size:15px;color:var(--blue)}
 .lmore:hover{text-decoration:underline}
 
+/* idea book as slides */
+#bookview .book-grid{grid-template-columns:1fr;gap:14px}
+#bookview .book-toc{order:0;grid-auto-flow:column;grid-auto-columns:max-content;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+#bookview .book-toc::-webkit-scrollbar{display:none}
+#bookview .book-toc button{padding:8px 14px;border-radius:99px;font-size:14px;white-space:nowrap}
+#bookview .book-toc button[aria-current="true"]{background:var(--hl);border-color:var(--hl);color:var(--on-hl)}
+#bookstage{padding:22px 64px 56px}
+.slides{display:grid;container-type:inline-size;max-width:1040px;margin:0 auto}
+.sl{grid-area:1/1;display:grid;grid-template-columns:1.05fr 1fr;gap:0;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#fff;color:#000023;opacity:0;visibility:hidden;transform:translateX(14px);transition:opacity .35s,transform .35s,visibility 0s .35s;box-shadow:0 14px 34px rgba(0,0,0,.35)}
+.sl.on{opacity:1;visibility:visible;transform:none;transition:opacity .35s,transform .35s}
+.sl.left{transform:translateX(-14px)}
+.sl-art{margin:0;background:linear-gradient(var(--art,#eef1f8) 50%,var(--art2,var(--art,#eef1f8)) 50%);display:grid;place-items:center;overflow:hidden;cursor:zoom-in}
+.sl-art img{width:100%;height:100%;object-fit:contain}
+.sl-txt{padding:clamp(18px,4.2cqw,48px);display:flex;flex-direction:column;justify-content:center;gap:clamp(6px,1cqw,12px);min-width:0}
+.sl-k{margin:0;font-size:clamp(12px,1.25cqw,15px);font-weight:600;color:#5a595e;display:flex;align-items:center;gap:8px}
+.sl-k::before{content:"";width:7px;height:7px;border-radius:50%;background:#003ec6;flex:none}
+.sl h4{margin:0;font-size:clamp(21px,3.1cqw,36px);line-height:1.12;letter-spacing:-.015em;font-weight:600;color:inherit}
+.sl-tag{margin:0;font-size:clamp(15px,1.75cqw,21px);line-height:1.35;color:#003ec6;font-weight:500}
+.sl ul{margin:clamp(4px,.8cqw,10px) 0 0;padding-left:1.1em;display:grid;gap:clamp(4px,.8cqw,9px);font-size:clamp(14px,1.55cqw,18px);line-height:1.45;color:#2a2a3a}
+.sl-dark{background:#05053a;color:#fff}
+.sl-dark .sl-k{color:#9fe3da}.sl-dark .sl-k::before{background:#2ec4b6}
+.sl-dark .sl-tag{color:#fff;font-weight:600}
+.sl-dark ul{color:#d9dcef}
+.sl-cover{grid-template-columns:1.2fr .8fr}
+.sl-cover .sl-art{background:#05053a;padding:clamp(10px,2.5cqw,28px)}
+.sl-cover .sl-art img{border-radius:12px}
+.sl-h1{font-size:clamp(26px,4.4cqw,52px)!important;font-weight:400!important;letter-spacing:-.02em}
+.sl-h1 span{color:#2ec4b6;font-weight:600}
+.sl-p{margin:0;font-size:clamp(13px,1.45cqw,17px);line-height:1.5;color:#d9dcef}
+.sl-stats{display:grid;grid-template-columns:repeat(4,auto);gap:clamp(8px,1.6cqw,22px);margin:clamp(4px,1cqw,12px) 0 0;padding-top:clamp(8px,1.2cqw,14px);border-top:1px solid rgba(255,255,255,.18)}
+.sl-stats dt{font-size:clamp(13px,1.5cqw,18px);font-weight:600}
+.sl-stats dd{margin:2px 0 0;font-size:clamp(11px,1.05cqw,13px);color:#9fa3c8}
+.sl-tl{grid-template-columns:1fr}
+.sl-time{list-style:none;margin:clamp(8px,1.6cqw,20px) 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(8px,1.6cqw,20px)}
+.sl-time>li{border-top:2px solid #000023;padding-top:clamp(8px,1cqw,12px)}
+.sl-time b{display:flex;align-items:center;gap:8px;font-size:clamp(14px,1.6cqw,19px)}
+.sl-time b i{font-style:normal;width:1.5em;height:1.5em;border-radius:50%;background:#000023;color:#fff;display:grid;place-items:center;font-size:.75em}
+.sl-time small{display:block;color:#5a595e;font-size:clamp(11px,1.1cqw,13px);margin:2px 0 6px}
+.sl-time ul{margin:0;padding-left:1em;font-size:clamp(12px,1.3cqw,15px);gap:3px}
+.book-stage:fullscreen{display:flex;flex-direction:column;justify-content:center}
+.book-stage:fullscreen .slides{max-width:min(100%,calc((100vh - 120px) * 16 / 9));width:100%}
+@media (max-width:760px){
+ #bookstage{padding:14px 12px 60px}
+ .sl{grid-template-columns:1fr;grid-template-rows:auto 1fr;aspect-ratio:auto;align-content:start}
+ .sl-art img{height:auto}
+ .sl{display:none;transition:none}
+ .sl.on{display:grid}
+ .sl-txt{justify-content:flex-start}
+ .sl-cover .sl-art{order:-1}
+ .sl-stats{grid-template-columns:1fr 1fr}
+ .sl-time{grid-template-columns:1fr 1fr}
+}
+
+mark.kw{color:inherit;background:linear-gradient(transparent 52%,color-mix(in srgb,var(--hl) 62%,transparent) 52%);padding:0 2px;border-radius:2px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+:root[data-theme="dark"] mark.kw{background:linear-gradient(transparent 56%,color-mix(in srgb,var(--hl) 40%,transparent) 56%)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) mark.kw{background:linear-gradient(transparent 56%,color-mix(in srgb,var(--hl) 40%,transparent) 56%)}}
+
 /* lightbox */
 dialog.lb{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100vh;margin:0}
 dialog.lb::backdrop{background:rgba(10,24,18,.92)}
@@ -607,7 +675,7 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 
 <header class="nav" id="nav">
 <div class="wrap">
-<a class="brand" href="#top">Rrit Chakraborty</a>
+<a class="brand" href="#top"><span class="b-t">Portfolio: Rrit Chakraborty</span><span class="b-loc"><svg width="12" height="12" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 18s6-5.2 6-10a6 6 0 1 0-12 0c0 4.8 6 10 6 10z"/><circle cx="10" cy="8" r="2.2"/></svg>Bengaluru, Karnataka</span></a>
 <ul>
 <li><a href="#ch1">Strategy</a></li>
 <li><a href="#ch2">Campaigns</a></li>
@@ -627,12 +695,12 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 <div class="hero-top">
 <div>
 <h1 class="hi">Hey, I'm Rrit Chakraborty.</h1>
-<p class="lede intro">I'm a content marketer who works across strategy, writing and design. For six years, I've helped teams in quick commerce, B2B SaaS and global media work out what to say, where to say it and how to say it so people act on it. Most of my work sits in AI search and SEO, CRM messaging, campaigns and in-app copy. I like owning it from the first brief to the final word.</p>
+<p class="lede intro">I'm a <mark class="kw">content marketer</mark> who works across strategy, writing and design. For <mark class="kw">6+ years, in-house and consulting</mark>, I've helped teams in <mark class="kw">quick commerce, B2B SaaS and global media</mark> work out what to say, where to say it and how to say it so people act on it. Most of my work sits in <mark class="kw">AI search and SEO</mark>, <mark class="kw">CRM messaging</mark>, <mark class="kw">campaigns</mark> and <mark class="kw">in-app copy</mark>. I have owned <mark class="kw">campaigns end to end</mark>, from strategy and the brief to execution across channels.</p>
 <p class="now"><span class="pulse" aria-hidden="true"></span><span>Currently <b>Content &amp; Story Specialist</b> at <b>TransPerfect</b>, Bengaluru</span></p>
 </div>
 <div class="touch hero-touch">
 <p class="touch-h">Get in touch</p>
-<a class="tbtn" href="mailto:rrit.bkr@gmail.com"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="15" height="11" rx="2"/><path d="m3 5.5 7 5.5 7-5.5"/></svg><span><b>Say hello by email</b><small>rrit.bkr@gmail.com</small></span></a>
+<a class="tbtn" href="mailto:rritsfw@gmail.com"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="15" height="11" rx="2"/><path d="m3 5.5 7 5.5 7-5.5"/></svg><span><b>Say hello by email</b><small>rritsfw@gmail.com</small></span></a>
 <a class="tbtn" href="https://www.linkedin.com/in/rritchakraborty02121996/" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M4.5 7.5h2.6V16H4.5zM5.8 3.5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zM8.7 7.5h2.5v1.2c.4-.7 1.3-1.4 2.6-1.4 2.7 0 3.2 1.8 3.2 4.1V16h-2.6v-4.1c0-1 0-2.2-1.4-2.2s-1.6 1.1-1.6 2.1V16H8.7z"/></svg><span><b>Connect on LinkedIn</b><small class="u">linkedin.com/in/rritchakraborty02121996</small></span></a>
 </div>
 </div>
@@ -711,20 +779,20 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 </div>
 <div class="facts">
 <div class="fact"><h4>My role</h4><p>Owned strategy and writing: competitor gap analysis, intent mapping, topic clusters, and articles structured for AI answer engines and search.</p></div>
-<div class="fact"><h4>Impact</h4><ul><li>Cited as a source in Google AI Overviews for 4 high-intent queries, still live 5+ months after publishing</li><li>#1 non-brand result for Vanta product queries, directly below Vanta's own pages</li><li>Domain Authority grew within the first 60 days</li></ul></div>
+<div class="fact"><h4>Impact</h4><ul><li>Cited as a source in Google AI Overviews for high-intent buyer queries, still live 5+ months after publishing</li><li>#1 non-brand result for Vanta product queries, directly below Vanta's own pages</li><li>Domain Authority grew within the first 60 days</li></ul></div>
 </div>
 </div>
-<div class="big-stat"><b>4</b><span>AI Overview citations for queries buyers ask while choosing a compliance platform: PHI vs PCI vs PII, 2026 GDPR compliance, SOC 2 controls list, and GRC vs IRM.</span></div>
+<div class="big-stat"><b>4</b><span>examples of AI Overview citations for queries buyers ask while choosing a compliance platform: PHI vs PCI vs PII, 2026 GDPR compliance, SOC 2 controls list, and GRC vs IRM.</span></div>
 <p class="hint"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M10 2h4v4M6 14H2v-4M14 2 9 7M2 14l5-5"/></svg>Select a result to enlarge it</p>
 <div class="aio">
-<button class="zoom" data-cap="AI Overview: PHI vs PCI vs PII"><img src="aio-1.jpg" width="1380" height="741" alt="Google AI Overview for PHI vs PCI vs PII citing ComplyJet" loading="lazy"></button>
-<button class="zoom" data-cap="AI Overview: 2026 GDPR compliance"><img src="aio-2.jpg" width="1344" height="741" alt="Google AI Overview for 2026 GDPR compliance citing ComplyJet" loading="lazy"></button>
-<button class="zoom" data-cap="AI Overview: SOC 2 controls list"><img src="aio-3.jpg" width="1380" height="735" alt="Google AI Overview for SOC 2 controls list citing ComplyJet" loading="lazy"></button>
-<button class="zoom" data-cap="AI Overview: GRC vs IRM"><img src="aio-4.jpg" width="1344" height="735" alt="Google AI Overview for GRC vs IRM citing ComplyJet" loading="lazy"></button>
+<button class="zoom" data-cap="AI Overview: PHI vs PCI vs PII"><img src="aio-1.jpg" width="1364" height="729" alt="Google AI Overview for PHI vs PCI vs PII citing ComplyJet" loading="lazy"></button>
+<button class="zoom" data-cap="AI Overview: 2026 GDPR compliance"><img src="aio-2.jpg" width="1328" height="729" alt="Google AI Overview for 2026 GDPR compliance citing ComplyJet" loading="lazy"></button>
+<button class="zoom" data-cap="AI Overview: SOC 2 controls list"><img src="aio-3.jpg" width="1364" height="723" alt="Google AI Overview for SOC 2 controls list citing ComplyJet" loading="lazy"></button>
+<button class="zoom" data-cap="AI Overview: GRC vs IRM"><img src="aio-4.jpg" width="1328" height="723" alt="Google AI Overview for GRC vs IRM citing ComplyJet" loading="lazy"></button>
 </div>
 <div class="split">
 <div><h4>Built to be quoted by AI</h4><p>Buyers now research software through AI assistants, so each article opens with a direct definition and answers follow-up questions in their own blocks. Comparison tables, short paragraphs and question-led headings make the content easy for answer engines to lift and cite.</p></div>
-<div><h4>Ranking where competitors left gaps</h4><p>The same gap analysis found Vanta product questions that Vanta's own pages didn't fully answer. ComplyJet's guides rank #2 overall for "Vanta's pen testing services", the top result not owned by Vanta (captured 1 May 2026).</p></div>
+<div><h4>Ranking where competitors left gaps</h4><p>The same gap analysis found Vanta product questions that Vanta's own pages didn't fully answer. ComplyJet's guides rank #2 overall for "Vanta's pen testing services", the top result not owned by Vanta (as of 1 Dec 2026).</p></div>
 </div>
 <div class="split" style="margin-top:0;align-items:center">
 <button class="zoom" data-cap="Search results: ComplyJet ranking directly below Vanta's own pages"><img src="serp-1.jpg" width="2000" height="1101" alt="Google results for Vanta's pen testing services and Vanta trust center, with ComplyJet ranking directly below Vanta" loading="lazy"></button>
@@ -813,16 +881,97 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 </div>
 <div class="viewer book" id="bookview" style="margin-top:8px">
 <div class="viewer-bar">
-<p class="hint" style="margin:0"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>Flip through the idea book with the arrows, or pick a page</p>
+<p class="hint" style="margin:0"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>Flip through the idea book one idea at a time, or jump to a section</p>
 <div class="vb-actions"><button type="button" class="vbtn" data-fs="#bookstage" aria-label="View the idea book full screen"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6V2h4M14 6V2h-4M2 10v4h4M14 10v4h-4"/></svg><span>Full screen</span></button><a class="vbtn" href="San-Juan-Bowl-Idea-Book.pdf" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 3h7v7M13 3 3 13"/></svg><span>PDF</span></a></div>
 </div>
 <div class="book-grid">
-<ol class="book-toc" aria-label="Pages"><li><button type="button" aria-current="true"><span>1</span>Cover and overview</button></li><li><button type="button" aria-current="false"><span>2</span>Game day</button></li><li><button type="button" aria-current="false"><span>3</span>Big screen and headline</button></li><li><button type="button" aria-current="false"><span>4</span>Local flavour</button></li><li><button type="button" aria-current="false"><span>5</span>Fan fun</button></li><li><button type="button" aria-current="false"><span>6</span>Halftime show and timeline</button></li></ol>
+<ol class="book-toc" aria-label="Sections"><li><button type="button" data-to="0" aria-current="true">Cover and timeline</button></li><li><button type="button" data-to="2" aria-current="false">Game Day</button></li><li><button type="button" data-to="6" aria-current="false">Big Screen Moments</button></li><li><button type="button" data-to="9" aria-current="false">Headline Moments</button></li><li><button type="button" data-to="11" aria-current="false">Local Flavour</button></li><li><button type="button" data-to="13" aria-current="false">Fan Fun</button></li><li><button type="button" data-to="19" aria-current="false">Finale: Halftime Show</button></li></ol>
 <div class="book-stage" id="bookstage" tabindex="0" aria-roledescription="carousel" aria-label="San Juan Bowl idea book">
-<div class="pages"><img src="sj-page-1.jpg" width="1200" height="1553" alt="Idea book page 1: Cover and overview" loading="lazy" class="on"><img src="sj-page-2.jpg" width="1200" height="1553" alt="Idea book page 2: Game day" loading="lazy"><img src="sj-page-3.jpg" width="1200" height="1553" alt="Idea book page 3: Big screen and headline" loading="lazy"><img src="sj-page-4.jpg" width="1200" height="1553" alt="Idea book page 4: Local flavour" loading="lazy"><img src="sj-page-5.jpg" width="1200" height="1553" alt="Idea book page 5: Fan fun" loading="lazy"><img src="sj-page-6.jpg" width="1200" height="1553" alt="Idea book page 6: Halftime show and timeline" loading="lazy"></div>
-<button type="button" class="pg prev" aria-label="Previous page"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6"/></svg></button>
-<button type="button" class="pg next" aria-label="Next page"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7.5 4 6 6-6 6"/></svg></button>
-<p class="pgn" aria-live="polite">Page 1 of 6</p>
+<div class="slides">
+<section class="sl on sl-dark sl-cover" aria-label="Slide 1: Cover">
+<div class="sl-txt"><p class="sl-k">TransPerfect Paybooks · Idea book</p><h4 class="sl-h1">Hire anywhere.<br><span>Build everywhere.</span></h4><p class="sl-p">The first-ever FBS college football bowl game in Puerto Rico is TransPerfect’s own, and the perfect stage to launch TransPerfect Paybooks: the new brand for Employer of Record and hiring anywhere in the world. Here’s how it can show up, from the stadium gates to the final whistle.</p>
+<dl class="sl-stats"><div><dt>Dec 16, 2026</dt><dd>Game day</dd></div><div><dt>Hiram Bithorn</dt><dd>Stadium, San Juan</dd></div><div><dt>18 ideas</dt><dd>5 buckets + a finale</dd></div><div><dt>ACC vs Sun Belt</dt><dd>First FBS bowl in Puerto Rico</dd></div></dl></div>
+<figure class="sl-art"><img src="sj-cover.jpg" width="896" height="736" alt="Illustration: the official game ball with TransPerfect Paybooks branding" loading="lazy"></figure>
+</section>
+<section class="sl sl-light sl-tl" aria-label="Slide 2: The fan's game day">
+<div class="sl-txt"><p class="sl-k">The fan’s game day</p><h4>Paybooks is there at every moment of the day</h4><p class="sl-tag">All 18 ideas, placed on the timeline of the game.</p><ol class="sl-time"><li><b><i>1</i>Gates open</b><small>Before kickoff</small><ul><li>Onboard at the Gate</li><li>Bring Your Team</li><li>Fan Zone opens</li><li>Paybooks Playbook handed out</li><li>Blank Speech Bubbles</li></ul></li><li><b><i>2</i>Kickoff</b><small>The opening moment</small><ul><li>Cara o Cruz Coin Toss</li><li>Official Game Ball</li><li>Coquí leads the cheers</li></ul></li><li><b><i>3</i>Every play</b><small>All four quarters</small><ul><li>Touchdown, Anywhere</li><li>The Perfect Kick</li><li>The Paybooks Pass</li><li>Fan of the Quarter</li><li>The Team Behind the Team</li><li>Limited-edition merch prizes</li></ul></li><li><b><i>4</i>Halftime</b><small>The big break</small><ul><li>Halftime Show</li><li>Halftime Tryouts</li><li>Day One badge raffle</li><li>Fan Zone leaderboard</li></ul></li><li><b><i>5</i>Final whistle</b><small>And overtime</small><ul><li>Game MVP ceremony</li><li>Stick With the Team giveaway</li></ul></li></ol></div>
+</section>
+<section class="sl sl-light" aria-label="Slide 3: Onboard at the Gate">
+<figure class="sl-art" style="--art:#e0e8f5;--art2:#e0e8f5"><img src="sj-i01.jpg" width="1100" height="928" alt="Illustration for Onboard at the Gate" loading="lazy"></figure>
+<div class="sl-txt"><p class="sl-k">01 Game Day · Idea 1 of 4</p><h4>Onboard at the Gate</h4><p class="sl-tag">Every fan’s first day on the team.</p><ul><li>At the stadium gates, fans pick up a TransPerfect Paybooks “Day One” team badge, just like a new hire.</li><li>Each badge carries a start date, a location and a raffle number.</li><li>It’s a keepsake and a raffle ticket, drawn at halftime.</li></ul></div>
+</section>
+<section class="sl sl-light" aria-label="Slide 4: Official Game-Ball Partner">
+<figure class="sl-art" style="--art:#111e40;--art2:#0d1a3a"><img src="sj-i02.jpg" width="1100" height="929" alt="Illustration for Official Game-Ball Partner" loading="lazy"></figure>
+<div class="sl-txt"><p class="sl-k">01 Game Day · Idea 2 of 4</p><h4>Official Game-Ball Partner</h4><p class="sl-tag">Our name on the one thing every eye follows.</p><ul><li>TransPerfect Paybooks branding on the official game ball.</li><li>Every snap, pass and kick puts the brand right in the action.</li><li>It ties the brand directly to the game itself.</li></ul></div>
+</section>
+<section class="sl sl-light" aria-label="Slide 5: The Perfect Kick">
+<figure class="sl-art" style="--art:#0d1a3a;--art2:#34a766"><img src="sj-i03.jpg" width="1100" height="931" alt="Illustration for The Perfect Kick" loading="lazy"></figure>
+<div class="sl-txt"><p class="sl-k">01 Game Day · Idea 3 of 4</p><h4>The Perfect Kick</h4><p class="sl-tag">Every kick through the posts gets our name on it.</p><ul><li>The goalpost pads carry the TransPerfect Paybooks logo.</li><li>When a kick splits the uprights, the screen flashes “PERFECT KICK!”</li><li>The PERFECT half of the logo underneath lights up.</li></ul></div>
+</section>
+<section class="sl sl-light" aria-label="Slide 6: Stick With the Team">
+<figure class="sl-art" style="--art:#03002b;--art2:#03002b"><img src="sj-i04.jpg" width="1100" height="932" alt="Illustration for Stick With the Team" loading="lazy"></figure>
+<div class="sl-txt"><p class="sl-k">01 Game Day · Idea 4 of 4</p><h4>Stick With the Team</h4><p class="sl-tag">Stay till the end. The team remembers.</p><ul><li>Every fan still in their seat at the final whistle gets a giveaway at the exits.</li><li>If the game really goes to overtime, the giveaway gets bigger.</li><li>It keeps the stands full right to the end.</li></ul></div>
+</section>
+<section class="sl sl-light" aria-label="Slide 7: Touchdown, Anywhere">
+<figure class="sl-art" style="--art:#03002b;--art2:#03002b"><img src="sj-i05.jpg" width="730" height="610" alt="Illustration for Touchdown, Anywhere" loading="lazy"></figure>
+<div class="sl-txt"><p class="sl-k">02 Big Screen Moments · Idea 1 of 3</p><h4>Touchdown, Anywhere</h4><p class="sl-tag">Every touchdown lands somewhere new.</p><ul><li>Each touchdown flashes “TOUCHDOWN!” on the big screen, and a pin drops on a new country on the globe.</li><li>A short line follows: hire there with TransPerfect Paybooks.</li><li>A random seat wins a prize.</li></ul></div>
+</section>
+<section class="sl sl-light" aria-label="Slide 8: The Team Behind the Team">
+<figure class="sl-art" style="--art:#0d1a3a;--art2:#2c3a67"><img src="sj-i06.jpg" width="730" height="611" alt="Illustration for The Team Behind the Team" loading="lazy"></figure>
+<div class="sl-txt"><p class="sl-k">02 Big Screen Moments · Idea 2 of 3</p><h4>The Team Behind the Team</h4><p class="sl-tag">The people who keep game day running get their moment.</p><ul><li>During breaks, the big screen spotlights stadium staff.</li><li>Ushers, groundskeepers, food vendors: name, job and years on the team.</li><li>The crowd gives them a big hand.</li></ul></div>
+</section>
+<section class="sl sl-light" aria-label="Slide 9: Fan of the Quarter">
+<figure class="sl-art" style="--art:#0d1a3a;--art2:#0d1a3a"><img src="sj-i07.jpg" width="729" height="610" alt="Illustration for Fan of the Quarter" loading="lazy"></figure>
+<div class="sl-txt"><p class="sl-k">02 Big Screen Moments · Idea 3 of 3</p><h4>Fan of the Quarter</h4><p class="sl-tag">Like employee of the month, but louder.</p><ul><li>Each quarter, the big screen crowns the loudest fan.</li><li>They get an employee-of-the-month style certificate on screen.</li><li>Plus a small prize delivered to their seat.</li></ul></div>
+</section>
+<section class="sl sl-light" aria-label="Slide 10: Game MVP">
+<figure class="sl-art" style="--art:#03002b;--art2:#03002b"><img src="sj-i08.jpg" width="1100" height="931" alt="Illustration for Game MVP" loading="lazy"></figure>
+<div class="sl-txt"><p class="sl-k">03 Headline Moments · Idea 1 of 2</p><h4>Game MVP</h4><p class="sl-tag">Presented by TransPerfect Paybooks.</p><ul><li>A Game MVP award presented by TransPerfect Paybooks, with a specially designed trophy carrying Paybooks branding.</li><li>Handed over at the postgame trophy ceremony.</li><li>Extended through social media announcements, player photos and a short winner interview.</li><li>Optional twist: the award is revealed on the big screen as an offer letter. Position: Game MVP. Location: anywhere.</li></ul></div>
+</section>
+<section class="sl sl-light" aria-label="Slide 11: The TransPerfect Paybooks Pass">
+<figure class="sl-art" style="--art:#eaf5fb;--art2:#eaf5fb"><img src="sj-i09.jpg" width="1100" height="931" alt="Illustration for The TransPerfect Paybooks Pass" loading="lazy"></figure>
+<div class="sl-txt"><p class="sl-k">03 Headline Moments · Idea 2 of 2</p><h4>The TransPerfect Paybooks Pass</h4><p class="sl-tag">The longest pass of the game gets our name.</p><ul><li>The longest pass of the game becomes the TransPerfect Paybooks Pass.</li><li>The replay graphic reads “That’s a TransPerfect Paybooks Pass!”</li></ul></div>
+</section>
+<section class="sl sl-light" aria-label="Slide 12: Cara o Cruz Coin Toss">
+<figure class="sl-art" style="--art:#eaf5fb;--art2:#eaf5fb"><img src="sj-i10.jpg" width="1100" height="930" alt="Illustration for Cara o Cruz Coin Toss" loading="lazy"></figure>
+<div class="sl-txt"><p class="sl-k">04 Local Flavour · Idea 1 of 2</p><h4>Cara o Cruz Coin Toss</h4><p class="sl-tag">Heads or tails, called in two languages.</p><ul><li>A giant coin: “Heads / Cara” on one side, “Tails / Cruz” on the other.</li><li>The toss is called live in English and Spanish.</li></ul></div>
+</section>
+<section class="sl sl-light" aria-label="Slide 13: Coquí, the Cheer Frog">
+<figure class="sl-art" style="--art:#eaf5fb;--art2:#eaf5fb"><img src="sj-i11.jpg" width="1100" height="931" alt="Illustration for Coquí, the Cheer Frog" loading="lazy"></figure>
+<div class="sl-txt"><p class="sl-k">04 Local Flavour · Idea 2 of 2</p><h4>Coquí, the Cheer Frog</h4><p class="sl-tag">Puerto Rico’s loudest little frog leads the crowd.</p><ul><li>A coquí mascot, Puerto Rico’s tiny tree frog, leads the cheers.</li><li>It shows up in the stands, on the big screen and as stickers on fans.</li><li>Simple, loud and fun for all ages.</li></ul></div>
+</section>
+<section class="sl sl-light" aria-label="Slide 14: Blank Speech Bubbles">
+<figure class="sl-art" style="--art:#e0e8f5;--art2:#e0e8f5"><img src="sj-i12.jpg" width="730" height="609" alt="Illustration for Blank Speech Bubbles" loading="lazy"></figure>
+<div class="sl-txt"><p class="sl-k">05 Fan Fun · Idea 1 of 6</p><h4>Blank Speech Bubbles</h4><p class="sl-tag">Fans write the cheers.</p><ul><li>Fans get foam or cardboard speech bubbles.</li><li>Ready-made ones carry team cheers: “Welcome to the team!”, “Go global!”, “¡Dale, equipo!”</li><li>Blank ones are for fans to write their own.</li><li>Great selfie props.</li></ul></div>
+</section>
+<section class="sl sl-light" aria-label="Slide 15: TransPerfect Paybooks Fan Zone">
+<figure class="sl-art" style="--art:#c2ebcf;--art2:#c7ead2"><img src="sj-i13.jpg" width="730" height="609" alt="Illustration for TransPerfect Paybooks Fan Zone" loading="lazy"></figure>
+<div class="sl-txt"><p class="sl-k">05 Fan Fun · Idea 2 of 6</p><h4>TransPerfect Paybooks Fan Zone</h4><p class="sl-tag">Experience the game.</p><ul><li>A dedicated Paybooks-branded fan zone at the stadium, with passing and kicking accuracy challenges.</li><li>Competitions, photo opportunities and branded merchandise giveaways.</li><li>A live leaderboard, with the top-performing fans recognised at halftime to encourage participation.</li></ul></div>
+</section>
+<section class="sl sl-light" aria-label="Slide 16: Limited-Edition Merch">
+<figure class="sl-art" style="--art:#e0e8f5;--art2:#e0e8f5"><img src="sj-i14.jpg" width="729" height="609" alt="Illustration for Limited-Edition Merch" loading="lazy"></figure>
+<div class="sl-txt"><p class="sl-k">05 Fan Fun · Idea 3 of 6</p><h4>Limited-Edition Merch</h4><p class="sl-tag">San Juan Bowl × TransPerfect Paybooks.</p><ul><li>An exclusive collection carrying both San Juan Bowl and TransPerfect Paybooks branding.</li><li>Jerseys, T-shirts, caps and footballs.</li><li>Given out through fan competitions and game-day activities.</li></ul></div>
+</section>
+<section class="sl sl-light" aria-label="Slide 17: The Paybooks Playbook">
+<figure class="sl-art" style="--art:#eaf5fb;--art2:#eaf5fb"><img src="sj-i15.jpg" width="730" height="608" alt="Illustration for The Paybooks Playbook" loading="lazy"></figure>
+<div class="sl-txt"><p class="sl-k">05 Fan Fun · Idea 4 of 6</p><h4>The Paybooks Playbook</h4><p class="sl-tag">Paybooks sounds like playbook. So we made one.</p><ul><li>Fans get a pocket playbook: game schedule, rosters and a few plays explained.</li><li>The big screen breaks down a key play “from the Paybooks Playbook.”</li></ul></div>
+</section>
+<section class="sl sl-light" aria-label="Slide 18: Bring Your Team">
+<figure class="sl-art" style="--art:#bfe4f7;--art2:#212b52"><img src="sj-i16.jpg" width="730" height="610" alt="Illustration for Bring Your Team" loading="lazy"></figure>
+<div class="sl-txt"><p class="sl-k">05 Fan Fun · Idea 5 of 6</p><h4>Bring Your Team</h4><p class="sl-tag">Come for the game. Bring the whole office.</p><ul><li>A section where local businesses bring their staff.</li><li>Crews show up in matching colours with their own signs.</li><li>The best-dressed crew wins a prize and a big-screen moment.</li></ul></div>
+</section>
+<section class="sl sl-light" aria-label="Slide 19: Halftime Tryouts">
+<figure class="sl-art" style="--art:#03002b;--art2:#03002b"><img src="sj-i17.jpg" width="729" height="609" alt="Illustration for Halftime Tryouts" loading="lazy"></figure>
+<div class="sl-txt"><p class="sl-k">05 Fan Fun · Idea 6 of 6</p><h4>Halftime Tryouts</h4><p class="sl-tag">Halftime. Three fans. One spot on the team.</p><ul><li>A halftime tryout: kicking, trivia or a dance-off.</li><li>Fans compete on the field in front of the whole crowd.</li><li>The winner gets “signed”: a TransPerfect Paybooks jersey with their name on it, plus a prize.</li></ul></div>
+</section>
+<section class="sl sl-dark" aria-label="Slide 20: The TransPerfect Paybooks Halftime Show">
+<figure class="sl-art" style="--art:#05053a;--art2:#05053a"><img src="sj-finale.jpg" width="900" height="740" alt="Illustration: halftime show stage presented by TransPerfect Paybooks" loading="lazy"></figure>
+<div class="sl-txt"><p class="sl-k">The finale · Headline idea</p><h4>The TransPerfect Paybooks Halftime Show</h4><p class="sl-tag">A headline Puerto Rican artist at halftime.</p><ul><li>A halftime concert presented by TransPerfect Paybooks, with a headline Puerto Rican artist. Proposed: Young Miko.</li><li>A big-name act builds anticipation before the event and draws a wider audience.</li><li>A natural fit: Hiram Bithorn already hosts concerts by major local and international artists, and the bowl is set to celebrate Puerto Rico’s role in Latin music.</li><li>It creates extra media coverage and social content around the TransPerfect Paybooks launch.</li></ul></div>
+</section>
+</div>
+<button type="button" class="pg prev" aria-label="Previous slide"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6"/></svg></button>
+<button type="button" class="pg next" aria-label="Next slide"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7.5 4 6 6-6 6"/></svg></button>
+<p class="pgn" aria-live="polite">Slide 1 of 20</p>
 </div>
 </div>
 </div>
@@ -837,7 +986,7 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 </div>
 <div class="facts">
 <div class="fact"><h4>My role</h4><p>Wrote the campaign arc and every header, banner and descriptor. Cleared copy with legal and set pacing and placement with design.</p></div>
-<div class="fact"><h4>Tone brief</h4><p>Warm and witty, not cringey. Each joke sits above a related product.</p></div>
+<div class="fact"><h4>Tone brief</h4><p>Warm and witty, never forced. Each joke sits above a related product.</p></div>
 </div>
 </div>
 <p class="hint"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M10 2h4v4M6 14H2v-4M14 2 9 7M2 14l5-5"/></svg>Select any image to enlarge it</p>
@@ -867,17 +1016,17 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 <div class="meter" aria-hidden="true"><i></i></div>
 <div class="cue" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v10M4 9l4 4 4-4"/></svg>Scroll inside the screen</div>
 </div>
-<div><h4 style="margin:4px 0 0;font-size:16px">The five content rules</h4>
+<div><h4 style="margin:4px 0 0;font-size:16px">Five content principles</h4>
 <ul class="principles">
-<li><b>Be instantly clear</b><span>If India 2 hesitates, rewrite. No fluff, no guesswork.</span></li>
-<li><b>Lead with the benefit</b><span>Why should they care? Say it upfront.</span></li>
-<li><b>Engaging, never extra</b><span>Effortless for India 1 Alpha, efficient for India 1.</span></li>
-<li><b>Trust over hype</b><span>No gimmicks. Reliable, credible, straight-up.</span></li>
-<li><b>Drive instant action</b><span>Less thinking, more tapping.</span></li>
+<li><b>Be instantly clear</b></li>
+<li><b>Lead with the benefit</b></li>
+<li><b>Engaging, never extra</b></li>
+<li><b>Trust over hype</b></li>
+<li><b>Drive instant action</b></li>
 </ul></div>
 </article>
 <article class="win">
-<div><h3>Custom GPTs for on-brand copy</h3><p>Prompt frameworks that generate copy within the tone guide's rules. In the demo, the push notification GPT writes Ganesh Chaturthi pooja-essentials notifications, with and without an offer.</p></div>
+<div><h3>Custom GPTs for on-brand copy</h3><p>Prompt frameworks that generate copy in line with the tone guide. In the demo, the push notification GPT writes Ganesh Chaturthi pooja-essentials notifications, with and without an offer.</p></div>
 <div class="vid" id="gptvid">
 <video playsinline preload="none" poster="custom-gpt-poster.jpg" width="1440" height="1104" aria-label="Screen recording of the custom GPT generating push notifications"><source src="custom-gpt-demo.mp4" type="video/mp4"></video>
 <button type="button" class="vplay" aria-label="Play the 1-minute demo"><span class="vp-ic"><svg width="22" height="22" viewBox="0 0 22 22" fill="currentColor" aria-hidden="true"><path d="M7 4.5v13l11-6.5z"/></svg></span><span class="vp-l">Play the 1-minute demo</span></button>
@@ -885,7 +1034,7 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 <div>
 <h4 class="uj-h">How a writer uses it</h4>
 <ol class="uj">
-<li><b>Pick the mode</b><span>One GPT mode per type of copy.</span><span class="uj-modes"><span><b>Aris-title</b>Titles</span><span><b>Push-kit</b>Push notifications</span><span><b>Banner-ji</b>Banners</span></span></li>
+<li><b>Pick the mode</b><span>One GPT mode per type of copy.</span><span class="uj-modes"><span><b>Aris-title</b>Titles</span><span><b>Push-kin</b>Push notifications</span><span><b>Banner-ji</b>Banners</span></span></li>
 <li><b>Type the brief</b><span>Category, occasion and the offer, if there is one.</span><span class="uj-brief">Ganesh Chaturthi - pooja essentials - no offer</span></li>
 <li><b>Get on-brand content</b><span>Several options, already within the tone guide.</span><span class="uj-chips"><span class="ok"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 7.3 2.6 2.6L11 4.5"/></svg>Tone</span><span class="ok"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 7.3 2.6 2.6L11 4.5"/></svg>Length</span><span class="ok"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 7.3 2.6 2.6L11 4.5"/></svg>Benefit first</span><span class="ok"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 7.3 2.6 2.6L11 4.5"/></svg>Emoji limits</span><span class="ok"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 7.3 2.6 2.6L11 4.5"/></svg>Offer wording</span><span class="ok"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 7.3 2.6 2.6L11 4.5"/></svg>No repeats across channels</span></span></li>
 <li class="end"><b>Ready to schedule</b><span>Review it and schedule it.</span></li>
@@ -1159,7 +1308,7 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 <section class="block" id="tldr">
 <div class="wrap">
 <div class="shead"><h2>TL;DR</h2><p>All four chapters, summarised by skill. Select a project to open it.</p></div>
-<div class="caps"><div class="cap-row"><h3>Content marketing strategy</h3><div><p>I decide what each channel says, to whom and in what order, starting from the buyer.</p><p class="list">Content strategy, content marketing, B2B content strategy, full-funnel marketing, buyer personas, Jobs To Be Done, customer journey mapping, go-to-market content, messaging and positioning, competitor research, SME interviews, editorial planning, content calendar, KPIs and measurement</p></div><div class="see">See it in<a href="#funnel">TransPerfect buyer funnel</a><a href="#perishables">Perishables</a><a href="#seo">ComplyJet</a></div></div><div class="cap-row"><h3>AI visibility and search</h3><div><p>I get content cited in AI answers and ranked for high-intent queries, starting from what competitors missed.</p><p class="list">GEO, AEO, AI Overviews, LLM visibility, AI search optimisation, SEO strategy, content gap analysis, keyword research, search intent mapping, topic clusters, on-page SEO, technical SEO, internal linking, schema, SERP analysis. Ahrefs, Semrush, Google Search Console, Google Analytics</p></div><div class="see">See it in<a href="#seo">ComplyJet</a><a href="#writing">B2B compliance blogs</a><a href="#funnel">TransPerfect AEO plan</a></div></div><div class="cap-row"><h3>CRM, lifecycle and retention</h3><div><p>I write the messages that bring people back and get them to order.</p><p class="list">CRM marketing, lifecycle marketing, retention marketing, push notifications, WhatsApp marketing, email marketing, audience segmentation, cohort messaging, cart recovery, win-back campaigns, referral programmes, user engagement, cross-channel journeys</p></div><div class="see">See it in<a href="#push">Push notifications</a><a href="#channels">Email and WhatsApp</a><a href="#retention">Refer and Earn</a><a href="#perishables">Perishables</a></div></div><div class="cap-row"><h3>Campaigns, brand and creative</h3><div><p>I turn one campaign idea into copy for every placement, and keep the brand voice consistent.</p><p class="list">Integrated campaigns, campaign ideation, creative direction, copywriting, brand voice, tone of voice guidelines, brand storytelling, seasonal and festive campaigns, sponsorship activation, experiential marketing, packaging copy, print collateral</p></div><div class="see">See it in<a href="#sanjuan">San Juan Bowl activation</a><a href="#campaign">Father's Day campaign</a><a href="#voice">Brand voice at scale</a><a href="#retention">Order insert postcard</a></div></div><div class="cap-row"><h3>Product marketing and web content</h3><div><p>I position products and write pages that explain them in plain language.</p><p class="list">Product marketing, B2B SaaS marketing, value propositions, landing pages, website copy, conversion copywriting, product messaging, HR tech and Employer of Record content, regulatory content</p></div><div class="see">See it in<a href="#product">Paybooks product pages</a><a href="#perishables">Perishables landing page</a><a href="#funnel">TransPerfect buyer funnel</a></div></div><div class="cap-row"><h3>Content design and UX writing</h3><div><p>I shape structure and microcopy so in-app surfaces are easy to use.</p><p class="list">Content design, UX writing, microcopy, information architecture, category merchandising, empty and error states, onboarding copy, user flows, content hierarchy, design collaboration</p></div><div class="see">See it in<a href="#categories">All categories page</a><a href="#empty">Empty and error states</a><a href="#retention">Themed section headers</a></div></div><div class="cap-row"><h3>Long-form and editorial</h3><div><p>I research and write long-form content across B2B, news and documentation.</p><p class="list">Blog writing, long-form content, thought leadership, technical writing, help documentation, news writing, research, editing, proofreading</p></div><div class="see">See it in<a href="#writing">Long-form content</a></div></div><div class="cap-row"><h3>AI content workflows</h3><div><p>I build systems that let a team produce on-brand copy faster.</p><p class="list">Custom GPTs, prompt engineering, AI-assisted content production, content guardrails, brand governance, content operations, scaling content</p></div><div class="see">See it in<a href="#voice">Custom GPTs</a><a href="#voice">Tone guide</a></div></div><div class="cap-row"><h3>Collaboration</h3><div><p>I work with design, product, growth, legal and sales from the first brief.</p><p class="list">Stakeholder management, cross-functional collaboration, creative briefs, design briefs, legal and compliance review, SME interviews, sales enablement</p></div><div class="see">See it in<a href="#perishables">Perishables</a><a href="#campaign">Father's Day legal review</a><a href="#funnel">TransPerfect SME interviews</a></div></div></div>
+<div class="caps"><div class="cap-row"><h3>Content marketing strategy</h3><div><p>I decide what each channel says, to whom and in what order, starting from the buyer.</p><p class="list">Content strategy, content marketing, B2B content strategy, full-funnel marketing, buyer personas, Jobs To Be Done, customer journey mapping, go-to-market content, messaging and positioning, competitor research, SME interviews, editorial planning, content calendar, KPIs and measurement</p></div><div class="see">See it in<a href="#funnel">TransPerfect buyer funnel</a><a href="#perishables">Perishables</a><a href="#seo">ComplyJet</a></div></div><div class="cap-row"><h3>AI visibility and search</h3><div><p>I get content cited in AI answers and ranked for high-intent queries, starting from what competitors missed.</p><p class="list">GEO, AEO, AI Overviews, LLM visibility, AI search optimisation, SEO strategy, content gap analysis, keyword research, search intent mapping, topic clusters, on-page SEO, technical SEO, internal linking, schema, SERP analysis. Ahrefs, Semrush, Google Search Console, Google Analytics</p></div><div class="see">See it in<a href="#seo">ComplyJet</a><a href="#writing">B2B compliance blogs</a><a href="#funnel">TransPerfect AEO plan</a></div></div><div class="cap-row"><h3>CRM, lifecycle and retention</h3><div><p>I write the messages that bring people back and get them to order.</p><p class="list">CRM marketing, lifecycle marketing, retention marketing, push notifications, WhatsApp marketing, email marketing, audience segmentation, cohort messaging, cart recovery, win-back campaigns, referral programmes, user engagement, cross-channel journeys</p></div><div class="see">See it in<a href="#push">Push notifications</a><a href="#channels">Email and WhatsApp</a><a href="#retention">Refer and Earn</a><a href="#perishables">Perishables</a></div></div><div class="cap-row"><h3>Campaigns, brand and creative</h3><div><p>I turn one campaign idea into copy for every placement, and keep the brand voice consistent.</p><p class="list">Integrated campaigns, campaign ideation, creative direction, copywriting, brand voice, tone of voice guidelines, brand storytelling, seasonal and festive campaigns, sponsorship activation, experiential marketing, packaging copy, print collateral</p></div><div class="see">See it in<a href="#sanjuan">San Juan Bowl activation</a><a href="#campaign">Father's Day campaign</a><a href="#voice">Brand voice at scale</a><a href="#retention">Order insert postcard</a></div></div><div class="cap-row"><h3>Product marketing and web content</h3><div><p>I position products and write pages that explain them in plain language.</p><p class="list">Product marketing, B2B SaaS marketing, value propositions, landing pages, website copy, conversion copywriting, product messaging, HR tech and Employer of Record content, regulatory content</p></div><div class="see">See it in<a href="#product">Paybooks product pages</a><a href="#perishables">Perishables landing page</a><a href="#funnel">TransPerfect buyer funnel</a></div></div><div class="cap-row"><h3>Content design and UX writing</h3><div><p>I shape structure and microcopy so in-app surfaces are easy to use.</p><p class="list">Content design, UX writing, microcopy, information architecture, category merchandising, empty and error states, onboarding copy, user flows, content hierarchy, design collaboration</p></div><div class="see">See it in<a href="#categories">All categories page</a><a href="#empty">Empty and error states</a><a href="#retention">Themed section headers</a></div></div><div class="cap-row"><h3>Long-form and editorial</h3><div><p>I research and write long-form content across B2B, news and documentation.</p><p class="list">Blog writing, long-form content, thought leadership, technical writing, help documentation, news writing, research, editing, proofreading</p></div><div class="see">See it in<a href="#writing">Long-form content</a></div></div><div class="cap-row"><h3>AI content workflows</h3><div><p>I build systems that let a team produce on-brand copy faster.</p><p class="list">Custom GPTs, Claude Skills and Projects, prompt engineering, AI-assisted research and content production, AI prototyping, ChatGPT, Claude, Gemini, Cursor, content guardrails, brand governance, content operations, scaling content</p></div><div class="see">See it in<a href="#voice">Custom GPTs</a><a href="#voice">Tone guide</a></div></div><div class="cap-row"><h3>Collaboration</h3><div><p>I work with design, product, growth, legal and sales from the first brief.</p><p class="list">Stakeholder management, cross-functional collaboration, creative briefs, design briefs, legal and compliance review, SME interviews, sales enablement</p></div><div class="see">See it in<a href="#perishables">Perishables</a><a href="#campaign">Father's Day legal review</a><a href="#funnel">TransPerfect SME interviews</a></div></div></div>
 </div>
 </section>
 
@@ -1169,7 +1318,7 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 <div class="cc-l">
 <h2>Let's talk.</h2>
 <p class="loc"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 18s6-5.2 6-10a6 6 0 1 0-12 0c0 4.8 6 10 6 10z"/><circle cx="10" cy="8" r="2.2"/></svg>Bengaluru, India</p>
-<p class="open">Open to roles in</p>
+<p class="open">Open to senior/lead roles in</p>
 <ul class="roles">
 <li>Content marketing</li>
 <li>Content strategy</li>
@@ -1178,7 +1327,7 @@ dialog.lb .x{position:fixed;top:14px;right:16px;width:44px;height:44px;border-ra
 </div>
 <div class="touch foot-touch">
 <p class="touch-h">Get in touch</p>
-<a class="tbtn" href="mailto:rrit.bkr@gmail.com"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="15" height="11" rx="2"/><path d="m3 5.5 7 5.5 7-5.5"/></svg><span><b>Say hello by email</b><small>rrit.bkr@gmail.com</small></span></a>
+<a class="tbtn" href="mailto:rritsfw@gmail.com"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="15" height="11" rx="2"/><path d="m3 5.5 7 5.5 7-5.5"/></svg><span><b>Say hello by email</b><small>rritsfw@gmail.com</small></span></a>
 <a class="tbtn" href="https://www.linkedin.com/in/rritchakraborty02121996/" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M4.5 7.5h2.6V16H4.5zM5.8 3.5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zM8.7 7.5h2.5v1.2c.4-.7 1.3-1.4 2.6-1.4 2.7 0 3.2 1.8 3.2 4.1V16h-2.6v-4.1c0-1 0-2.2-1.4-2.2s-1.6 1.1-1.6 2.1V16H8.7z"/></svg><span><b>Connect on LinkedIn</b><small class="u">linkedin.com/in/rritchakraborty02121996</small></span></a>
 </div>
 </div>
@@ -1223,7 +1372,9 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 function navUpd(){var y=scrollY+innerHeight*.4,on=-1,td=$('#tldr'),ch=document.getElementById(cur);
   if(td&&td.getBoundingClientRect().top+scrollY<=y)on=4;else if(ch&&ch.getBoundingClientRect().top+scrollY<=y)on=['ch1','ch2','ch3','ch4'].indexOf(cur);
   links.forEach(function(l,j){l.classList.toggle('on',j===on)})}
-if(location.hash){setTimeout(function(){goTo(location.hash,false)},0);addEventListener('load',function(){goTo(location.hash,false)})}
+if(location.hash){try{history.scrollRestoration='manual'}catch(e){}
+  (function(){var t=document.getElementById(location.hash.slice(1)),c=t&&chapOf(t);if(c)setChap(c,false);
+   function top(){scrollTo({top:0,left:0,behavior:'instant'});navUpd()}top();setTimeout(top,0);addEventListener('load',function(){top();setTimeout(top,50)})})()}
 $$('.linklist').forEach(function(ul){var lis=$$('li',ul);if(lis.length<=3)return;lis.slice(3).forEach(function(li){li.classList.add('extra')});
   var b=document.createElement('button');b.type='button';b.className='lmore';b.setAttribute('aria-expanded','false');b.textContent='Show all '+lis.length;
   b.addEventListener('click',function(){var on=ul.classList.toggle('all');b.setAttribute('aria-expanded',on);b.textContent=on?'Show fewer':'Show all '+lis.length});ul.after(b)});
@@ -1263,17 +1414,20 @@ var story=(function(){
 /* full screen buttons */
 $$('[data-fs]').forEach(function(b){var t=$(b.dataset.fs);if(!t.requestFullscreen){b.hidden=true;return}
   b.addEventListener('click',function(){if(document.fullscreenElement)document.exitFullscreen();else t.requestFullscreen().catch(function(){})})});
-/* idea book */
-(function(){var st=$('#bookstage');if(!st)return;var imgs=$$('.pages img',st),toc=$$('#bookview .book-toc button'),pv=$('.pg.prev',st),nx=$('.pg.next',st),n=$('.pgn',st),k=0;
-  function show(i){if(i<0||i>=imgs.length)return;var dir=i>k;imgs.forEach(function(im,j){im.classList.toggle('on',j===i);im.classList.toggle('left',j<i)});
-    toc.forEach(function(b,j){b.setAttribute('aria-current',j===i)});k=i;pv.disabled=i===0;nx.disabled=i===imgs.length-1;n.textContent='Page '+(i+1)+' of '+imgs.length;
-    if(imgs[i+1])imgs[i+1].loading='eager'}
+/* idea book: one slide at a time */
+(function(){var st=$('#bookstage');if(!st)return;var sl=$$('.sl',st),toc=$$('#bookview .book-toc button'),pv=$('.pg.prev',st),nx=$('.pg.next',st),n=$('.pgn',st),k=0;
+  var starts=toc.map(function(b){return +b.dataset.to});
+  function show(i){if(i<0||i>=sl.length)return;sl.forEach(function(s,j){s.classList.toggle('on',j===i);s.classList.toggle('left',j<i);s.setAttribute('aria-hidden',j!==i)});
+    var sec=0;starts.forEach(function(s,j){if(i>=s)sec=j});toc.forEach(function(b,j){b.setAttribute('aria-current',j===sec)});
+    var tb=toc[sec],ol=tb&&tb.closest('ol');if(ol&&ol.scrollWidth>ol.clientWidth){var li=tb.parentNode;ol.scrollLeft=Math.max(0,li.getBoundingClientRect().left-ol.getBoundingClientRect().left+ol.scrollLeft-16)}
+    k=i;pv.disabled=i===0;nx.disabled=i===sl.length-1;n.textContent='Slide '+(i+1)+' of '+sl.length;
+    [i+1,i+2].forEach(function(j){if(sl[j])$$('img',sl[j]).forEach(function(im){im.loading='eager'})})}
   pv.addEventListener('click',function(){show(k-1)});nx.addEventListener('click',function(){show(k+1)});
-  toc.forEach(function(b,j){b.addEventListener('click',function(){show(j)})});
+  toc.forEach(function(b){b.addEventListener('click',function(){show(+b.dataset.to)})});
   st.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();show(k+1)}else if(e.key==='ArrowLeft'){e.preventDefault();show(k-1)}});
   var x0=null;st.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
   st.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)show(k+(dx<0?1:-1));x0=null});
-  imgs.forEach(function(im){im.addEventListener('click',function(){var lb=$('#lb');$('img',lb).src=im.src;$('img',lb).alt=im.alt;$('p',lb).textContent=im.alt;if(lb.showModal)lb.showModal()});im.style.cursor='zoom-in'});
+  $$('.sl-art img',st).forEach(function(im){im.parentNode.addEventListener('click',function(){var lb=$('#lb');$('img',lb).src=im.src;$('img',lb).alt=im.alt;$('p',lb).textContent=im.alt.replace('Illustration for ','');if(lb.showModal)lb.showModal()})});
   show(0);
 })();
 
